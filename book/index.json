@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.26",
- "count": 26,
+ "version": "0.1.27",
+ "count": 27,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 353811,
- "section_total": 364,
+ "full_bytes": 367570,
+ "section_total": 378,
  "sections": [
   "章旨",
   "经传",
@@ -26,7 +26,7 @@
  ],
  "pian": {
   "隐公": 11,
-  "桓公": 15
+  "桓公": 16
  },
  "chapters": [
   {
@@ -2760,7 +2760,7 @@
    "pian": "桓公",
    "pian_no": 2,
    "zhang_no": "桓公15年",
-   "title": "桓公·桓公15年",
+   "title": "桓公·桓公十五年",
    "section_count": 14,
    "题目": "谋及妇人：画错了圈，守口如瓶也没用。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ026.md",
@@ -2775,91 +2775,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 340663,
-   "full_end": 353811,
+   "full_end": 353815,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 340695,
-     "end": 341593
+     "start": 340699,
+     "end": 341597
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 341593,
-     "end": 342395
+     "start": 341597,
+     "end": 342399
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 342395,
-     "end": 344463
+     "start": 342399,
+     "end": 344467
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 344463,
-     "end": 345160
+     "start": 344467,
+     "end": 345164
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 345160,
-     "end": 345739
+     "start": 345164,
+     "end": 345743
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 345739,
-     "end": 346362
+     "start": 345743,
+     "end": 346366
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 346362,
-     "end": 347831
+     "start": 346366,
+     "end": 347835
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 347831,
-     "end": 348391
+     "start": 347835,
+     "end": 348395
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 348391,
-     "end": 349611
+     "start": 348395,
+     "end": 349615
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 349611,
-     "end": 350049
+     "start": 349615,
+     "end": 350053
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 350049,
-     "end": 351547
+     "start": 350053,
+     "end": 351551
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 351547,
-     "end": 352253
+     "start": 351551,
+     "end": 352257
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 352253,
-     "end": 352576
+     "start": 352257,
+     "end": 352580
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 352576,
-     "end": 353811
+     "start": 352580,
+     "end": 353815
+    }
+   ]
+  },
+  {
+   "id": "ZZ027",
+   "slug": "zz027",
+   "pian": "桓公",
+   "pian_no": 2,
+   "zhang_no": "桓公16年",
+   "title": "桓公·桓公16年",
+   "section_count": 14,
+   "题目": "二子乘舟：一个不肯逃，一个替他先死。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ027.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ027.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz027.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz027.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz027a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz027a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz027b-wu-fu-zhi-guo.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz027b-wu-fu-zhi-guo.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 353815,
+   "full_end": 367570,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 353847,
+     "end": 354941
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 354941,
+     "end": 355899
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 355899,
+     "end": 358294
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 358294,
+     "end": 358946
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 358946,
+     "end": 359480
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 359480,
+     "end": 360328
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 360328,
+     "end": 361737
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 361737,
+     "end": 362293
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 362293,
+     "end": 363348
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 363348,
+     "end": 363746
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 363746,
+     "end": 365293
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 365293,
+     "end": 365948
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 365948,
+     "end": 366274
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 366274,
+     "end": 367570
     }
    ]
   }
