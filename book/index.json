@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.23",
- "count": 23,
+ "version": "0.1.24",
+ "count": 24,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 314484,
- "section_total": 322,
+ "full_bytes": 329252,
+ "section_total": 336,
  "sections": [
   "章旨",
   "经传",
@@ -26,7 +26,7 @@
  ],
  "pian": {
   "隐公": 11,
-  "桓公": 12
+  "桓公": 13
  },
  "chapters": [
   {
@@ -2433,7 +2433,7 @@
    "pian": "桓公",
    "pian_no": 2,
    "zhang_no": "桓公12年",
-   "title": "桓公·桓公12年",
+   "title": "桓公·桓公十二年",
    "section_count": 14,
    "题目": "轻则寡谋：让人争着出城的，从来不是计，是他自己的性子。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ023.md",
@@ -2448,91 +2448,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 303343,
-   "full_end": 314484,
+   "full_end": 314488,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 303375,
-     "end": 304222
+     "start": 303379,
+     "end": 304226
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 304222,
-     "end": 304723
+     "start": 304226,
+     "end": 304727
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 304723,
-     "end": 306189
+     "start": 304727,
+     "end": 306193
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 306189,
-     "end": 306783
+     "start": 306193,
+     "end": 306787
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 306783,
-     "end": 307491
+     "start": 306787,
+     "end": 307495
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 307491,
-     "end": 307939
+     "start": 307495,
+     "end": 307943
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 307939,
-     "end": 309132
+     "start": 307943,
+     "end": 309136
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 309132,
-     "end": 309598
+     "start": 309136,
+     "end": 309602
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 309598,
-     "end": 310610
+     "start": 309602,
+     "end": 310614
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 310610,
-     "end": 310945
+     "start": 310614,
+     "end": 310949
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 310945,
-     "end": 312532
+     "start": 310949,
+     "end": 312536
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 312532,
-     "end": 313103
+     "start": 312536,
+     "end": 313107
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 313103,
-     "end": 313423
+     "start": 313107,
+     "end": 313427
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 313423,
-     "end": 314484
+     "start": 313427,
+     "end": 314488
+    }
+   ]
+  },
+  {
+   "id": "ZZ024",
+   "slug": "zz024",
+   "pian": "桓公",
+   "pian_no": 2,
+   "zhang_no": "桓公13年",
+   "title": "桓公·桓公13年",
+   "section_count": 14,
+   "题目": "举趾高：败一个人，不必等战场，看他走路就够了。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ024.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ024.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz024.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz024.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz024a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz024a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz024b-xin-bu-gu.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz024b-xin-bu-gu.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 314488,
+   "full_end": 329252,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 314520,
+     "end": 315446
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 315446,
+     "end": 316556
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 316556,
+     "end": 319222
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 319222,
+     "end": 320086
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 320086,
+     "end": 320713
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 320713,
+     "end": 321719
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 321719,
+     "end": 323254
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 323254,
+     "end": 323778
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 323778,
+     "end": 324993
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 324993,
+     "end": 325445
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 325445,
+     "end": 327079
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 327079,
+     "end": 327694
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 327694,
+     "end": 328023
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 328023,
+     "end": 329252
     }
    ]
   }

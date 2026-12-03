@@ -85,7 +85,16 @@ for p in sorted(glob.glob('docs/fig/zz*.html')):
         if tag not in t:
             fails.append('故事图缺块：%s 无 %s' % (p, tag))
 
+# 软提示（不阻断）：经文暂阙的格，构建末尾列清单，供统一回填
+warns = []
+for p in sorted(glob.glob('book/ZZ*.md')):
+    t = open(p, encoding='utf-8').read()
+    if '本年经文' in t and '暂阙' in t:
+        warns.append(os.path.basename(p).split('-')[0])
+
 print('守门：%d 项问题' % len(fails))
+if warns:
+    print('提示：%d 格经文暂阙待补 —— %s' % (len(warns), '、'.join(warns)))
 for f in fails[:20]:
     print(' -', f)
 raise SystemExit(1 if fails else 0)
