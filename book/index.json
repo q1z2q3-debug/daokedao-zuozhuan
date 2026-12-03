@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.44",
- "count": 44,
+ "version": "0.1.45",
+ "count": 45,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 584515,
- "section_total": 616,
+ "full_bytes": 598144,
+ "section_total": 630,
  "sections": [
   "章旨",
   "经传",
@@ -27,7 +27,7 @@
  "pian": {
   "隐公": 11,
   "桓公": 18,
-  "庄公": 15
+  "庄公": 16
  },
  "chapters": [
   {
@@ -4723,7 +4723,7 @@
    "pian": "庄公",
    "pian_no": 3,
    "zhang_no": "庄公15年",
-   "title": "庄公·庄公15年",
+   "title": "庄公·庄公十五年",
    "section_count": 14,
    "题目": "齐始伯也：从会到同盟，秩序从一次见面变成一份文件。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ044.md",
@@ -4738,91 +4738,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 574102,
-   "full_end": 584515,
+   "full_end": 584519,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 574134,
-     "end": 574885
+     "start": 574138,
+     "end": 574889
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 574885,
-     "end": 575307
+     "start": 574889,
+     "end": 575311
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 575307,
-     "end": 576336
+     "start": 575311,
+     "end": 576340
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 576336,
-     "end": 576977
+     "start": 576340,
+     "end": 576981
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 576977,
-     "end": 577596
+     "start": 576981,
+     "end": 577600
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 577596,
-     "end": 577801
+     "start": 577600,
+     "end": 577805
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 577801,
-     "end": 578835
+     "start": 577805,
+     "end": 578839
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 578835,
-     "end": 579321
+     "start": 578839,
+     "end": 579325
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 579321,
-     "end": 580538
+     "start": 579325,
+     "end": 580542
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 580538,
-     "end": 581039
+     "start": 580542,
+     "end": 581043
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 581039,
-     "end": 582351
+     "start": 581043,
+     "end": 582355
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 582351,
-     "end": 582949
+     "start": 582355,
+     "end": 582953
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 582949,
-     "end": 583320
+     "start": 582953,
+     "end": 583324
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 583320,
-     "end": 584515
+     "start": 583324,
+     "end": 584519
+    }
+   ]
+  },
+  {
+   "id": "ZZ045",
+   "slug": "zz045",
+   "pian": "庄公",
+   "pian_no": 3,
+   "zhang_no": "庄公16年",
+   "title": "庄公·庄公16年",
+   "section_count": 14,
+   "题目": "分等的清算：一柄刀与一张纸，怎样各给事实一个名。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ045.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ045.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz045.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz045.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz045a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz045a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz045b-yi-dao-yi-zhi.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz045b-yi-dao-yi-zhi.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 584519,
+   "full_end": 598144,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 584551,
+     "end": 585365
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 585365,
+     "end": 586170
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 586170,
+     "end": 588137
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 588137,
+     "end": 589092
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 589092,
+     "end": 589716
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 589716,
+     "end": 590481
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 590481,
+     "end": 592147
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 592147,
+     "end": 592752
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 592752,
+     "end": 594043
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 594043,
+     "end": 594461
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 594461,
+     "end": 595917
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 595917,
+     "end": 596485
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 596485,
+     "end": 596913
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 596913,
+     "end": 598144
     }
    ]
   }
