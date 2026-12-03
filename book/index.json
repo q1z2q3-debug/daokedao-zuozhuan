@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.53",
- "count": 53,
+ "version": "0.1.54",
+ "count": 54,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 707476,
- "section_total": 742,
+ "full_bytes": 720298,
+ "section_total": 756,
  "sections": [
   "章旨",
   "经传",
@@ -27,7 +27,7 @@
  "pian": {
   "隐公": 11,
   "桓公": 18,
-  "庄公": 24
+  "庄公": 25
  },
  "chapters": [
   {
@@ -5704,7 +5704,7 @@
    "pian": "庄公",
    "pian_no": 3,
    "zhang_no": "庄公24年",
-   "title": "庄公·庄公24年",
+   "title": "庄公·庄公二十四年",
    "section_count": 14,
    "题目": "俭与侈：两处逾制，两谏；一个「别」字，撑起全部礼制。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ053.md",
@@ -5719,91 +5719,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 695099,
-   "full_end": 707476,
+   "full_end": 707483,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 695131,
-     "end": 696203
+     "start": 695138,
+     "end": 696210
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 696203,
-     "end": 697004
+     "start": 696210,
+     "end": 697011
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 697004,
-     "end": 698914
+     "start": 697011,
+     "end": 698921
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 698914,
-     "end": 699662
+     "start": 698921,
+     "end": 699669
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 699662,
-     "end": 700200
+     "start": 699669,
+     "end": 700207
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 700200,
-     "end": 700831
+     "start": 700207,
+     "end": 700838
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 700831,
-     "end": 701996
+     "start": 700838,
+     "end": 702003
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 701996,
-     "end": 702506
+     "start": 702003,
+     "end": 702513
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 702506,
-     "end": 703649
+     "start": 702513,
+     "end": 703656
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 703649,
-     "end": 704049
+     "start": 703656,
+     "end": 704056
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 704049,
-     "end": 705289
+     "start": 704056,
+     "end": 705296
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 705289,
-     "end": 705833
+     "start": 705296,
+     "end": 705840
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 705833,
-     "end": 706309
+     "start": 705840,
+     "end": 706316
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 706309,
-     "end": 707476
+     "start": 706316,
+     "end": 707483
+    }
+   ]
+  },
+  {
+   "id": "ZZ054",
+   "slug": "zz054",
+   "pian": "庄公",
+   "pian_no": 3,
+   "zhang_no": "庄公25年",
+   "title": "庄公·庄公25年",
+   "section_count": 14,
+   "题目": "非常：多用一头牲，与多杀一族人，同一年里的两种「过」。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ054.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ054.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz054.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz054.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz054a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz054a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz054b-you-bi-wu-sheng.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz054b-you-bi-wu-sheng.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 707483,
+   "full_end": 720298,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 707515,
+     "end": 708595
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 708595,
+     "end": 709323
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 709323,
+     "end": 711216
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 711216,
+     "end": 712117
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 712117,
+     "end": 712647
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 712647,
+     "end": 713234
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 713234,
+     "end": 714682
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 714682,
+     "end": 715297
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 715297,
+     "end": 716423
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 716423,
+     "end": 716809
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 716809,
+     "end": 718160
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 718160,
+     "end": 718728
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 718728,
+     "end": 719153
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 719153,
+     "end": 720298
     }
    ]
   }
