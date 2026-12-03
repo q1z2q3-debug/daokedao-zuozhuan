@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.38",
- "count": 38,
+ "version": "0.1.39",
+ "count": 39,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 501923,
- "section_total": 532,
+ "full_bytes": 520771,
+ "section_total": 546,
  "sections": [
   "章旨",
   "经传",
@@ -27,7 +27,7 @@
  "pian": {
   "隐公": 11,
   "桓公": 18,
-  "庄公": 9
+  "庄公": 10
  },
  "chapters": [
   {
@@ -50,92 +50,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 1007,
-   "full_end": 20907,
+   "full_start": 1008,
+   "full_end": 20908,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1040,
-     "end": 2106
+     "start": 1041,
+     "end": 2107
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 2106,
-     "end": 2825
+     "start": 2107,
+     "end": 2826
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 2825,
-     "end": 6175
+     "start": 2826,
+     "end": 6176
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 6175,
-     "end": 7065
+     "start": 6176,
+     "end": 7066
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 7065,
-     "end": 8165
+     "start": 7066,
+     "end": 8166
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 8165,
-     "end": 10875
+     "start": 8166,
+     "end": 10876
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 10875,
-     "end": 13209
+     "start": 10876,
+     "end": 13210
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 13209,
-     "end": 14259
+     "start": 13210,
+     "end": 14260
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 14259,
-     "end": 16378
+     "start": 14260,
+     "end": 16379
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 16378,
-     "end": 17052
+     "start": 16379,
+     "end": 17053
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 17052,
-     "end": 18401
+     "start": 17053,
+     "end": 18402
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 18401,
-     "end": 19180
+     "start": 18402,
+     "end": 19181
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 19180,
-     "end": 19584
+     "start": 19181,
+     "end": 19585
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 19584,
-     "end": 20907
+     "start": 19585,
+     "end": 20908
     }
    ]
   },
@@ -159,92 +159,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 20907,
-   "full_end": 34172,
+   "full_start": 20908,
+   "full_end": 34173,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 20940,
-     "end": 21611
+     "start": 20941,
+     "end": 21612
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 21611,
-     "end": 22296
+     "start": 21612,
+     "end": 22297
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 22296,
-     "end": 23954
+     "start": 22297,
+     "end": 23955
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 23954,
-     "end": 24680
+     "start": 23955,
+     "end": 24681
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 24680,
-     "end": 25443
+     "start": 24681,
+     "end": 25444
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 25443,
-     "end": 26018
+     "start": 25444,
+     "end": 26019
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 26018,
-     "end": 28122
+     "start": 26019,
+     "end": 28123
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 28122,
-     "end": 28635
+     "start": 28123,
+     "end": 28636
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 28635,
-     "end": 30453
+     "start": 28636,
+     "end": 30454
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 30453,
-     "end": 30975
+     "start": 30454,
+     "end": 30976
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 30975,
-     "end": 32181
+     "start": 30976,
+     "end": 32182
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 32181,
-     "end": 32676
+     "start": 32182,
+     "end": 32677
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 32676,
-     "end": 33059
+     "start": 32677,
+     "end": 33060
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 33059,
-     "end": 34172
+     "start": 33060,
+     "end": 34173
     }
    ]
   },
@@ -268,92 +268,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 34172,
-   "full_end": 52078,
+   "full_start": 34173,
+   "full_end": 52079,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 34205,
-     "end": 35088
+     "start": 34206,
+     "end": 35089
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 35088,
-     "end": 35728
+     "start": 35089,
+     "end": 35729
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 35728,
-     "end": 39170
+     "start": 35729,
+     "end": 39171
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 39170,
-     "end": 39827
+     "start": 39171,
+     "end": 39828
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 39827,
-     "end": 40734
+     "start": 39828,
+     "end": 40735
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 40734,
-     "end": 43281
+     "start": 40735,
+     "end": 43282
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 43281,
-     "end": 45202
+     "start": 43282,
+     "end": 45203
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 45202,
-     "end": 45872
+     "start": 45203,
+     "end": 45873
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 45872,
-     "end": 47804
+     "start": 45873,
+     "end": 47805
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 47804,
-     "end": 48549
+     "start": 47805,
+     "end": 48550
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 48549,
-     "end": 49894
+     "start": 48550,
+     "end": 49895
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 49894,
-     "end": 50531
+     "start": 49895,
+     "end": 50532
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 50531,
-     "end": 50812
+     "start": 50532,
+     "end": 50813
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 50812,
-     "end": 52078
+     "start": 50813,
+     "end": 52079
     }
    ]
   },
@@ -377,92 +377,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 52078,
-   "full_end": 69283,
+   "full_start": 52079,
+   "full_end": 69284,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 52111,
-     "end": 53037
+     "start": 52112,
+     "end": 53038
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 53037,
-     "end": 53916
+     "start": 53038,
+     "end": 53917
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 53916,
-     "end": 56794
+     "start": 53917,
+     "end": 56795
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 56794,
-     "end": 57399
+     "start": 56795,
+     "end": 57400
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 57399,
-     "end": 58251
+     "start": 57400,
+     "end": 58252
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 58251,
-     "end": 60009
+     "start": 58252,
+     "end": 60010
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 60009,
-     "end": 61980
+     "start": 60010,
+     "end": 61981
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 61980,
-     "end": 62598
+     "start": 61981,
+     "end": 62599
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 62598,
-     "end": 64723
+     "start": 62599,
+     "end": 64724
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 64723,
-     "end": 65421
+     "start": 64724,
+     "end": 65422
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 65421,
-     "end": 66860
+     "start": 65422,
+     "end": 66861
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 66860,
-     "end": 67539
+     "start": 66861,
+     "end": 67540
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 67539,
-     "end": 67868
+     "start": 67540,
+     "end": 67869
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 67868,
-     "end": 69283
+     "start": 67869,
+     "end": 69284
     }
    ]
   },
@@ -486,92 +486,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 69283,
-   "full_end": 86279,
+   "full_start": 69284,
+   "full_end": 86280,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 69316,
-     "end": 70148
+     "start": 69317,
+     "end": 70149
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 70148,
-     "end": 70990
+     "start": 70149,
+     "end": 70991
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 70990,
-     "end": 74416
+     "start": 70991,
+     "end": 74417
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 74416,
-     "end": 74976
+     "start": 74417,
+     "end": 74977
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 74976,
-     "end": 75756
+     "start": 74977,
+     "end": 75757
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 75756,
-     "end": 78104
+     "start": 75757,
+     "end": 78105
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 78104,
-     "end": 80037
+     "start": 78105,
+     "end": 80038
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 80037,
-     "end": 80602
+     "start": 80038,
+     "end": 80603
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 80602,
-     "end": 82297
+     "start": 80603,
+     "end": 82298
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 82297,
-     "end": 82813
+     "start": 82298,
+     "end": 82814
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 82813,
-     "end": 84078
+     "start": 82814,
+     "end": 84079
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 84078,
-     "end": 84649
+     "start": 84079,
+     "end": 84650
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 84649,
-     "end": 84957
+     "start": 84650,
+     "end": 84958
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 84957,
-     "end": 86279
+     "start": 84958,
+     "end": 86280
     }
    ]
   },
@@ -595,92 +595,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 86279,
-   "full_end": 99446,
+   "full_start": 86280,
+   "full_end": 99447,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 86312,
-     "end": 87135
+     "start": 86313,
+     "end": 87136
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 87135,
-     "end": 87613
+     "start": 87136,
+     "end": 87614
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 87613,
-     "end": 90028
+     "start": 87614,
+     "end": 90029
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 90028,
-     "end": 90451
+     "start": 90029,
+     "end": 90452
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 90451,
-     "end": 91030
+     "start": 90452,
+     "end": 91031
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 91030,
-     "end": 91897
+     "start": 91031,
+     "end": 91898
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 91897,
-     "end": 93501
+     "start": 91898,
+     "end": 93502
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 93501,
-     "end": 94061
+     "start": 93502,
+     "end": 94062
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 94061,
-     "end": 95731
+     "start": 94062,
+     "end": 95732
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 95731,
-     "end": 96234
+     "start": 95732,
+     "end": 96235
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 96234,
-     "end": 97475
+     "start": 96235,
+     "end": 97476
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 97475,
-     "end": 97929
+     "start": 97476,
+     "end": 97930
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 97929,
-     "end": 98237
+     "start": 97930,
+     "end": 98238
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 98237,
-     "end": 99446
+     "start": 98238,
+     "end": 99447
     }
    ]
   },
@@ -704,92 +704,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 99446,
-   "full_end": 111807,
+   "full_start": 99447,
+   "full_end": 111808,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 99479,
-     "end": 100254
+     "start": 99480,
+     "end": 100255
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 100254,
-     "end": 100873
+     "start": 100255,
+     "end": 100874
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 100873,
-     "end": 102574
+     "start": 100874,
+     "end": 102575
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 102574,
-     "end": 103031
+     "start": 102575,
+     "end": 103032
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 103031,
-     "end": 103580
+     "start": 103032,
+     "end": 103581
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 103580,
-     "end": 104443
+     "start": 103581,
+     "end": 104444
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 104443,
-     "end": 106114
+     "start": 104444,
+     "end": 106115
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 106114,
-     "end": 106598
+     "start": 106115,
+     "end": 106599
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 106598,
-     "end": 108105
+     "start": 106599,
+     "end": 108106
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 108105,
-     "end": 108570
+     "start": 108106,
+     "end": 108571
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 108570,
-     "end": 109885
+     "start": 108571,
+     "end": 109886
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 109885,
-     "end": 110390
+     "start": 109886,
+     "end": 110391
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 110390,
-     "end": 110677
+     "start": 110391,
+     "end": 110678
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 110677,
-     "end": 111807
+     "start": 110678,
+     "end": 111808
     }
    ]
   },
@@ -813,92 +813,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 111807,
-   "full_end": 125100,
+   "full_start": 111808,
+   "full_end": 125101,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 111840,
-     "end": 112663
+     "start": 111841,
+     "end": 112664
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 112663,
-     "end": 113321
+     "start": 112664,
+     "end": 113322
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 113321,
-     "end": 115319
+     "start": 113322,
+     "end": 115320
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 115319,
-     "end": 115820
+     "start": 115320,
+     "end": 115821
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 115820,
-     "end": 116439
+     "start": 115821,
+     "end": 116440
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 116439,
-     "end": 117205
+     "start": 116440,
+     "end": 117206
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 117205,
-     "end": 119070
+     "start": 117206,
+     "end": 119071
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 119070,
-     "end": 119554
+     "start": 119071,
+     "end": 119555
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 119554,
-     "end": 121286
+     "start": 119555,
+     "end": 121287
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 121286,
-     "end": 121945
+     "start": 121287,
+     "end": 121946
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 121945,
-     "end": 123123
+     "start": 121946,
+     "end": 123124
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 123123,
-     "end": 123638
+     "start": 123124,
+     "end": 123639
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 123638,
-     "end": 123952
+     "start": 123639,
+     "end": 123953
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 123952,
-     "end": 125100
+     "start": 123953,
+     "end": 125101
     }
    ]
   },
@@ -922,92 +922,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 125100,
-   "full_end": 137719,
+   "full_start": 125101,
+   "full_end": 137720,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 125133,
-     "end": 126042
+     "start": 125134,
+     "end": 126043
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 126042,
-     "end": 126631
+     "start": 126043,
+     "end": 126632
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 126631,
-     "end": 128509
+     "start": 126632,
+     "end": 128510
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 128509,
-     "end": 128899
+     "start": 128510,
+     "end": 128900
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 128899,
-     "end": 129454
+     "start": 128900,
+     "end": 129455
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 129454,
-     "end": 130517
+     "start": 129455,
+     "end": 130518
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 130517,
-     "end": 131959
+     "start": 130518,
+     "end": 131960
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 131959,
-     "end": 132335
+     "start": 131960,
+     "end": 132336
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 132335,
-     "end": 133935
+     "start": 132336,
+     "end": 133936
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 133935,
-     "end": 134420
+     "start": 133936,
+     "end": 134421
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 134420,
-     "end": 135809
+     "start": 134421,
+     "end": 135810
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 135809,
-     "end": 136207
+     "start": 135810,
+     "end": 136208
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 136207,
-     "end": 136488
+     "start": 136208,
+     "end": 136489
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 136488,
-     "end": 137719
+     "start": 136489,
+     "end": 137720
     }
    ]
   },
@@ -1031,92 +1031,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 137719,
-   "full_end": 150398,
+   "full_start": 137720,
+   "full_end": 150399,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 137752,
-     "end": 138610
+     "start": 137753,
+     "end": 138611
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 138610,
-     "end": 139391
+     "start": 138611,
+     "end": 139392
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 139391,
-     "end": 141013
+     "start": 139392,
+     "end": 141014
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 141013,
-     "end": 141412
+     "start": 141014,
+     "end": 141413
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 141412,
-     "end": 141913
+     "start": 141413,
+     "end": 141914
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 141913,
-     "end": 142716
+     "start": 141914,
+     "end": 142717
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 142716,
-     "end": 144414
+     "start": 142717,
+     "end": 144415
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 144414,
-     "end": 145019
+     "start": 144415,
+     "end": 145020
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 145019,
-     "end": 146687
+     "start": 145020,
+     "end": 146688
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 146687,
-     "end": 147164
+     "start": 146688,
+     "end": 147165
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 147164,
-     "end": 148273
+     "start": 147165,
+     "end": 148274
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 148273,
-     "end": 148752
+     "start": 148274,
+     "end": 148753
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 148752,
-     "end": 149057
+     "start": 148753,
+     "end": 149058
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 149057,
-     "end": 150398
+     "start": 149058,
+     "end": 150399
     }
    ]
   },
@@ -1140,92 +1140,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 150398,
-   "full_end": 166210,
+   "full_start": 150399,
+   "full_end": 166211,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 150434,
-     "end": 151559
+     "start": 150435,
+     "end": 151560
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 151559,
-     "end": 152133
+     "start": 151560,
+     "end": 152134
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 152133,
-     "end": 155170
+     "start": 152134,
+     "end": 155171
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 155170,
-     "end": 155603
+     "start": 155171,
+     "end": 155604
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 155603,
-     "end": 156152
+     "start": 155604,
+     "end": 156153
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 156152,
-     "end": 158092
+     "start": 156153,
+     "end": 158093
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 158092,
-     "end": 159860
+     "start": 158093,
+     "end": 159861
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 159860,
-     "end": 160407
+     "start": 159861,
+     "end": 160408
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 160407,
-     "end": 162343
+     "start": 160408,
+     "end": 162344
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 162343,
-     "end": 162835
+     "start": 162344,
+     "end": 162836
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 162835,
-     "end": 164142
+     "start": 162836,
+     "end": 164143
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 164142,
-     "end": 164603
+     "start": 164143,
+     "end": 164604
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 164603,
-     "end": 164935
+     "start": 164604,
+     "end": 164936
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 164935,
-     "end": 166210
+     "start": 164936,
+     "end": 166211
     }
    ]
   },
@@ -1249,92 +1249,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 166210,
-   "full_end": 177198,
+   "full_start": 166211,
+   "full_end": 177199,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 166243,
-     "end": 166995
+     "start": 166244,
+     "end": 166996
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 166995,
-     "end": 167584
+     "start": 166996,
+     "end": 167585
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 167584,
-     "end": 168863
+     "start": 167585,
+     "end": 168864
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 168863,
-     "end": 169373
+     "start": 168864,
+     "end": 169374
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 169373,
-     "end": 169965
+     "start": 169374,
+     "end": 169966
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 169965,
-     "end": 170443
+     "start": 169966,
+     "end": 170444
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 170443,
-     "end": 171796
+     "start": 170444,
+     "end": 171797
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 171796,
-     "end": 172211
+     "start": 171797,
+     "end": 172212
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 172211,
-     "end": 173788
+     "start": 172212,
+     "end": 173789
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 173788,
-     "end": 174258
+     "start": 173789,
+     "end": 174259
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 174258,
-     "end": 175263
+     "start": 174259,
+     "end": 175264
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 175263,
-     "end": 175670
+     "start": 175264,
+     "end": 175671
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 175670,
-     "end": 176005
+     "start": 175671,
+     "end": 176006
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 176005,
-     "end": 177198
+     "start": 176006,
+     "end": 177199
     }
    ]
   },
@@ -1358,92 +1358,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 177198,
-   "full_end": 191193,
+   "full_start": 177199,
+   "full_end": 191194,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 177231,
-     "end": 178083
+     "start": 177232,
+     "end": 178084
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 178083,
-     "end": 178834
+     "start": 178084,
+     "end": 178835
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 178834,
-     "end": 181199
+     "start": 178835,
+     "end": 181200
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 181199,
-     "end": 181694
+     "start": 181200,
+     "end": 181695
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 181694,
-     "end": 182256
+     "start": 181695,
+     "end": 182257
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 182256,
-     "end": 183854
+     "start": 182257,
+     "end": 183855
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 183854,
-     "end": 185538
+     "start": 183855,
+     "end": 185539
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 185538,
-     "end": 186061
+     "start": 185539,
+     "end": 186062
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 186061,
-     "end": 187709
+     "start": 186062,
+     "end": 187710
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 187709,
-     "end": 188254
+     "start": 187710,
+     "end": 188255
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 188254,
-     "end": 189273
+     "start": 188255,
+     "end": 189274
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 189273,
-     "end": 189677
+     "start": 189274,
+     "end": 189678
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 189677,
-     "end": 190009
+     "start": 189678,
+     "end": 190010
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 190009,
-     "end": 191193
+     "start": 190010,
+     "end": 191194
     }
    ]
   },
@@ -1467,92 +1467,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 191193,
-   "full_end": 202872,
+   "full_start": 191194,
+   "full_end": 202873,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 191226,
-     "end": 192113
+     "start": 191227,
+     "end": 192114
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 192113,
-     "end": 193005
+     "start": 192114,
+     "end": 193006
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 193005,
-     "end": 194228
+     "start": 193006,
+     "end": 194229
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 194228,
-     "end": 194594
+     "start": 194229,
+     "end": 194595
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 194594,
-     "end": 195080
+     "start": 194595,
+     "end": 195081
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 195080,
-     "end": 195826
+     "start": 195081,
+     "end": 195827
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 195826,
-     "end": 197400
+     "start": 195827,
+     "end": 197401
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 197400,
-     "end": 197842
+     "start": 197401,
+     "end": 197843
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 197842,
-     "end": 199448
+     "start": 197843,
+     "end": 199449
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 199448,
-     "end": 199897
+     "start": 199449,
+     "end": 199898
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 199897,
-     "end": 200973
+     "start": 199898,
+     "end": 200974
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 200973,
-     "end": 201461
+     "start": 200974,
+     "end": 201462
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 201461,
-     "end": 201754
+     "start": 201462,
+     "end": 201755
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 201754,
-     "end": 202872
+     "start": 201755,
+     "end": 202873
     }
    ]
   },
@@ -1576,92 +1576,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 202872,
-   "full_end": 212504,
+   "full_start": 202873,
+   "full_end": 212505,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 202905,
-     "end": 203822
+     "start": 202906,
+     "end": 203823
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 203822,
-     "end": 204129
+     "start": 203823,
+     "end": 204130
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 204129,
-     "end": 204974
+     "start": 204130,
+     "end": 204975
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 204974,
-     "end": 205363
+     "start": 204975,
+     "end": 205364
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 205363,
-     "end": 205970
+     "start": 205364,
+     "end": 205971
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 205970,
-     "end": 206242
+     "start": 205971,
+     "end": 206243
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 206242,
-     "end": 207355
+     "start": 206243,
+     "end": 207356
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 207355,
-     "end": 207917
+     "start": 207356,
+     "end": 207918
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 207917,
-     "end": 209319
+     "start": 207918,
+     "end": 209320
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 209319,
-     "end": 209829
+     "start": 209320,
+     "end": 209830
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 209829,
-     "end": 210782
+     "start": 209830,
+     "end": 210783
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 210782,
-     "end": 211186
+     "start": 210783,
+     "end": 211187
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 211186,
-     "end": 211458
+     "start": 211187,
+     "end": 211459
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 211458,
-     "end": 212504
+     "start": 211459,
+     "end": 212505
     }
    ]
   },
@@ -1685,92 +1685,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 212504,
-   "full_end": 225544,
+   "full_start": 212505,
+   "full_end": 225545,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 212537,
-     "end": 213744
+     "start": 212538,
+     "end": 213745
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 213744,
-     "end": 214309
+     "start": 213745,
+     "end": 214310
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 214309,
-     "end": 216358
+     "start": 214310,
+     "end": 216359
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 216358,
-     "end": 216760
+     "start": 216359,
+     "end": 216761
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 216760,
-     "end": 217107
+     "start": 216761,
+     "end": 217108
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 217107,
-     "end": 218211
+     "start": 217108,
+     "end": 218212
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 218211,
-     "end": 219644
+     "start": 218212,
+     "end": 219645
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 219644,
-     "end": 220167
+     "start": 219645,
+     "end": 220168
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 220167,
-     "end": 221788
+     "start": 220168,
+     "end": 221789
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 221788,
-     "end": 222274
+     "start": 221789,
+     "end": 222275
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 222274,
-     "end": 223413
+     "start": 222275,
+     "end": 223414
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 223413,
-     "end": 223832
+     "start": 223414,
+     "end": 223833
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 223832,
-     "end": 224167
+     "start": 223833,
+     "end": 224168
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 224167,
-     "end": 225544
+     "start": 224168,
+     "end": 225545
     }
    ]
   },
@@ -1794,92 +1794,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 225544,
-   "full_end": 239583,
+   "full_start": 225545,
+   "full_end": 239584,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 225577,
-     "end": 226580
+     "start": 225578,
+     "end": 226581
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 226580,
-     "end": 227169
+     "start": 226581,
+     "end": 227170
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 227169,
-     "end": 229604
+     "start": 227170,
+     "end": 229605
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 229604,
-     "end": 229965
+     "start": 229605,
+     "end": 229966
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 229965,
-     "end": 230397
+     "start": 229966,
+     "end": 230398
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 230397,
-     "end": 232085
+     "start": 230398,
+     "end": 232086
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 232085,
-     "end": 233486
+     "start": 232086,
+     "end": 233487
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 233486,
-     "end": 233976
+     "start": 233487,
+     "end": 233977
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 233976,
-     "end": 235706
+     "start": 233977,
+     "end": 235707
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 235706,
-     "end": 236164
+     "start": 235707,
+     "end": 236165
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 236164,
-     "end": 237172
+     "start": 236165,
+     "end": 237173
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 237172,
-     "end": 237671
+     "start": 237173,
+     "end": 237672
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 237671,
-     "end": 238051
+     "start": 237672,
+     "end": 238052
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 238051,
-     "end": 239583
+     "start": 238052,
+     "end": 239584
     }
    ]
   },
@@ -1903,92 +1903,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 239583,
-   "full_end": 249781,
+   "full_start": 239584,
+   "full_end": 249782,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 239616,
-     "end": 240512
+     "start": 239617,
+     "end": 240513
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 240512,
-     "end": 240855
+     "start": 240513,
+     "end": 240856
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 240855,
-     "end": 241818
+     "start": 240856,
+     "end": 241819
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 241818,
-     "end": 242199
+     "start": 241819,
+     "end": 242200
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 242199,
-     "end": 242574
+     "start": 242200,
+     "end": 242575
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 242574,
-     "end": 242822
+     "start": 242575,
+     "end": 242823
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 242822,
-     "end": 244308
+     "start": 242823,
+     "end": 244309
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 244308,
-     "end": 244747
+     "start": 244309,
+     "end": 244748
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 244747,
-     "end": 246459
+     "start": 244748,
+     "end": 246460
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 246459,
-     "end": 246845
+     "start": 246460,
+     "end": 246846
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 246845,
-     "end": 247825
+     "start": 246846,
+     "end": 247826
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 247825,
-     "end": 248211
+     "start": 247826,
+     "end": 248212
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 248211,
-     "end": 248513
+     "start": 248212,
+     "end": 248514
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 248513,
-     "end": 249781
+     "start": 248514,
+     "end": 249782
     }
    ]
   },
@@ -2012,92 +2012,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 249781,
-   "full_end": 262310,
+   "full_start": 249782,
+   "full_end": 262311,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 249814,
-     "end": 250835
+     "start": 249815,
+     "end": 250836
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 250835,
-     "end": 251531
+     "start": 250836,
+     "end": 251532
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 251531,
-     "end": 253087
+     "start": 251532,
+     "end": 253088
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 253087,
-     "end": 253601
+     "start": 253088,
+     "end": 253602
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 253601,
-     "end": 254219
+     "start": 253602,
+     "end": 254220
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 254219,
-     "end": 254880
+     "start": 254220,
+     "end": 254881
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 254880,
-     "end": 256513
+     "start": 254881,
+     "end": 256514
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 256513,
-     "end": 257003
+     "start": 256514,
+     "end": 257004
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 257003,
-     "end": 258382
+     "start": 257004,
+     "end": 258383
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 258382,
-     "end": 258831
+     "start": 258383,
+     "end": 258832
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 258831,
-     "end": 260323
+     "start": 258832,
+     "end": 260324
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 260323,
-     "end": 260808
+     "start": 260324,
+     "end": 260809
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 260808,
-     "end": 261131
+     "start": 260809,
+     "end": 261132
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 261131,
-     "end": 262310
+     "start": 261132,
+     "end": 262311
     }
    ]
   },
@@ -2121,92 +2121,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 262310,
-   "full_end": 274283,
+   "full_start": 262311,
+   "full_end": 274284,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 262343,
-     "end": 263307
+     "start": 262344,
+     "end": 263308
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 263307,
-     "end": 264061
+     "start": 263308,
+     "end": 264062
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 264061,
-     "end": 265518
+     "start": 264062,
+     "end": 265519
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 265518,
-     "end": 265997
+     "start": 265519,
+     "end": 265998
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 265997,
-     "end": 266501
+     "start": 265998,
+     "end": 266502
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 266501,
-     "end": 267131
+     "start": 266502,
+     "end": 267132
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 267131,
-     "end": 268814
+     "start": 267132,
+     "end": 268815
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 268814,
-     "end": 269322
+     "start": 268815,
+     "end": 269323
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 269322,
-     "end": 270446
+     "start": 269323,
+     "end": 270447
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 270446,
-     "end": 270859
+     "start": 270447,
+     "end": 270860
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 270859,
-     "end": 272333
+     "start": 270860,
+     "end": 272334
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 272333,
-     "end": 272844
+     "start": 272334,
+     "end": 272845
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 272844,
-     "end": 273170
+     "start": 272845,
+     "end": 273171
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 273170,
-     "end": 274283
+     "start": 273171,
+     "end": 274284
     }
    ]
   },
@@ -2230,92 +2230,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 274283,
-   "full_end": 287535,
+   "full_start": 274284,
+   "full_end": 287536,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 274316,
-     "end": 275525
+     "start": 274317,
+     "end": 275526
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 275525,
-     "end": 276452
+     "start": 275526,
+     "end": 276453
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 276452,
-     "end": 277975
+     "start": 276453,
+     "end": 277976
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 277975,
-     "end": 278565
+     "start": 277976,
+     "end": 278566
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 278565,
-     "end": 279168
+     "start": 278566,
+     "end": 279169
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 279168,
-     "end": 280039
+     "start": 279169,
+     "end": 280040
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 280039,
-     "end": 281641
+     "start": 280040,
+     "end": 281642
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 281641,
-     "end": 282198
+     "start": 281642,
+     "end": 282199
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 282198,
-     "end": 283303
+     "start": 282199,
+     "end": 283304
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 283303,
-     "end": 283737
+     "start": 283304,
+     "end": 283738
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 283737,
-     "end": 285367
+     "start": 283738,
+     "end": 285368
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 285367,
-     "end": 285935
+     "start": 285368,
+     "end": 285936
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 285935,
-     "end": 286282
+     "start": 285936,
+     "end": 286283
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 286282,
-     "end": 287535
+     "start": 286283,
+     "end": 287536
     }
    ]
   },
@@ -2339,92 +2339,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 287535,
-   "full_end": 303414,
+   "full_start": 287536,
+   "full_end": 303415,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 287571,
-     "end": 288458
+     "start": 287572,
+     "end": 288459
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 288458,
-     "end": 289847
+     "start": 288459,
+     "end": 289848
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 289847,
-     "end": 292805
+     "start": 289848,
+     "end": 292806
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 292805,
-     "end": 293785
+     "start": 292806,
+     "end": 293786
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 293785,
-     "end": 294364
+     "start": 293786,
+     "end": 294365
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 294364,
-     "end": 295619
+     "start": 294365,
+     "end": 295620
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 295619,
-     "end": 297408
+     "start": 295620,
+     "end": 297409
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 297408,
-     "end": 298039
+     "start": 297409,
+     "end": 298040
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 298039,
-     "end": 299296
+     "start": 298040,
+     "end": 299297
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 299296,
-     "end": 299691
+     "start": 299297,
+     "end": 299692
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 299691,
-     "end": 301356
+     "start": 299692,
+     "end": 301357
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 301356,
-     "end": 301904
+     "start": 301357,
+     "end": 301905
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 301904,
-     "end": 302233
+     "start": 301905,
+     "end": 302234
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 302233,
-     "end": 303414
+     "start": 302234,
+     "end": 303415
     }
    ]
   },
@@ -2448,92 +2448,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 303414,
-   "full_end": 314610,
+   "full_start": 303415,
+   "full_end": 314611,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 303450,
-     "end": 304297
+     "start": 303451,
+     "end": 304298
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 304297,
-     "end": 304837
+     "start": 304298,
+     "end": 304838
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 304837,
-     "end": 306303
+     "start": 304838,
+     "end": 306304
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 306303,
-     "end": 306897
+     "start": 306304,
+     "end": 306898
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 306897,
-     "end": 307605
+     "start": 306898,
+     "end": 307606
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 307605,
-     "end": 308053
+     "start": 307606,
+     "end": 308054
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 308053,
-     "end": 309246
+     "start": 308054,
+     "end": 309247
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 309246,
-     "end": 309712
+     "start": 309247,
+     "end": 309713
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 309712,
-     "end": 310724
+     "start": 309713,
+     "end": 310725
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 310724,
-     "end": 311059
+     "start": 310725,
+     "end": 311060
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 311059,
-     "end": 312646
+     "start": 311060,
+     "end": 312647
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 312646,
-     "end": 313229
+     "start": 312647,
+     "end": 313230
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 313229,
-     "end": 313549
+     "start": 313230,
+     "end": 313550
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 313549,
-     "end": 314610
+     "start": 313550,
+     "end": 314611
     }
    ]
   },
@@ -2557,92 +2557,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 314610,
-   "full_end": 329378,
+   "full_start": 314611,
+   "full_end": 329379,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 314646,
-     "end": 315572
+     "start": 314647,
+     "end": 315573
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 315572,
-     "end": 316682
+     "start": 315573,
+     "end": 316683
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 316682,
-     "end": 319348
+     "start": 316683,
+     "end": 319349
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 319348,
-     "end": 320212
+     "start": 319349,
+     "end": 320213
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 320212,
-     "end": 320839
+     "start": 320213,
+     "end": 320840
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 320839,
-     "end": 321845
+     "start": 320840,
+     "end": 321846
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 321845,
-     "end": 323380
+     "start": 321846,
+     "end": 323381
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 323380,
-     "end": 323904
+     "start": 323381,
+     "end": 323905
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 323904,
-     "end": 325119
+     "start": 323905,
+     "end": 325120
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 325119,
-     "end": 325571
+     "start": 325120,
+     "end": 325572
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 325571,
-     "end": 327205
+     "start": 325572,
+     "end": 327206
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 327205,
-     "end": 327820
+     "start": 327206,
+     "end": 327821
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 327820,
-     "end": 328149
+     "start": 327821,
+     "end": 328150
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 328149,
-     "end": 329378
+     "start": 328150,
+     "end": 329379
     }
    ]
   },
@@ -2666,92 +2666,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 329378,
-   "full_end": 340785,
+   "full_start": 329379,
+   "full_end": 340786,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 329414,
-     "end": 330314
+     "start": 329415,
+     "end": 330315
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 330314,
-     "end": 330813
+     "start": 330315,
+     "end": 330814
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 330813,
-     "end": 332384
+     "start": 330814,
+     "end": 332385
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 332384,
-     "end": 333048
+     "start": 332385,
+     "end": 333049
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 333048,
-     "end": 333630
+     "start": 333049,
+     "end": 333631
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 333630,
-     "end": 334073
+     "start": 333631,
+     "end": 334074
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 334073,
-     "end": 335321
+     "start": 334074,
+     "end": 335322
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 335321,
-     "end": 335956
+     "start": 335322,
+     "end": 335957
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 335956,
-     "end": 336958
+     "start": 335957,
+     "end": 336959
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 336958,
-     "end": 337392
+     "start": 336959,
+     "end": 337393
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 337392,
-     "end": 338809
+     "start": 337393,
+     "end": 338810
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 338809,
-     "end": 339419
+     "start": 338810,
+     "end": 339420
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 339419,
-     "end": 339727
+     "start": 339420,
+     "end": 339728
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 339727,
-     "end": 340785
+     "start": 339728,
+     "end": 340786
     }
    ]
   },
@@ -2775,92 +2775,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 340785,
-   "full_end": 353937,
+   "full_start": 340786,
+   "full_end": 353938,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 340821,
-     "end": 341719
+     "start": 340822,
+     "end": 341720
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 341719,
-     "end": 342521
+     "start": 341720,
+     "end": 342522
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 342521,
-     "end": 344589
+     "start": 342522,
+     "end": 344590
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 344589,
-     "end": 345286
+     "start": 344590,
+     "end": 345287
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 345286,
-     "end": 345865
+     "start": 345287,
+     "end": 345866
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 345865,
-     "end": 346488
+     "start": 345866,
+     "end": 346489
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 346488,
-     "end": 347957
+     "start": 346489,
+     "end": 347958
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 347957,
-     "end": 348517
+     "start": 347958,
+     "end": 348518
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 348517,
-     "end": 349737
+     "start": 348518,
+     "end": 349738
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 349737,
-     "end": 350175
+     "start": 349738,
+     "end": 350176
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 350175,
-     "end": 351673
+     "start": 350176,
+     "end": 351674
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 351673,
-     "end": 352379
+     "start": 351674,
+     "end": 352380
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 352379,
-     "end": 352702
+     "start": 352380,
+     "end": 352703
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 352702,
-     "end": 353937
+     "start": 352703,
+     "end": 353938
     }
    ]
   },
@@ -2884,92 +2884,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 353937,
-   "full_end": 367696,
+   "full_start": 353938,
+   "full_end": 367697,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 353973,
-     "end": 355067
+     "start": 353974,
+     "end": 355068
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 355067,
-     "end": 356025
+     "start": 355068,
+     "end": 356026
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 356025,
-     "end": 358420
+     "start": 356026,
+     "end": 358421
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 358420,
-     "end": 359072
+     "start": 358421,
+     "end": 359073
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 359072,
-     "end": 359606
+     "start": 359073,
+     "end": 359607
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 359606,
-     "end": 360454
+     "start": 359607,
+     "end": 360455
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 360454,
-     "end": 361863
+     "start": 360455,
+     "end": 361864
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 361863,
-     "end": 362419
+     "start": 361864,
+     "end": 362420
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 362419,
-     "end": 363474
+     "start": 362420,
+     "end": 363475
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 363474,
-     "end": 363872
+     "start": 363475,
+     "end": 363873
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 363872,
-     "end": 365419
+     "start": 363873,
+     "end": 365420
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 365419,
-     "end": 366074
+     "start": 365420,
+     "end": 366075
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 366074,
-     "end": 366400
+     "start": 366075,
+     "end": 366401
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 366400,
-     "end": 367696
+     "start": 366401,
+     "end": 367697
     }
    ]
   },
@@ -2993,92 +2993,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 367696,
-   "full_end": 380432,
+   "full_start": 367697,
+   "full_end": 380433,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 367732,
-     "end": 368569
+     "start": 367733,
+     "end": 368570
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 368569,
-     "end": 369472
+     "start": 368570,
+     "end": 369473
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 369472,
-     "end": 371428
+     "start": 369473,
+     "end": 371429
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 371428,
-     "end": 372165
+     "start": 371429,
+     "end": 372166
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 372165,
-     "end": 372672
+     "start": 372166,
+     "end": 372673
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 372672,
-     "end": 373405
+     "start": 372673,
+     "end": 373406
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 373405,
-     "end": 374871
+     "start": 373406,
+     "end": 374872
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 374871,
-     "end": 375331
+     "start": 374872,
+     "end": 375332
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 375331,
-     "end": 376347
+     "start": 375332,
+     "end": 376348
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 376347,
-     "end": 376752
+     "start": 376348,
+     "end": 376753
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 376752,
-     "end": 378251
+     "start": 376753,
+     "end": 378252
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 378251,
-     "end": 378861
+     "start": 378252,
+     "end": 378862
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 378861,
-     "end": 379250
+     "start": 378862,
+     "end": 379251
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 379250,
-     "end": 380432
+     "start": 379251,
+     "end": 380433
     }
    ]
   },
@@ -3102,92 +3102,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 380432,
-   "full_end": 394385,
+   "full_start": 380433,
+   "full_end": 394386,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 380468,
-     "end": 381671
+     "start": 380469,
+     "end": 381672
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 381671,
-     "end": 382582
+     "start": 381672,
+     "end": 382583
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 382582,
-     "end": 384764
+     "start": 382583,
+     "end": 384765
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 384764,
-     "end": 385347
+     "start": 384765,
+     "end": 385348
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 385347,
-     "end": 385992
+     "start": 385348,
+     "end": 385993
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 385992,
-     "end": 386850
+     "start": 385993,
+     "end": 386851
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 386850,
-     "end": 388359
+     "start": 386851,
+     "end": 388360
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 388359,
-     "end": 388892
+     "start": 388360,
+     "end": 388893
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 388892,
-     "end": 390068
+     "start": 388893,
+     "end": 390069
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 390068,
-     "end": 390494
+     "start": 390069,
+     "end": 390495
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 390494,
-     "end": 392053
+     "start": 390495,
+     "end": 392054
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 392053,
-     "end": 392750
+     "start": 392054,
+     "end": 392751
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 392750,
-     "end": 393109
+     "start": 392751,
+     "end": 393110
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 393109,
-     "end": 394385
+     "start": 393110,
+     "end": 394386
     }
    ]
   },
@@ -3211,92 +3211,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 394385,
-   "full_end": 405353,
+   "full_start": 394386,
+   "full_end": 405354,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 394418,
-     "end": 395380
+     "start": 394419,
+     "end": 395381
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 395380,
-     "end": 395930
+     "start": 395381,
+     "end": 395931
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 395930,
-     "end": 397148
+     "start": 395931,
+     "end": 397149
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 397148,
-     "end": 397703
+     "start": 397149,
+     "end": 397704
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 397703,
-     "end": 398306
+     "start": 397704,
+     "end": 398307
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 398306,
-     "end": 398555
+     "start": 398307,
+     "end": 398556
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 398555,
-     "end": 399884
+     "start": 398556,
+     "end": 399885
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 399884,
-     "end": 400537
+     "start": 399885,
+     "end": 400538
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 400537,
-     "end": 401562
+     "start": 400538,
+     "end": 401563
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 401562,
-     "end": 401933
+     "start": 401563,
+     "end": 401934
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 401933,
-     "end": 403300
+     "start": 401934,
+     "end": 403301
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 403300,
-     "end": 403952
+     "start": 403301,
+     "end": 403953
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 403952,
-     "end": 404269
+     "start": 403953,
+     "end": 404270
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 404269,
-     "end": 405353
+     "start": 404270,
+     "end": 405354
     }
    ]
   },
@@ -3320,92 +3320,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 405353,
-   "full_end": 415162,
+   "full_start": 405354,
+   "full_end": 415163,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 405386,
-     "end": 406085
+     "start": 405387,
+     "end": 406086
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 406085,
-     "end": 406481
+     "start": 406086,
+     "end": 406482
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 406481,
-     "end": 407674
+     "start": 406482,
+     "end": 407675
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 407674,
-     "end": 408113
+     "start": 407675,
+     "end": 408114
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 408113,
-     "end": 408630
+     "start": 408114,
+     "end": 408631
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 408630,
-     "end": 408743
+     "start": 408631,
+     "end": 408744
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 408743,
-     "end": 409975
+     "start": 408744,
+     "end": 409976
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 409975,
-     "end": 410449
+     "start": 409976,
+     "end": 410450
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 410449,
-     "end": 411558
+     "start": 410450,
+     "end": 411559
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 411558,
-     "end": 411944
+     "start": 411559,
+     "end": 411945
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 411944,
-     "end": 413339
+     "start": 411945,
+     "end": 413340
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 413339,
-     "end": 413857
+     "start": 413340,
+     "end": 413858
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 413857,
-     "end": 414195
+     "start": 413858,
+     "end": 414196
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 414195,
-     "end": 415162
+     "start": 414196,
+     "end": 415163
     }
    ]
   },
@@ -3429,92 +3429,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 415162,
-   "full_end": 426180,
+   "full_start": 415163,
+   "full_end": 426181,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 415195,
-     "end": 415989
+     "start": 415196,
+     "end": 415990
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 415989,
-     "end": 416404
+     "start": 415990,
+     "end": 416405
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 416404,
-     "end": 417786
+     "start": 416405,
+     "end": 417787
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 417786,
-     "end": 418294
+     "start": 417787,
+     "end": 418295
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 418294,
-     "end": 418883
+     "start": 418295,
+     "end": 418884
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 418883,
-     "end": 419308
+     "start": 418884,
+     "end": 419309
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 419308,
-     "end": 420579
+     "start": 419309,
+     "end": 420580
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 420579,
-     "end": 421063
+     "start": 420580,
+     "end": 421064
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 421063,
-     "end": 422164
+     "start": 421064,
+     "end": 422165
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 422164,
-     "end": 422573
+     "start": 422165,
+     "end": 422574
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 422573,
-     "end": 423914
+     "start": 422574,
+     "end": 423915
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 423914,
-     "end": 424602
+     "start": 423915,
+     "end": 424603
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 424602,
-     "end": 424940
+     "start": 424603,
+     "end": 424941
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 424940,
-     "end": 426180
+     "start": 424941,
+     "end": 426181
     }
    ]
   },
@@ -3538,92 +3538,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 426180,
-   "full_end": 438302,
+   "full_start": 426181,
+   "full_end": 438303,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 426213,
-     "end": 427006
+     "start": 426214,
+     "end": 427007
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 427006,
-     "end": 427675
+     "start": 427007,
+     "end": 427676
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 427675,
-     "end": 429136
+     "start": 427676,
+     "end": 429137
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 429136,
-     "end": 429669
+     "start": 429137,
+     "end": 429670
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 429669,
-     "end": 430161
+     "start": 429670,
+     "end": 430162
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 430161,
-     "end": 430956
+     "start": 430162,
+     "end": 430957
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 430956,
-     "end": 432400
+     "start": 430957,
+     "end": 432401
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 432400,
-     "end": 432954
+     "start": 432401,
+     "end": 432955
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 432954,
-     "end": 434033
+     "start": 432955,
+     "end": 434034
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 434033,
-     "end": 434435
+     "start": 434034,
+     "end": 434436
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 434435,
-     "end": 435882
+     "start": 434436,
+     "end": 435883
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 435882,
-     "end": 436605
+     "start": 435883,
+     "end": 436606
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 436605,
-     "end": 436931
+     "start": 436606,
+     "end": 436932
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 436931,
-     "end": 438302
+     "start": 436932,
+     "end": 438303
     }
    ]
   },
@@ -3647,92 +3647,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 438302,
-   "full_end": 448850,
+   "full_start": 438303,
+   "full_end": 448851,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 438335,
-     "end": 439081
+     "start": 438336,
+     "end": 439082
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 439081,
-     "end": 439444
+     "start": 439082,
+     "end": 439445
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 439444,
-     "end": 440840
+     "start": 439445,
+     "end": 440841
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 440840,
-     "end": 441312
+     "start": 440841,
+     "end": 441313
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 441312,
-     "end": 441823
+     "start": 441313,
+     "end": 441824
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 441823,
-     "end": 442097
+     "start": 441824,
+     "end": 442098
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 442097,
-     "end": 443235
+     "start": 442098,
+     "end": 443236
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 443235,
-     "end": 443690
+     "start": 443236,
+     "end": 443691
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 443690,
-     "end": 444820
+     "start": 443691,
+     "end": 444821
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 444820,
-     "end": 445277
+     "start": 444821,
+     "end": 445278
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 445277,
-     "end": 446700
+     "start": 445278,
+     "end": 446701
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 446700,
-     "end": 447310
+     "start": 446701,
+     "end": 447311
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 447310,
-     "end": 447633
+     "start": 447311,
+     "end": 447634
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 447633,
-     "end": 448850
+     "start": 447634,
+     "end": 448851
     }
    ]
   },
@@ -3756,92 +3756,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 448850,
-   "full_end": 459861,
+   "full_start": 448851,
+   "full_end": 459862,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 448883,
-     "end": 449827
+     "start": 448884,
+     "end": 449828
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 449827,
-     "end": 450207
+     "start": 449828,
+     "end": 450208
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 450207,
-     "end": 451451
+     "start": 450208,
+     "end": 451452
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 451451,
-     "end": 451889
+     "start": 451452,
+     "end": 451890
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 451889,
-     "end": 452620
+     "start": 451890,
+     "end": 452621
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 452620,
-     "end": 452985
+     "start": 452621,
+     "end": 452986
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 452985,
-     "end": 454214
+     "start": 452986,
+     "end": 454215
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 454214,
-     "end": 454712
+     "start": 454215,
+     "end": 454713
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 454712,
-     "end": 455812
+     "start": 454713,
+     "end": 455813
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 455812,
-     "end": 456222
+     "start": 455813,
+     "end": 456223
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 456222,
-     "end": 457588
+     "start": 456223,
+     "end": 457589
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 457588,
-     "end": 458273
+     "start": 457589,
+     "end": 458274
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 458273,
-     "end": 458635
+     "start": 458274,
+     "end": 458636
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 458635,
-     "end": 459861
+     "start": 458636,
+     "end": 459862
     }
    ]
   },
@@ -3865,92 +3865,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 459861,
-   "full_end": 470449,
+   "full_start": 459862,
+   "full_end": 470450,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 459894,
-     "end": 460756
+     "start": 459895,
+     "end": 460757
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 460756,
-     "end": 461193
+     "start": 460757,
+     "end": 461194
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 461193,
-     "end": 462389
+     "start": 461194,
+     "end": 462390
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 462389,
-     "end": 462901
+     "start": 462390,
+     "end": 462902
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 462901,
-     "end": 463620
+     "start": 462902,
+     "end": 463621
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 463620,
-     "end": 463963
+     "start": 463621,
+     "end": 463964
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 463963,
-     "end": 464936
+     "start": 463964,
+     "end": 464937
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 464936,
-     "end": 465461
+     "start": 464937,
+     "end": 465462
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 465461,
-     "end": 466459
+     "start": 465462,
+     "end": 466460
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 466459,
-     "end": 466879
+     "start": 466460,
+     "end": 466880
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 466879,
-     "end": 468251
+     "start": 466880,
+     "end": 468252
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 468251,
-     "end": 468870
+     "start": 468252,
+     "end": 468871
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 468870,
-     "end": 469223
+     "start": 468871,
+     "end": 469224
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 469223,
-     "end": 470449
+     "start": 469224,
+     "end": 470450
     }
    ]
   },
@@ -3974,92 +3974,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 470449,
-   "full_end": 486738,
+   "full_start": 470450,
+   "full_end": 486739,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 470482,
-     "end": 471302
+     "start": 470483,
+     "end": 471303
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 471302,
-     "end": 472580
+     "start": 471303,
+     "end": 472581
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 472580,
-     "end": 475508
+     "start": 472581,
+     "end": 475509
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 475508,
-     "end": 476331
+     "start": 475509,
+     "end": 476332
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 476331,
-     "end": 477187
+     "start": 476332,
+     "end": 477188
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 477187,
-     "end": 478784
+     "start": 477188,
+     "end": 478785
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 478784,
-     "end": 480523
+     "start": 478785,
+     "end": 480524
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 480523,
-     "end": 481021
+     "start": 480524,
+     "end": 481022
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 481021,
-     "end": 482276
+     "start": 481022,
+     "end": 482277
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 482276,
-     "end": 482715
+     "start": 482277,
+     "end": 482716
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 482715,
-     "end": 484117
+     "start": 482716,
+     "end": 484118
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 484117,
-     "end": 484858
+     "start": 484118,
+     "end": 484859
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 484858,
-     "end": 485172
+     "start": 484859,
+     "end": 485173
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 485172,
-     "end": 486738
+     "start": 485173,
+     "end": 486739
     }
    ]
   },
@@ -4069,7 +4069,7 @@
    "pian": "庄公",
    "pian_no": 3,
    "zhang_no": "庄公9年",
-   "title": "庄公·庄公9年",
+   "title": "庄公·庄公九年",
    "section_count": 14,
    "题目": "使相可也：一箭之仇，换成四十年秩序。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ038.md",
@@ -4083,92 +4083,201 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 486738,
-   "full_end": 501923,
+   "full_start": 486739,
+   "full_end": 501926,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 486769,
-     "end": 488024
+     "start": 486772,
+     "end": 488027
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 488024,
-     "end": 488882
+     "start": 488027,
+     "end": 488885
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 488882,
-     "end": 491207
+     "start": 488885,
+     "end": 491210
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 491207,
-     "end": 491908
+     "start": 491210,
+     "end": 491911
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 491908,
-     "end": 492755
+     "start": 491911,
+     "end": 492758
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 492755,
-     "end": 493838
+     "start": 492758,
+     "end": 493841
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 493838,
-     "end": 495630
+     "start": 493841,
+     "end": 495633
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 495630,
-     "end": 496209
+     "start": 495633,
+     "end": 496212
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 496209,
-     "end": 497398
+     "start": 496212,
+     "end": 497401
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 497398,
-     "end": 497895
+     "start": 497401,
+     "end": 497898
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 497895,
-     "end": 499345
+     "start": 497898,
+     "end": 499348
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 499345,
-     "end": 500061
+     "start": 499348,
+     "end": 500064
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 500061,
-     "end": 500402
+     "start": 500064,
+     "end": 500405
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 500402,
-     "end": 501923
+     "start": 500405,
+     "end": 501926
+    }
+   ]
+  },
+  {
+   "id": "ZZ039",
+   "slug": "zz039",
+   "pian": "庄公",
+   "pian_no": 3,
+   "zhang_no": "庄公10年",
+   "title": "庄公·庄公10年",
+   "section_count": 14,
+   "题目": "可以一战：一场仗的资格，写在怎么断案子上。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ039.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ039.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz039.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz039.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz039a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz039a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz039b-bi-yi-qing.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz039b-bi-yi-qing.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 501926,
+   "full_end": 520771,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 501958,
+     "end": 503205
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 503205,
+     "end": 505122
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 505122,
+     "end": 508609
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 508609,
+     "end": 509560
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 509560,
+     "end": 510528
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 510528,
+     "end": 512685
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 512685,
+     "end": 514470
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 514470,
+     "end": 515073
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 515073,
+     "end": 516239
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 516239,
+     "end": 516652
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 516652,
+     "end": 518012
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 518012,
+     "end": 518830
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 518830,
+     "end": 519159
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 519159,
+     "end": 520771
     }
    ]
   }
