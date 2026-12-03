@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.42",
- "count": 42,
+ "version": "0.1.43",
+ "count": 43,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 559156,
- "section_total": 588,
+ "full_bytes": 574098,
+ "section_total": 602,
  "sections": [
   "章旨",
   "经传",
@@ -27,7 +27,7 @@
  "pian": {
   "隐公": 11,
   "桓公": 18,
-  "庄公": 13
+  "庄公": 14
  },
  "chapters": [
   {
@@ -4505,7 +4505,7 @@
    "pian": "庄公",
    "pian_no": 3,
    "zhang_no": "庄公13年",
-   "title": "庄公·庄公13年",
+   "title": "庄公·庄公十三年",
    "section_count": 14,
    "题目": "始及齐平：霸业的第一页，鲁国不在其中。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ042.md",
@@ -4520,91 +4520,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 548074,
-   "full_end": 559156,
+   "full_end": 559160,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 548106,
-     "end": 549002
+     "start": 548110,
+     "end": 549006
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 549002,
-     "end": 549364
+     "start": 549006,
+     "end": 549368
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 549364,
-     "end": 550578
+     "start": 549368,
+     "end": 550582
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 550578,
-     "end": 551060
+     "start": 550582,
+     "end": 551064
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 551060,
-     "end": 551719
+     "start": 551064,
+     "end": 551723
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 551719,
-     "end": 552032
+     "start": 551723,
+     "end": 552036
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 552032,
-     "end": 553242
+     "start": 552036,
+     "end": 553246
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 553242,
-     "end": 553880
+     "start": 553246,
+     "end": 553884
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 553880,
-     "end": 554949
+     "start": 553884,
+     "end": 554953
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 554949,
-     "end": 555413
+     "start": 554953,
+     "end": 555417
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 555413,
-     "end": 556803
+     "start": 555417,
+     "end": 556807
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 556803,
-     "end": 557499
+     "start": 556807,
+     "end": 557503
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 557499,
-     "end": 557864
+     "start": 557503,
+     "end": 557868
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 557864,
-     "end": 559156
+     "start": 557868,
+     "end": 559160
+    }
+   ]
+  },
+  {
+   "id": "ZZ043",
+   "slug": "zz043",
+   "pian": "庄公",
+   "pian_no": 3,
+   "zhang_no": "庄公14年",
+   "title": "庄公·庄公14年",
+   "section_count": 14,
+   "题目": "其又奚言：国已亡，夫已易，她从此不再开口。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ043.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ043.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz043.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz043.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz043a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz043a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz043b-er-yu-bu-yan.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz043b-er-yu-bu-yan.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 559160,
+   "full_end": 574098,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 559192,
+     "end": 560383
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 560383,
+     "end": 561284
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 561284,
+     "end": 563652
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 563652,
+     "end": 564565
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 564565,
+     "end": 565449
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 565449,
+     "end": 566401
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 566401,
+     "end": 567997
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 567997,
+     "end": 568568
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 568568,
+     "end": 569689
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 569689,
+     "end": 570127
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 570127,
+     "end": 571541
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 571541,
+     "end": 572336
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 572336,
+     "end": 572707
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 572707,
+     "end": 574098
     }
    ]
   }

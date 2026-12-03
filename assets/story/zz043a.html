@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 其又奚言</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>其又奚言</h1>
+    <div class="sub">鲁庄公十四年　·　《左传·庄公十四年》　·　国已亡，夫已易，她从此不再开口</div>
+  </div>
+<div class="meta"><div><b>时</b><span>庄公十四年</span></div><div><b>地</b><span>宋 / 大陵·栎 / 息 / 鄄</span></div><div><b>人</b><span>单伯、齐桓公、宋桓公、郑厉公、傅瑕、原繁、蔡哀侯、楚文王、息妫</span></div><div><b>事</b><span>宋背北杏而受伐—取成于宋—郑厉公入郑杀傅瑕（傅瑕贰）—楚灭息·息妫未言—会于鄄宋服</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>伐宋：打诸侯先借天子之兵</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>宋人背北杏之会。齐、陈、曹伐宋，且先「请师于周」。</p>
+    <p>打一个诸侯，先借天子的名义——这是霸业最要紧的一道手续。</p>
+    <p>背盟一次，换来一年三度兵会。</p>
+  </div>
+  <div class="effect"><b>后果</b>名义与手续，比兵力更重要。</div>
+  <div class="src"><b>史源</b>十有四年春，齐人、陈人、曹人伐宋。（同上经）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>取成于宋：要秩序，不要土地</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>单伯会之，取成于宋而还。不灭宋、不割地、不驻兵，只要一个「成」字。</p>
+    <p>与上年灭遂正相对：灭遂立威，取成立序。威与序，一刚一柔。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸者要的是秩序，不是土地。</div>
+  <div class="src"><b>史源</b>夏，单伯会之，取成于宋而还。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>傅瑕：立功者也免不了死</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>郑厉公自栎侵郑，获傅瑕。傅瑕许以纳君，盟而赦之。</p>
+    <p>六月甲子，傅瑕杀郑子及其二子，纳厉公——事全做到了。</p>
+    <p>厉公入，遂杀傅瑕：「傅瑕贰，周有常刑。」罪不在事，在心；心不可赎。</p>
+    <div class="dlg"><span class="who">郑厉公</span><span class="say">「傅瑕贰，周有常刑，既伏其罪矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一手杀贰，一手赏忠：纳我而无二心者，皆许上大夫。</div>
+  <div class="src"><b>史源</b>郑厉公自栎侵郑……既伏其罪矣。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>绳息妫：一句夸奖，成了灭国引线</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>蔡哀侯为莘故，绳息妫以语楚子——在楚子面前称道息妫之美。</p>
+    <p>楚子如息，以食入享，遂灭息。礼是入口，兵是内里。</p>
+    <p>最危险的入侵，往往穿着最合礼的衣服。</p>
+  </div>
+  <div class="effect"><b>后果</b>灭国不必先动兵，先动一句好话。</div>
+  <div class="src"><b>史源</b>蔡哀侯为莘故，绳息妫以语楚子……遂灭息。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>未言：沉默是最后的主权</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>以息妫归，生堵敖及成王焉。未言——二字独立成句。</p>
+    <p>不言，不是不能言，是不肯言。</p>
+    <p>「吾一妇人而事二夫，纵弗能死，其又奚言？」她把不能死当作自己的罪。</p>
+    <div class="dlg"><span class="who">息妫</span><span class="say">「吾一妇人而事二夫，纵弗能死，其又奚言？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>连生死都不能自主时，仍可选择不说话。</div>
+  <div class="src"><b>史源</b>以息妫归……其又奚言？</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>会于鄄：一年之内的修补</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>冬，会于鄄，宋服故也。</p>
+    <p>一年之内：背、伐、成、服、会——秩序修补完成。</p>
+    <p>齐桓的霸业，第一年就学会了「打、谈、会」三步并用。</p>
+  </div>
+  <div class="src"><b>史源</b>冬，会于鄄，宋服故也。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>齐、陈、曹伐宋（宋背北杏）</span></div><div class="tl-item"><em>夏</em><span>单伯会伐，取成于宋而还</span></div><div class="tl-item"><em>夏六月甲子</em><span>傅瑕纳厉公，入即被杀</span></div><div class="tl-item"><em>秋七月</em><span>楚入蔡；灭息，以息妫归</span></div><div class="tl-item"><em>秋</em><span>息妫未言</span></div><div class="tl-item"><em>冬</em><span>会于鄄，宋服故也</span></div></div></div>
+<div class="after"><b>余波</b><p>三条线落在同一个字上：贰。宋贰于盟，故受伐；傅瑕贰于君，故虽立功而死；息妫不言，则是对「事二夫」这一「贰」的终身否认。而全篇最静的一笔是「未言」二字——她在不能死的地方，守住了不说话的权利。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看三种贰：背盟、二心、事二夫。</li><li>再看「取成而还」：要秩序不要土地。</li><li>最后看「未言」：沉默如何成为主权。</li></ol></div>
+  <div class="foot">本书按：其又奚言。　润泽说 道可道之左传 · ZZ043</div>
+</div>
+</body>
+</html>
