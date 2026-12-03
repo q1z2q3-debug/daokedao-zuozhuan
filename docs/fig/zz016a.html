@@ -5,33 +5,115 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>图一 · 故事图 · 繻葛之战</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
     <h1>繻葛之战</h1>
-    <div class="sub">鲁桓公五年　·　《左传·桓公五年》　·　射王中肩，胜而不陵</div>
+    <div class="sub">鲁桓公五年　·　《左传·桓公五年》　·　天子中了一箭，郑伯停在了追与不追之间</div>
   </div>
-
-  <div class="foot">本书按：本年一战。射，是被动的自卫；不追，是主动的分寸。分寸在一箭与一追之间。</div>
+<div class="meta"><div><b>时</b><span>桓公五年秋</span></div><div><b>地</b><span>繻葛（今河南长葛）</span></div><div><b>人</b><span>周桓王、郑庄公、子元、祝聃、祭足</span></div><div><b>事</b><span>王夺郑政—郑不朝—王伐郑—鱼丽之阵—射王中肩</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>王夺郑伯政，郑伯不朝</h2><span class="when">五年</span></div>
+  <div class="scene">
+    <p>郑庄公是周之卿士，周桓王夺了他的权。郑国从此不来朝见。</p>
+    <p>天子于是以诸侯之师伐郑。这是一场「上级讨下属」的战争，也是一场实力已经倒转的战争。</p>
+  </div>
+  <div class="effect"><b>后果</b>名分还在天子手里，兵却在郑国手里。</div>
+  <div class="src"><b>史源</b>王夺郑伯政，郑伯不朝。秋，王以诸侯伐郑，郑伯御之。（《左传·桓公五年》）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>三军对三翼</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>王将中军；虢公林父将右军，蔡、卫属之；周公黑肩将左军，陈属之。</p>
+    <p>郑国的子元看得极准：陈国正乱，民无斗心。于是请设左右二拒，专打这两翼。</p>
+    <div class="dlg"><span class="who">子元</span><span class="say">「陈乱，民莫有斗心。若先犯之，必奔；王卒顾之，必乱；蔡、卫不枝，固将先奔。既而萃于王卒，可以集事。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先打最乱的一翼，用它的溃退去牵动中军。</div>
+  <div class="src"><b>史源</b>郑子元请为左拒，以当蔡人、卫人；为右拒，以当陈人。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>鱼丽之陈：先偏后伍</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>曼伯为右拒，祭仲足为左拒，原繁、高渠弥以中军奉公。阵名「鱼丽」：先偏后伍，伍承弥缝。</p>
+    <p>车在前，卒在后，卒填车间的缝——这不是花样，是把车战与步卒合成一个整体。</p>
+    <p>指挥只有一句：「旝动而鼓。」旗动，鼓进。</p>
+  </div>
+  <div class="effect"><b>后果</b>中国军事史上最早的合成阵之一，被写进了一部史书。</div>
+  <div class="src"><b>史源</b>为鱼丽之陈，先偏后伍，伍承弥缝。命二拒曰：「旝动而鼓。」（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>王卒大败，祝聃射王中肩</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>蔡、卫、陈皆奔，王卒乱，郑师合攻，王师大败。祝聃一箭，射中天子的肩膀。</p>
+    <p>「王亦能军」——中箭之后，天子还能整军而退。这一句很重要：他不是溃逃，是体面地退。</p>
+  </div>
+  <div class="effect"><b>后果</b>周室的军事权威，在这一箭上留下实物标记。</div>
+  <div class="src"><b>史源</b>祝聃射王中肩，王亦能军。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>请从之：公曰不可</h2><span class="when">战后</span></div>
+  <div class="scene">
+    <p>祝聃请求追击。郑伯不许，说了一句极清醒的话：「君子不欲多上人，况敢陵天子乎？苟自救也，社稷无陨，多矣。」</p>
+    <p>当夜，他又派祭足去慰问天子，并问候天子的左右。</p>
+    <div class="dlg"><span class="who">郑庄公</span><span class="say">「君子不欲多上人，况敢陵天子乎？苟自救也，社稷无陨，多矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>射，是被动的自卫；不追，是主动的分寸。分寸在一箭与一追之间。</div>
+  <div class="src"><b>史源</b>夜，郑伯使祭足劳王，且问左右。（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>战前</em><span>王夺郑政，郑不朝</span></div><div class="tl-item"><em>秋</em><span>王以诸侯伐郑</span></div><div class="tl-item"><em>战</em><span>三翼先破，萃于王卒</span></div><div class="tl-item"><em>战后</em><span>射王中肩，王亦能军</span></div><div class="tl-item"><em>夜</em><span>祭足劳王</span></div></div></div>
+<div class="after"><b>余波</b><p>这一格最值得读的不是战术，是收手。郑伯赢了战场，却把胜利停在了「自救」两个字上：不追杀、还慰问。他知道一旦越过那条线，这场胜仗就会变成天下的公敌。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看子元之计：为什么先打陈？因为「乱」比「弱」更好打。</li><li>再看「鱼丽」：先偏后伍、伍承弥缝——车与卒如何互相补缝，这是阵法的最小单位。</li><li>最后看「劳王」：一场胜仗之后，胜者做了什么，比胜者赢了什么更能说明他。</li></ol></div>
+  <div class="foot">本书按：射，是不得已；不追，是留余地。赢的人若不知停，赢就成了输的开始。　润泽说 道可道之左传 · ZZ016</div>
 </div>
 </body>
 </html>

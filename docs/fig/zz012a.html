@@ -5,33 +5,115 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>图一 · 故事图 · 以璧假许田</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
     <h1>以璧假许田</h1>
-    <div class="sub">鲁桓公元年　·　《左传·桓公元年》　·　一次换地，写成「借」</div>
+    <div class="sub">鲁桓公元年　·　《左传·桓公元年》　·　一个「借」字，替一场换地遮了名</div>
   </div>
-
-  <div class="foot">本书按：本年无战。一条易田，一条大水，一行目光——最后一行最短，后果最重。</div>
+<div class="meta"><div><b>时</b><span>隐公十一年冬 → 桓公元年三—四月</span></div><div><b>地</b><span>垂 / 越（郑、鲁交界）</span></div><div><b>人</b><span>桓公、郑庄公、公子翚（前事）</span></div><div><b>事</b><span>祊、许田互换，以璧为偿，盟以结之</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>新君的第一笔不是治丧</h2><span class="when">元年春</span></div>
+  <div class="scene">
+    <p>隐公死在羽父手里，桓公即位。元年春的第一条记事，是「修好于郑」——不是发丧，不是改元，是先找邻居认个亲。</p>
+    <p>鲁国的位子来得不正，郑国是当时最强的邻国。左氏只用四个字记录这件事，不解释，也不必解释。</p>
+  </div>
+  <div class="effect"><b>后果</b>得位不正的第一反应，是求外部的承认。</div>
+  <div class="src"><b>史源</b>元年春，公即位，修好于郑。（《左传·桓公元年》）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>郑人开口：请复祀周公</h2><span class="when">元年春</span></div>
+  <div class="scene">
+    <p>郑国提出一个条件：恢复祭祀周公。周公是鲁国的始祖，郑国助祭泰山的汤沐之邑叫「祊」，鲁国朝见天子的朝宿之邑叫「许田」。</p>
+    <p>两块地都在别人家门口，管不着、用不上。换，是双方都合算的事；但「换地」二字不好看，于是双方都想给它换个说法。</p>
+  </div>
+  <div class="effect"><b>后果</b>祊与许田互换，是两国积年的旧账，本年结清。</div>
+  <div class="src"><b>史源</b>郑人请复祀周公，卒易祊田。公许之。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三月，以璧「假」许田</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>郑伯来了，带着一块玉璧。史书写「以璧假许田」——用璧「借」许田。</p>
+    <p>「假」是借。借是要还的，换是不还的。一个字，把一桩产权转移，写成了临时占用；再加一块璧，就是「以礼掩利」。</p>
+    <div class="dlg"><span class="who">《公羊传》</span><span class="say">「以璧假许田，易之也。曷为谓之假？讳易之也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>讳辞不是骗人，是把不便直说的事写在字缝里。</div>
+  <div class="src"><b>史源</b>三月，郑伯以璧假许田，为周公、祊故也。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四月，盟于越：六个字押上国运</h2><span class="when">四月丁未</span></div>
+  <div class="scene">
+    <p>盟辞只有六个字：「渝盟无享国。」——背这个盟，就别想再享有国家。</p>
+    <p>一次土地交易，被挂在国运上。这不是夸张，是当时最重的担保方式：没有国际法庭，只有神与国。</p>
+    <div class="dlg"><span class="who">盟辞</span><span class="say">「渝盟无享国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>越是缺乏强制执行力的时代，越要把小事绑在大誓上。</div>
+  <div class="src"><b>史源</b>公及郑伯盟于越，结祊成也。盟曰：「渝盟无享国。」（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>末行十一个字：目逆而送之</h2><span class="when">本年（叙于篇末）</span></div>
+  <div class="scene">
+    <p>宋国的华父督在路上遇见孔父之妻，眼睛迎着她来，又送着她去，说：「美而艳。」</p>
+    <p>这一句不接上文，独立在末尾。左氏不写他起了什么心，只写他看见了她。</p>
+    <div class="dlg"><span class="who">华父督</span><span class="say">「美而艳。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>下一年：杀孔父、夺其妻、弑殇公。恶的起点，是一次注视。</div>
+  <div class="src"><b>史源</b>宋华父督见孔父之妻于路，目逆而送之，曰：「美而艳。」（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>隐十一年</em><span>羽父弑隐公，桓公即位</span></div><div class="tl-item"><em>元年春</em><span>修好于郑，请复祀周公</span></div><div class="tl-item"><em>三月</em><span>以璧假许田</span></div><div class="tl-item"><em>四月</em><span>盟于越，结祊成</span></div><div class="tl-item"><em>明年</em><span>宋乱：弑君夺妻</span></div></div></div>
+<div class="after"><b>余波</b><p>桓公这一格，把「合法性」拆成两半看：一半在盟誓里，一半在别人的目光里。盟誓能换来承认，目光却换来了刀。同一年里，鲁国用一块璧买下了体面，宋国用一句话埋下了祸。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看「假」字：它出现在经里，不在传里——讳辞是史官的手笔，不是当事人的说法。</li><li>再看盟辞的分量：六个字里有「国」，说明此时的信用只能押在国家身上。</li><li>最后看末行：为什么不写在宋国那一年？因为左氏要你先记住这一眼。</li></ol></div>
+  <div class="foot">本书按：本年无战。一条易田，一条大水，一行目光——最后一行最短，后果最重。　润泽说 道可道之左传 · ZZ012</div>
 </div>
 </body>
 </html>

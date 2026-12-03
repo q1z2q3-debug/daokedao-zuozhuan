@@ -5,33 +5,118 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>图一 · 故事图 · 郑忽辞婚</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
     <h1>郑忽辞婚</h1>
-    <div class="sub">鲁桓公六年　·　《左传·桓公六年》　·　「在我而已」</div>
+    <div class="sub">鲁桓公六年　·　《左传·桓公六年》　·　「在我而已」——两次推掉大国的婚，一次给儿子起名</div>
   </div>
-
-  <div class="foot">本书按：本年两事——辞婚、命名——同一个主题：人不以婚姻攀大国，不以大物命己名。</div>
+<div class="meta"><div><b>时</b><span>桓公六年</span></div><div><b>地</b><span>齐 / 郑 / 鲁（成、郎）</span></div><div><b>人</b><span>郑太子忽、齐僖公、鲁桓公、申繻、子同</span></div><div><b>事</b><span>救齐—辞婚—再辞婚—子同生—问名</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>齐大，非吾耦也</h2><span class="when">婚前</span></div>
+  <div class="scene">
+    <p>齐侯想把文姜嫁给郑太子忽。忽推辞。人间其故。</p>
+    <p>他答：人各有耦，齐国太大，不是我的配偶。又引《诗》：自求多福——福气自己求。</p>
+    <div class="dlg"><span class="who">郑太子忽</span><span class="say">「人各有耦，齐大，非吾耦也。《诗》云：『自求多福。』在我而已，大国何为？」</span></div>
+    <div class="dlg"><span class="who">君子</span><span class="say">「善自为谋。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>知分：不攀。拒绝一段不对等的关系，需要比对等更大的定力。</div>
+  <div class="src"><b>史源</b>公之未昏于齐也，齐侯欲以文姜妻郑太子忽。太子忽辞。（《左传·桓公六年》）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>救齐：大败戎师</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>北戎伐齐，齐侯向郑乞师。太子忽帅师救齐，六月大败戎师，获二帅大良、少良，甲首三百。</p>
+    <p>胜仗打完，齐人馈饩，让鲁国排定次序，把郑排在末。忽自恃有功，怒——这一怒，后来成了郎之师。</p>
+  </div>
+  <div class="effect"><b>后果</b>功劳与位次不对等，怒就从这里生。</div>
+  <div class="src"><b>史源</b>郑太子忽帅师救齐。六月，大败戎师，获其二帅大良、少良，甲首三百，以献于齐。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>再辞：不以师昏</h2><span class="when">战后</span></div>
+  <div class="scene">
+    <p>齐侯又请婚。忽固辞。人间其故。</p>
+    <p>这回的理由更硬：无事于齐，我尚不敢；今奉君命来救急，若受室而归，是以师昏。百姓会怎么说我？</p>
+    <div class="dlg"><span class="who">郑太子忽</span><span class="say">「今以君命奔齐之急，而受室以归，是以师昏也。民其谓我何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>知耻：不取。功劳不能换成私利。</div>
+  <div class="src"><b>史源</b>及其败戎师也，齐侯又请妻之。固辞。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>大阅：简车马</h2><span class="when">秋八月壬午</span></div>
+  <div class="scene">
+    <p>鲁国大阅，简阅车马。谷梁另生一义，说这是「以观妇人」——讥其非为军事。</p>
+    <p>同一件事，左氏记制度，谷梁记讥刺。</p>
+  </div>
+  <div class="effect"><b>后果</b>三传异读，正是读《春秋》的乐趣：一个字，三种看法。</div>
+  <div class="src"><b>史源</b>秋，大阅，简车马也。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>子同生：问名于申繻</h2><span class="when">九月丁卯</span></div>
+  <div class="scene">
+    <p>鲁桓公的嫡长子出生，以太子之礼举之：接以大牢，卜士负之，士妻食之。</p>
+    <p>公问名于申繻。申繻答：名有五——信、义、象、假、类；有六忌——不以国、官、山川、隐疾、畜牲、器币。</p>
+    <p>理由是：周人以讳事神，名终将讳之。名占大物，大物就要为人让路。</p>
+    <div class="dlg"><span class="who">申繻</span><span class="say">「不以国，不以官，不以山川，不以隐疾，不以畜牲，不以器币。……是以大物不可以命。」</span></div>
+    <div class="dlg"><span class="who">鲁桓公</span><span class="say">「是其生也，与吾同物，命之曰同。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个名字，就是一桩制度：晋废司徒、宋废司空、鲁废二山。</div>
+  <div class="src"><b>史源</b>公问名于申繻。对曰：名有五……（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>婚前</em><span>齐侯欲妻忽，忽辞</span></div><div class="tl-item"><em>六月</em><span>救齐，败戎师</span></div><div class="tl-item"><em>战后</em><span>齐再请婚，固辞</span></div><div class="tl-item"><em>九月</em><span>子同生，问名</span></div><div class="tl-item"><em>此后</em><span>忽即位，旋即出奔</span></div></div></div>
+<div class="after"><b>余波</b><p>「在我而已」四字，是这一格的主心骨。忽不是不识抬举，他是知道自己是谁：小国之太子，不能靠大国之婚立身；有功于齐，不能拿功劳换妻室。两辞之后，他的位子反而更干净——虽然他的结局并不好，这是另一回事。</p></div>
+<div class="howto"><b>读法</b><ol><li>把两次辞婚的理由分开看：第一次是「知分」，第二次是「知耻」。</li><li>再读申繻的六忌：为什么国名、官名、山川都不能用？因为「讳」会反过来废掉那个东西。</li><li>最后合看两事：辞婚与命名，都是「不让外物定义自己」。</li></ol></div>
+  <div class="foot">本书按：不以婚姻攀大国，不以大物命己名。能辞的人，才有得选。　润泽说 道可道之左传 · ZZ017</div>
 </div>
 </body>
 </html>

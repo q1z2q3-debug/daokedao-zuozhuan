@@ -3,35 +3,106 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>图一 · 故事图 · 菅之败与取三师</title>
+<title>图一 · 故事图 · 以王命讨不庭</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
-    <h1>菅之败与取三师</h1>
-    <div class="sub">鲁隐公十年　·　《左传·隐公十年》　·　同一个人，两副面孔</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>以王命讨不庭</h1>
+    <div class="sub">鲁隐公十年　·　《左传·隐公十年》　·　打赢了，地把还给鲁国：一次「正」的样板</div>
   </div>
-
-  <div class="foot">本书按：本年最耐读的不是战，是「同一个人在同一年做了两件相反的事」，而史官两件都照记。</div>
+<div class="meta"><div><b>时</b><span>隐公十年春—秋</span></div><div><b>地</b><span>中丘 / 老桃 / 菅 / 郜 / 防</span></div><div><b>人</b><span>鲁隐公、齐僖公、郑庄公、羽父</span></div><div><b>事</b><span>会谋—败宋师于菅—入郜、入防而归我</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>会于中丘，谋伐宋</h2><span class="when">十年春</span></div>
+  <div class="scene">
+    <p>公会齐侯、郑伯于中丘，谋伐宋。夏，羽父先会齐侯、郑伯于老桃——正式的会还没开，前敌的会先开了。</p>
+    <p>宋殇公在位十年十一战，诸侯皆疲；伐宋，是当时最合流的军事共识。</p>
+  </div>
+  <div class="effect"><b>后果</b>打仗之前，先把「谁同意」办完。</div>
+  <div class="src"><b>史源</b>十年春，公会齐侯、郑伯于中丘。夏，羽父先会齐侯、郑伯于老桃。（《左传·隐公十年》）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>六月：公败宋师于菅</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>公败宋师于菅。这是鲁国自己的胜仗，不是联军的。</p>
+    <p>紧接着郑师连下郜、防，两城皆「归于我」——郑国打下的城，交给了鲁国。</p>
+  </div>
+  <div class="effect"><b>后果</b>胜仗之后，谁拿地，才是真问题。</div>
+  <div class="src"><b>史源</b>六月戊申，公会齐侯、郑伯于老桃。壬戌，公败宋师于菅。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>郑师入郜、入防，皆归于我</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>庚午，郑师入郜，辛未归于我；庚辰，郑师入防，辛巳归于我。</p>
+    <p>郑国出力，鲁国受地。这不是让，是按「王命」的分派。</p>
+  </div>
+  <div class="effect"><b>后果</b>同一场战事，出力者与受地者可以不是同一个。</div>
+  <div class="src"><b>史源</b>庚午，郑师入郜。辛未，归于我。庚辰，郑师入防。辛巳，归于我。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>君子谓郑庄公于是乎可谓正矣</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>左氏的评语极难得——他给郑庄公一个「正」字：以王命讨不庭，不贪其土以劳王爵。</p>
+    <p>「不贪其土」四字，是这一格的秤：打了胜仗，把地交出去，才配称「正」。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「以王命讨不庭，不贪其土以劳王爵，正之体也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>评价一个强者，不看他会打，看他会让。</div>
+  <div class="src"><b>史源</b>君子谓郑庄公于是乎可谓正矣……正之体也。（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>会于中丘，谋伐宋</span></div><div class="tl-item"><em>夏</em><span>羽父先会于老桃</span></div><div class="tl-item"><em>六月</em><span>败宋师于菅</span></div><div class="tl-item"><em>本年</em><span>入郜、入防，皆归于我</span></div></div></div>
+<div class="after"><b>余波</b><p>《左传》很少夸人，这一格却给了郑庄公一个「正」。理由只一条：不贪其土。春秋的规矩里，「讨不庭」是名，「不贪土」才是实——名实相称，才配那个字。</p></div>
+<div class="howto"><b>读法</b><ol><li>分清三支部队：鲁公自败宋师于菅，郑师入郜、防，齐侯在会。</li><li>看「归于我」三字：地不是战利品，是分派。</li><li>最后看「正之体」：一个「正」字，落在「不贪」上。</li></ol></div>
+  <div class="foot">本书按：会谋、败师、归地，一条线走完，落在一个「正」字。　润泽说 道可道之左传 · ZZ010</div>
 </div>
 </body>
 </html>

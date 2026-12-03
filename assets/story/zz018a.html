@@ -5,33 +5,112 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>图一 · 故事图 · 诱杀小子侯</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
     <h1>诱杀小子侯</h1>
-    <div class="sub">鲁桓公七年　·　《左传·桓公七年》　·　一年四事，规矩在一点点松</div>
+    <div class="sub">鲁桓公七年　·　《左传·桓公七年》　·　一年四事，四条界线各松一寸</div>
   </div>
-
-  <div class="foot">本书按：一岁四事，一「贱」一「背」一「诱」，皆礼崩之迹。规矩不是一下子断的，是一年一件松掉的。</div>
+<div class="meta"><div><b>时</b><span>桓公七年春—冬</span></div><div><b>地</b><span>咸丘 / 谷、邓 / 盟、向 / 曲沃—翼</span></div><div><b>人</b><span>鲁桓公、谷伯绥、邓侯吾离、曲沃武公、晋小子侯</span></div><div><b>事</b><span>火田—书名见贱—背盟迁民—诱杀晋君</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>春二月：焚咸丘</h2><span class="when">七年春二月己亥</span></div>
+  <div class="scene">
+    <p>放火烧山而猎，叫火田。咸丘是鲁地。经文只四字，传不释。</p>
+    <p>不释，也是一种释：此事无可辩，记下来就是戒。</p>
+  </div>
+  <div class="effect"><b>后果</b>猎有猎的界线：非时非礼，则书。</div>
+  <div class="src"><b>史源</b>七年春二月己亥，焚咸丘。（《左传·桓公七年》）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>夏：谷伯、邓侯来朝，书名见贱</h2><span class="when">七年夏</span></div>
+  <div class="scene">
+    <p>谷伯绥、邓侯吾离来朝。诸侯来朝，本应称爵；此书名。</p>
+    <p>左氏三字：「名，贱之也。」不是因为他们国小，是因为朝而不由礼。</p>
+  </div>
+  <div class="effect"><b>后果</b>称名与否，是史官手里的褒贬秤。</div>
+  <div class="src"><b>史源</b>七年春，谷伯、邓侯来朝。名，贱之也。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>夏秋：盟、向背盟，王迁其民</h2><span class="when">夏—秋</span></div>
+  <div class="scene">
+    <p>盟、向二邑向郑求成，转头又背。秋，郑、齐、卫伐之；周王把二邑之民迁到郏。</p>
+    <p>不是杀其君，是迁其民——迁民，是把这个地方从地图上抹去的方式。</p>
+  </div>
+  <div class="effect"><b>后果</b>君违约，民迁徙。这是春秋最常见的一种不公。</div>
+  <div class="src"><b>史源</b>盟、向求成于郑，既而背之。秋，郑人、齐人、卫人伐盟、向。王迁盟、向之民于郏。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>冬：曲沃伯诱晋小子侯，杀之</h2><span class="when">七年冬</span></div>
+  <div class="scene">
+    <p>曲沃一系自桓叔封曲沃，至此数十年，弑君者三。这一次用的是「诱」。</p>
+    <p>诱而杀之，兵不厌诈的极致，也是同姓相残的实证——战场上的规则，从此不作数。</p>
+  </div>
+  <div class="effect"><b>后果</b>「诱」字一出，礼崩就从制度层面落到了手段层面。</div>
+  <div class="src"><b>史源</b>冬，曲沃伯诱晋小子侯，杀之。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>四条界线，一年各松一寸</h2><span class="when">全篇</span></div>
+  <div class="scene">
+    <p>火田——猎的界线；书名——名分的界线；背盟迁民——盟的界线；诱杀——战场与同姓的界线。</p>
+    <p>左氏一年只用四件事，不置评。四条线并排放着，读者自己看出方向。</p>
+  </div>
+  <div class="effect"><b>后果</b>规矩不是一下子断的，是一年一件松掉的。</div>
+  <div class="src"><b>史源</b>四事并记，皆礼崩之迹。（本书按）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春二月</em><span>焚咸丘：火田非礼</span></div><div class="tl-item"><em>夏</em><span>谷邓来朝，书名见贱</span></div><div class="tl-item"><em>夏秋</em><span>盟向背盟，王迁其民</span></div><div class="tl-item"><em>冬</em><span>曲沃伯诱杀小子侯</span></div></div></div>
+<div class="after"><b>余波</b><p>这一格几乎没有一件「大事」，全是小失。但四条小失并排放着，方向就出来了：猎的界线松一寸，名的界线松一寸，盟的界线松一寸，最后连「不诱杀国君」也松了。六十七年后三家分晋，根在这一年冬天的那一个「诱」字上。</p></div>
+<div class="howto"><b>读法</b><ol><li>四件事各配一问：谁的界线？谁被越？谁承担后果？</li><li>注意「名，贱之也」——史官的褒贬不在议论里，在写法里。</li><li>注意「王迁其民」——决策者违约，承受者迁徙，这是读《左传》应记住的一种结构。</li></ol></div>
+  <div class="foot">本书按：一岁四事，一贱一背一诱，皆礼崩之迹。　润泽说 道可道之左传 · ZZ018</div>
 </div>
 </body>
 </html>

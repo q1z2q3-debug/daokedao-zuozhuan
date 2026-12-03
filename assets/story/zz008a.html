@@ -3,35 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>图一 · 故事图 · 归祊与易许田</title>
+<title>图一 · 故事图 · 不祀泰山也</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
-    <h1>归祊与易许田</h1>
-    <div class="sub">鲁隐公八年　·　《左传·隐公八年》　·　地不改而祀改</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>不祀泰山也</h1>
+    <div class="sub">鲁隐公八年　·　《左传·隐公八年》　·　地换了，祀也换了：一次交易的名字叫「废祀」</div>
   </div>
-
-  <div class="foot">本书按：本年三事——易田、昏礼、命氏——都在讲「名与实」。地易而祀断，婚成而序失，族命而姓别。</div>
+<div class="meta"><div><b>时</b><span>隐公八年春—八月</span></div><div><b>地</b><span>犬丘 / 瓦屋 / 祊、许田</span></div><div><b>人</b><span>齐僖公、宋公、卫侯、郑庄公、宛、鲁隐公</span></div><div><b>事</b><span>释东门之役—归祊—易许田</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>遇于犬丘：先见面，后会期</h2><span class="when">八年春</span></div>
+  <div class="scene">
+    <p>齐侯将平宋、卫于郑，已有会期。宋公以币请于卫，请先相见，卫侯许之，故遇于犬丘。</p>
+    <p>正式的会还没开，私下的会先开了——春秋的外交，常在会期之外先成。</p>
+  </div>
+  <div class="effect"><b>后果</b>先见面，后会期：真正的协商在正式场合之前。</div>
+  <div class="src"><b>史源</b>八年春，齐侯将平宋、卫，有会期。宋公以币请于卫，请先相见，卫侯许之，故遇于犬丘。（《左传·隐公八年》）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>会于温，盟于瓦屋</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>齐人终于使宋、卫与郑和好。会于温，盟于瓦屋，以释东门之役——把隐公四年那场围郑东门的旧怨，一笔勾销。</p>
+    <p>「释」这个字很轻，落下去很重：旧账可以不算，只要有人肯做保。</p>
+  </div>
+  <div class="effect"><b>后果</b>旧怨不是忘了，是被一次会盟正式注销。</div>
+  <div class="src"><b>史源</b>齐人卒平宋、卫于郑。会于温，盟于瓦屋，以释东门之役，礼也。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>郑伯请释泰山之祀而祀周公</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>郑国提出：愿废泰山之祀，改祀周公，以泰山之祊，换鲁国之许田。</p>
+    <p>祊是郑国助祭泰山的汤沐邑，许田是鲁国朝宿之邑——两块都在别人家门口，谁都管不着。</p>
+  </div>
+  <div class="effect"><b>后果</b>换地之前，先换一套祭祀的名义。</div>
+  <div class="src"><b>史源</b>郑伯请释泰山之祀而祀周公，以泰山之祊易许田。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>三月，使宛来归祊：不祀泰山也</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>三月，郑伯使宛来归祊。经书「归祊」，传只三字断之：「不祀泰山也。」</p>
+    <p>地交出去了，附带的那套祀也一起废了。左氏不写「易田」，写「不祀泰山」——他记的是礼的后果，不是地的归属。</p>
+  </div>
+  <div class="effect"><b>后果</b>一次土地交易，真正的代价是一个祭祀的消失。</div>
+  <div class="src"><b>史源</b>三月，郑伯使宛来归祊，不祀泰山也。（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>遇于犬丘，先相见</span></div><div class="tl-item"><em>本年</em><span>会温、盟瓦屋，释东门之役</span></div><div class="tl-item"><em>三月</em><span>郑请以祊易许田</span></div><div class="tl-item"><em>三月</em><span>使宛归祊，不祀泰山</span></div></div></div>
+<div class="after"><b>余波</b><p>这一格最容易被读成「两国换地」，其实左氏只关心一件事：祀还在不在。地可以换，名可以假，但一套祭祀被废掉，是没有人再来补的。上一格「以璧假许田」的讳辞，在这一格落了地：所谓「假」，本就是不还。</p></div>
+<div class="howto"><b>读法</b><ol><li>注意「释东门之役」：旧怨可以被一次会盟注销，前提是有人做保。</li><li>注意「不祀泰山也」五个字：左氏记后果，不记产权。</li><li>把它与 ZZ012 连读：同一块许田，前一年「假」，这一年「归祊」。</li></ol></div>
+  <div class="foot">本书按：会、盟、归祊，三事一条线：旧怨注销、祀被废、地改名易主。　润泽说 道可道之左传 · ZZ008</div>
 </div>
 </body>
 </html>

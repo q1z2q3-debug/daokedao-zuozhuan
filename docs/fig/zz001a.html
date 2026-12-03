@@ -5,65 +5,124 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>图一 · 故事图 · 郑伯克段于鄢</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
     <h1>郑伯克段于鄢</h1>
-    <div class="sub">鲁隐公元年　·　《左传·隐公元年》　·　二十余年的等待与一句誓的收回</div>
+    <div class="sub">鲁隐公元年　·　《左传·隐公元年》　·　二十年的纵容，一次收口，一句「黄泉」</div>
   </div>
-
-  <div class="act">
-    <h2>第一幕　请制、请京</h2>
-    <p>武姜偏爱少子段，屡请立段，武公不许。庄公即位，姜氏替段请制。</p>
-    <p>庄公说：制是险邑，虢叔死在那里。别处随你挑。于是请京，段居京，称京城大叔。</p>
-    <div class="src"><b>史源</b>　《左传·隐公元年》：「为之请制。公曰：『制，岩邑也，虢叔死焉。佗邑唯命。』请京，使居之，谓之京城大叔。」</div>
+<div class="meta"><div><b>时</b><span>郑武公—庄公二十二年（前743—前722）</span></div><div><b>地</b><span>京 / 鄢 / 共 / 城颍</span></div><div><b>人</b><span>郑庄公、共叔段、武姜、祭仲、子封、颍考叔</span></div><div><b>事</b><span>寤生—请京—将袭郑—克段于鄢—隧见母</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>寤生：一个名字招来的厌恶</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>郑武公娶于申，曰武姜。生庄公时难产，惊了姜氏，故名「寤生」，从此厌恶他；偏爱共叔段，屡请立段，武公不许。</p>
+    <p>一个孩子因出生的姿势得了名字，又因这个名字失去母亲的爱——《左传》开篇第一笔，写的是偏爱。</p>
   </div>
-
-  <div class="act">
-    <h2>第二幕　三次进逼，三次不动</h2>
+  <div class="effect"><b>后果</b>偏爱不是感情问题，是政治问题：它会给一个国家预备两个君。</div>
+  <div class="src"><b>史源</b>庄公寤生，惊姜氏，故名曰寤生，遂恶之。爱共叔段，欲立之。（《左传·隐公元年》）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>请制不许，请京使居</h2><span class="when">及庄公即位</span></div>
+  <div class="scene">
+    <p>姜氏为段请「制」。庄公说：制是岩邑，虢叔死在那里。别的邑唯命。于是请京，使段居之，称「京城大叔」。</p>
+    <p>祭仲谏：都城过百雉，国之害也。庄公答：姜氏欲之，焉辟害？——把责任推给母亲，是纵容的第一步。</p>
+    <div class="dlg"><span class="who">祭仲</span><span class="say">「都城过百雉，国之害也。」</span></div>
+    <div class="dlg"><span class="who">郑庄公</span><span class="say">「姜氏欲之，焉辟害？」</span></div>
+    <div class="dlg"><span class="who">郑庄公</span><span class="say">「多行不义必自毙，子姑待之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「焉辟害」是装糊涂，「必自毙」是等对方自己走到死路上。</div>
+  <div class="src"><b>史源</b>请京，使居之，谓之京城大叔。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>段将袭郑，夫人将启之</h2><span class="when">二十二年</span></div>
+  <div class="scene">
+    <p>段完聚、缮甲兵、具卒乘，将袭郑；武姜将为内应。庄公闻其期，只说两个字：「可矣。」</p>
+    <p>公子吕、子封先后请早除，庄公一直等——等的不是时机，是「谁先动手」的名分。</p>
+    <div class="dlg"><span class="who">郑庄公</span><span class="say">「可矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他等的不是胜利，是让对方先越过那条线。</div>
+  <div class="src"><b>史源</b>大叔完聚，缮甲兵，具卒乘，将袭郑。夫人将启之。公闻其期，曰：「可矣。」（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>克段于鄢：一个字一个字地判</h2><span class="when">五月辛丑</span></div>
+  <div class="scene">
+    <p>命子封帅车二百乘以伐京，京叛大叔段，段入于鄢，公伐诸鄢。段出奔共。</p>
+    <p>经书「郑伯克段于鄢」。左氏逐字解释：段不弟，故不言弟；如二君，故曰克；称郑伯，讥失教也。</p>
     <div class="step">
-      <div><em>一</em>祭仲请早除：都城过百雉，国之害也。</div>
-      <div><em>二</em>公子吕请除：国不堪贰，君将若之何？</div>
-      <div><em>三</em>子封请动手：可矣，厚将得众。</div>
-      <div><em>答</em>「多行不义必自毙，子姑待之。」「无庸，将自及。」「不义不昵，厚将崩。」</div>
+      <div><em>不书弟</em>段不弟，故不言弟——不认他是弟弟</div>
+      <div><em>曰克</em>如二君，故曰克——当两国相攻来写</div>
+      <div><em>称郑伯</em>讥失教也——错在兄长没教</div>
     </div>
-    <p>三次劝，三次不动。不动不是无策，是不替对方制造理由。</p>
   </div>
-
-  <div class="act">
-    <h2>第三幕　闻其期，曰可矣</h2>
-    <p>段完聚、缮甲兵、具卒乘，将袭郑，夫人将启之。庄公探得日期，只说两字：「可矣。」</p>
-    <p>命子封帅车二百乘伐京。京人叛段，段入于鄢，公伐诸鄢。五月辛丑，段出奔共。</p>
-    <div class="src"><b>史源</b>　《左传·隐公元年》：「公闻其期，曰：『可矣！』命子封帅车二百乘以伐京。」</div>
+  <div class="effect"><b>后果</b>史书的每一个字，都在分配责任。</div>
+  <div class="src"><b>史源</b>书曰：「郑伯克段于鄢。」段不弟，故不言弟；如二君，故曰克；称郑伯，讥失教也。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>不及黄泉，无相见也</h2><span class="when">克段之后</span></div>
+  <div class="scene">
+    <p>庄公置姜氏于城颍，誓曰：「不及黄泉，无相见也。」既而悔之。</p>
+    <p>颍考叔为颍谷封人，闻之，有献于公。公赐之食，食舍肉。公问之，对曰：「君有母，臣有母，请以遗之。」</p>
+    <p>于是掘地及泉，隧而相见。公入而赋：「大隧之中，其乐也融融。」</p>
+    <div class="dlg"><span class="who">郑庄公</span><span class="say">「不及黄泉，无相见也。」</span></div>
+    <div class="dlg"><span class="who">颍考叔</span><span class="say">「若阙地及泉，隧而相见，其谁曰不然？」</span></div>
   </div>
-
-  <div class="act">
-    <h2>第四幕　置母于城颍，隧而相见</h2>
-    <p>置姜氏于城颍，誓曰：「不及黄泉，无相见也。」既而悔之。</p>
-    <p>颍考叔食舍肉，以母启之。庄公从「阙地及泉」之说，隧中相见，母子如初。</p>
-    <div class="src"><b>史源</b>　《左传·隐公元年》：「公入而赋：『大隧之中，其乐也融融！』姜出而赋：『大隧之外，其乐也泄泄！』遂为母子如初。」</div>
-  </div>
-
-  <div class="foot">本书按：此图只记时序，不作褒贬。庄公之「待」与「悔」，一书之中两见，正是《左传》写人的法子。</div>
+  <div class="effect"><b>后果</b>誓言不能收回，只能绕过去——「黄泉」被挖成了一个洞。</div>
+  <div class="src"><b>史源</b>公曰：「不及黄泉，无相见也。」既而悔之。（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>初</em><span>寤生，姜氏恶之</span></div><div class="tl-item"><em>即位</em><span>请京，段居之</span></div><div class="tl-item"><em>二十二年</em><span>段将袭郑</span></div><div class="tl-item"><em>五月</em><span>克段于鄢</span></div><div class="tl-item"><em>后</em><span>隧见，母子如初</span></div></div></div>
+<div class="after"><b>余波</b><p>《左传》第一篇，讲的不是兄弟相残，是「养」。庄公不是不知道段要反，他知道，且等；等的过程中，他把「失教」的罪名留给了自己，也留给了母亲。最后那个「隧而相见」，是全篇最温柔也最残酷的一笔：誓言还在，只是被挖穿了。</p></div>
+<div class="howto"><b>读法</b><ol><li>数一数庄公说过的话：「焉辟害」「必自毙」「可矣」——三句，三种姿态。</li><li>看左氏解经的三个字：弟、克、郑伯——每个字都在判一个人。</li><li>最后看「黄泉」：礼与誓的冲突，用一个工程解决。</li></ol></div>
+  <div class="foot">本书按：偏爱、纵容、收口、掘泉。四步走完，一国的伦理底线现了形。　润泽说 道可道之左传 · ZZ001</div>
 </div>
 </body>
 </html>

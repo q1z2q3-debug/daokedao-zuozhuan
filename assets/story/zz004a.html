@@ -3,72 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>图一 · 故事图 · 州吁之起与石碏之断</title>
+<title>图一 · 故事图 · 州吁弑君</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
-    <h1>州吁之起与石碏之断</h1>
-    <div class="sub">鲁隐公四年　·　《左传·隐公四年》　·　一场借来的胜仗与一次借来的刀</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>州吁弑君</h1>
+    <div class="sub">鲁隐公四年　·　《左传·隐公四年》　·　兵犹火也，弗戢将自焚；石碏大义灭亲</div>
   </div>
-
-  <div class="act">
-    <h2>第一幕　弑君自立</h2>
-    <p>春，卫州吁弑桓公完而自立。</p>
-    <p>——得位之易，是全书少见；得民之难，随即显形。</p>
-    <div class="src"><b>史源</b>　《左传·隐公四年》：「四年春，卫州吁弑桓公而立。」</div>
+<div class="meta"><div><b>时</b><span>隐公四年春—九月</span></div><div><b>地</b><span>卫 / 郑东门 / 濮 / 陈</span></div><div><b>人</b><span>州吁、石厚、石碏、宋殇公、陈桓公、众仲</span></div><div><b>事</b><span>弑桓公—伐郑—求觐于王—被杀于濮</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>州吁弑桓公而立</h2><span class="when">四年春</span></div>
+  <div class="scene">
+    <p>卫州吁弑桓公而自立。他是庄公的庶子，素来得宠，骄而好兵。</p>
+    <p>上位之后第一件事，是打一场仗来立威：修先君之怨于郑，且求宠于诸侯以和其民。</p>
   </div>
-
-  <div class="act">
-    <h2>第二幕　求宠于诸侯，以和其民</h2>
-    <div class="step">
-      <div><em>谋</em>修先君之怨于郑，借兵于宋、陈、蔡。</div>
-      <div><em>辞</em>「君为主，敝邑以赋与陈、蔡从。」</div>
-      <div><em>行</em>围郑东门，五日而还。秋再伐，败郑徒兵，取其禾。</div>
-    </div>
-    <p>两战皆胜，而「未能和其民」五字，一句抹尽。</p>
-    <div class="src"><b>史源</b>　《左传·隐公四年》：「诸侯之师败郑徒兵，取其禾而还。」</div>
+  <div class="effect"><b>后果</b>得位不正者的第一反应，和前一年鲁桓公一模一样：对外找承认。</div>
+  <div class="src"><b>史源</b>卫州吁弑桓公而立。（《左传·隐公四年》）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>围郑东门，五日而还</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>州吁告于宋：君若伐郑，以除君害（宋公子冯在郑），君为主，敝邑以赋与陈、蔡从。宋人许之。</p>
+    <p>于是宋、陈、蔡、卫伐郑，围其东门，五日而还。五日——打不下去，只能收。</p>
   </div>
-
-  <div class="act">
-    <h2>第三幕　众仲之对</h2>
-    <p>隐公问「州吁其成乎」，众仲答：阻兵无众，安忍无亲；众叛亲离，难以济矣。</p>
-    <p>又说「夫兵犹火也，弗戢，将自焚也」——八字定案，不待九月。</p>
-    <div class="src"><b>史源</b>　《左传·隐公四年》：「夫兵犹火也，弗戢，将自焚也。」</div>
+  <div class="effect"><b>后果</b>以战立威者，最怕战而不胜；五日而还，威没立起来。</div>
+  <div class="src"><b>史源</b>宋公、陈侯、蔡人、卫人伐郑，围其东门，五日而还。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>众仲：兵犹火也，弗戢将自焚</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>鲁隐公问众仲：卫州吁其成乎？众仲答：臣闻以德和民，不闻以乱；以乱，犹治丝而棼之也。</p>
+    <p>又说：州吁阻兵而安忍。阻兵无众，安忍无亲。众叛亲离，难以济矣。夫兵犹火也，弗戢，将自焚也。</p>
+    <div class="dlg"><span class="who">众仲</span><span class="say">「夫兵犹火也，弗戢，将自焚也。」</span></div>
   </div>
-
-  <div class="act">
-    <h2>第四幕　石碏借陈人之手</h2>
-    <div class="step">
-      <div><em>问</em>石厚问定君之位，石碏曰「王觐为可」。</div>
-      <div><em>路</em>朝陈，请陈桓公代请于王。</div>
-      <div><em>告</em>石碏使告陈：此二人实弑寡君，敢即图之。</div>
-      <div><em>果</em>陈执之；右宰丑莅杀州吁于濮，獳羊肩莅杀石厚于陈。</div>
-    </div>
-    <p>先给一条可行之路，再借路尽头的那只手。<b>「大义灭亲」</b>自此出。</p>
-    <div class="src"><b>史源</b>　《左传·隐公四年》：「石碏，纯臣也。恶州吁而厚与焉。『大义灭亲』，其是之谓乎！」</div>
+  <div class="effect"><b>后果</b>把兵比作火：不收拾它，它先烧自己。</div>
+  <div class="src"><b>史源</b>公问于众仲曰：「卫州吁其成乎？」对曰……（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>石碏：王觐为可</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>州吁未能和其民。石厚问父亲石碏如何定君位。石碏说：朝觐天子为可。</p>
+    <p>又问：怎么才能见到天子？石碏说：陈桓公方有宠于王，陈、卫方睦，若朝陈使请，必可得也。</p>
+    <p>——这是一个父亲给儿子指的、通往死路的路。</p>
+    <div class="dlg"><span class="who">石厚</span><span class="say">「何以定君？」</span></div>
+    <div class="dlg"><span class="who">石碏</span><span class="say">「王觐为可。」</span></div>
   </div>
-
-  <div class="foot">本书按：此图只记时序。石碏之断，许之者与议之者，古今皆有；其分寸在「厚与焉」三字，不在「亲可灭」。</div>
+  <div class="effect"><b>后果</b>最高明的杀局，是被杀者自己求来的。</div>
+  <div class="src"><b>史源</b>州吁未能和其民，厚问定君于石子。石子曰：「王觐为可。」（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>九月：杀州吁于濮，杀石厚于陈</h2><span class="when">九月</span></div>
+  <div class="scene">
+    <p>州吁与石厚如陈。陈人执之，请莅于卫。九月，卫人使右宰丑莅杀州吁于濮；石碏使其宰獯羊肩莅杀石厚于陈。</p>
+    <p>左氏断曰：石碏，纯臣也。恶州吁而厚与焉。大义灭亲，其是之谓乎！</p>
+    <div class="dlg"><span class="who">左氏</span><span class="say">「大义灭亲，其是之谓乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「大义灭亲」四字，从此成了中国政治伦理里最重也最痛的一句。</div>
+  <div class="src"><b>史源</b>石碏使其宰獯羊肩莅杀石厚于陈。（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>四年春</em><span>州吁弑桓公</span></div><div class="tl-item"><em>本年</em><span>围郑东门，五日而还</span></div><div class="tl-item"><em>本年</em><span>众仲论兵犹火</span></div><div class="tl-item"><em>九月</em><span>杀州吁于濮，杀石厚于陈</span></div></div></div>
+<div class="after"><b>余波</b><p>石碏的计，是把国家机器借来杀自己的儿子。他不是不爱厚，是知道厚跟着州吁，早晚也是一死。左氏给他两个字：「纯臣」。这不是褒奖，是一个把人伦切开的位置——大义灭亲之所以流传，正因为它太疼。</p></div>
+<div class="howto"><b>读法</b><ol><li>看州吁的第一步：伐郑以求诸侯之宠——与鲁桓公修好于郑，是同一套逻辑。</li><li>读众仲「兵犹火也」：兵器的第一属性是失控。</li><li>最后看石碏：他给儿子指的「王觐」，正是杀他的路。</li></ol></div>
+  <div class="foot">本书按：弑君、伐郑、灭亲，一年之内三事。兵犹火也，弗戢，将自焚。　润泽说 道可道之左传 · ZZ004</div>
 </div>
 </body>
 </html>

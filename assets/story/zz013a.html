@@ -5,33 +5,116 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>图一 · 故事图 · 郜鼎入庙</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
     <h1>郜鼎入庙</h1>
-    <div class="sub">鲁桓公二年　·　《左传·桓公二年》　·　一件赃物摆进殿堂</div>
+    <div class="sub">鲁桓公二年　·　《左传·桓公二年》　·　一件赃物，被摆进了祖宗的殿堂</div>
   </div>
-
-  <div class="foot">本书按：本年一条赂、一条会、一条谏。赂入庙，则百官象之，其又何诛焉。</div>
+<div class="meta"><div><b>时</b><span>桓公二年春—夏四月</span></div><div><b>地</b><span>宋（商丘）→ 稷（会盟）→ 鲁大庙</span></div><div><b>人</b><span>华父督、宋殇公、孔父嘉、鲁桓公、臧哀伯</span></div><div><b>事</b><span>弑君—行赂—会盟—纳鼎于庙</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>宋国：一句话引出的两桩弑</h2><span class="when">二年春</span></div>
+  <div class="scene">
+    <p>华父督攻孔氏，杀了孔父，夺了他的妻子。殇公发怒，督害怕，索性把国君也杀了。</p>
+    <p>左氏引「君子」评：督先有「无君之心」，然后才动手，所以经先书「弑其君」——先定心，再定事。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「督为有无君之心，而后动于恶，故先书弑其君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>史书的顺序，是心的顺序：先有「不把君当君」，才有「杀君」。</div>
+  <div class="src"><b>史源</b>宋督攻孔氏，杀孔父而取其妻。公怒，督惧，遂弑殇公。（《左传·桓公二年》）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>十年十一战：民不堪命</h2><span class="when">二年春（追叙）</span></div>
+  <div class="scene">
+    <p>宋殇公在位十年，打了十一仗，民力已尽。孔父嘉做司马，督做大宰。</p>
+    <p>督借民怨先放话：「都是司马造成的。」——把制度性的疲惫，推给一个人；人一死，怨就有了出口。</p>
+    <div class="dlg"><span class="who">华父督</span><span class="say">「司马则然。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>找一个替罪的人，比改一套制度容易得多。</div>
+  <div class="src"><b>史源</b>宋殇公立，十年十一战，民不堪命……故因民之不堪命，先宣言曰：「司马则然。」（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>稷之会：以「成」宋乱</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>鲁、齐、陈、郑会于稷。经书「以成宋乱」——「成」是平，也是「成全」。</p>
+    <p>实际是：各国都收了宋国的赂，于是承认了华氏的政权，把公子冯从郑国迎回来立为宋公。</p>
+  </div>
+  <div class="effect"><b>后果</b>一场「平乱」的会盟，内容是分赃与承认。</div>
+  <div class="src"><b>史源</b>会于稷，以成宋乱，为赂故立华氏也。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>夏四月：取鼎，纳于大庙</h2><span class="when">四月戊申</span></div>
+  <div class="scene">
+    <p>郜国的大鼎，被宋国拿来行赂，转到了鲁国手里。鲁国收下，还把它摆进祖庙。</p>
+    <p>左氏只写五个字断之：「非礼也。」不解释，因为下一段有人替它解释。</p>
+  </div>
+  <div class="effect"><b>后果</b>赃物一旦进入正式的陈列，它就不再是赃物，而是样板。</div>
+  <div class="src"><b>史源</b>夏四月，取郜大鼎于宋。戊申，纳于大庙，非礼也。（同上）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>臧哀伯：昭德塞违</h2><span class="when">四月</span></div>
+  <div class="scene">
+    <p>臧哀伯进谏，从「清庙茅屋」讲到「三辰旂旗」，把庙里的每一件器物都读成一句制度：俭、度、数、文、物、声、明。</p>
+    <p>他说：君是把百官「照」出来的人。你今天把一件违礼之器摆进庙，就是明示百官可以照做。</p>
+    <div class="dlg"><span class="who">臧哀伯</span><span class="say">「国家之败，由官邪也；官之失德，宠赂章也。郜鼎在庙，章孰甚焉？」</span></div>
+    <div class="dlg"><span class="who">周内史</span><span class="say">「臧孙达其有后于鲁乎！君违，不忘谏之以德。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>公不听。鲁国的庙里，从此摆着一件来路不正的鼎。</div>
+  <div class="src"><b>史源</b>君人者将昭德塞违，以临照百官……（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>元年</em><span>宋督杀孔父、弑殇公</span></div><div class="tl-item"><em>三月</em><span>稷之会，以成宋乱</span></div><div class="tl-item"><em>四月</em><span>取郜大鼎，纳于大庙</span></div><div class="tl-item"><em>本年</em><span>臧哀伯谏，公不听</span></div><div class="tl-item"><em>此后</em><span>鲁多受赂之讥</span></div></div></div>
+<div class="after"><b>余波</b><p>这一格的分量不在「贪」，在「示范」。臧哀伯全篇不说一句「你不该贪」，只反复说「百官看着」。制度不是被一件坏事毁掉的，是被一件被追认的坏事毁掉的。</p></div>
+<div class="howto"><b>读法</b><ol><li>数一数臧哀伯列举的七类器物：俭、度、数、文、物、声、明——这是一份「制度清单」。</li><li>看他最后一句为什么用问句：「章孰甚焉？」问句比断定更狠，因为它逼你自己回答。</li><li>再看「周内史」的评：他不论对错，只论「有后」——一个敢谏的家，会有后。</li></ol></div>
+  <div class="foot">本书按：一赂一会一谏，皆小，皆记。赂入庙，则百官象之，其又何诛焉。　润泽说 道可道之左传 · ZZ013</div>
 </div>
 </body>
 </html>

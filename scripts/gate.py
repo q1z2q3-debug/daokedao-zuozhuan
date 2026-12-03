@@ -72,6 +72,19 @@ if os.path.exists('book/index.json'):
     if len(d['chapters']) != N:
         fails.append('index.json 条目 %d ≠ %d' % (len(d['chapters']), N))
 
+
+# 故事图空壳检查：本仓曾因 body 未拼接，ZZ005–ZZ018 故事页只剩页眉页脚（1884 字节、零分幕）
+for p in sorted(glob.glob('docs/fig/zz*.html')):
+    t = open(p, encoding='utf-8').read()
+    n_act = t.count('<div class="act')
+    if n_act < 4:
+        fails.append('故事图空壳：%s 仅 %d 幕、%d 字节' % (p, n_act, len(t.encode('utf-8'))))
+    if len(t.encode('utf-8')) < 4500:
+        fails.append('故事图过薄：%s %d 字节' % (p, len(t.encode('utf-8'))))
+    for tag in ('class="effect"', 'class="src"', 'class="tl"', 'class="after"', 'class="howto"'):
+        if tag not in t:
+            fails.append('故事图缺块：%s 无 %s' % (p, tag))
+
 print('守门：%d 项问题' % len(fails))
 for f in fails[:20]:
     print(' -', f)

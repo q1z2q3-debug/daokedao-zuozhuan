@@ -3,70 +3,105 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>图一 · 故事图 · 向姜与三盟</title>
+<title>图一 · 故事图 · 莒人入向</title>
 <style>
-html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;font-family:"Noto Serif SC","Songti SC",serif}
-.page{max-width:860px;margin:0 auto;padding:34px 30px 40px;box-sizing:border-box}
-.head{border-bottom:1px solid #DCD5C8;padding-bottom:14px;margin-bottom:22px}
-.kicker{font-size:12px;letter-spacing:.22em;color:#9A4B2A}
-h1{font-size:25px;margin:8px 0 4px;letter-spacing:.06em}
-.sub{font-size:13px;color:#7C6D5C;letter-spacing:.06em}
-.act{margin:0 0 26px;padding-left:20px;border-left:2px solid #E2D9C8}
-.act h2{font-size:13px;letter-spacing:.18em;color:#9A4B2A;margin:0 0 8px;font-weight:600}
-.act p{font-size:15.5px;line-height:1.95;margin:0 0 10px;text-align:justify}
-.src{font-size:12.5px;color:#8A7E6D;line-height:1.8;margin:10px 0 0;padding:9px 12px;background:#F1ECE2;border-left:2px solid #C9BFAC}
-.src b{color:#6B6155;font-weight:600;letter-spacing:.06em}
-.step{border:1px solid #DCD5C8;background:#FBF8F1;margin:12px 0 0}
-.step div{padding:10px 14px;border-bottom:1px solid #EDE6DA;font-size:14px;line-height:1.85}
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
 .step div:last-child{border-bottom:none}
-.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.1em}
-.foot{border-top:1px solid #DCD5C8;padding-top:12px;font-size:12px;color:#8A7E6D;letter-spacing:.08em}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
 </style>
 </head>
 <body>
 <div class="page">
   <div class="head">
-    <div class="kicker">图一 · 故事图</div>
-    <h1>向姜与三盟</h1>
-    <div class="sub">鲁隐公二年　·　《左传·隐公二年》　·　小事如何长成兵事</div>
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>莒人入向</h1>
+    <div class="sub">鲁隐公二年　·　《左传·隐公二年》　·　一个妇人的不安，一场灭国的兵，三次盟</div>
   </div>
-
-  <div class="act">
-    <h2>第一幕　向姜不安莒而归</h2>
-    <p>莒子从向国娶妻，称向姜。向姜在莒不安心，回了向国。</p>
-    <p>——一段婚姻不和，只在传里占一句话。</p>
-    <div class="src"><b>史源</b>　《左传·隐公二年》：「莒子娶于向，向姜不安莒而归。」</div>
+<div class="meta"><div><b>时</b><span>隐公二年春—冬</span></div><div><b>地</b><span>潜 / 向 / 极 / 密</span></div><div><b>人</b><span>隐公、戎、莒子、向姜、纪裂繻、无骇</span></div><div><b>事</b><span>会戎于潜—莒入向—入极—纪逆女—盟于密</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>会戎于潜：修惠公之好</h2><span class="when">二年春</span></div>
+  <div class="scene">
+    <p>公会戎于潜，修惠公之好——新君即位，先接上先君的人情。</p>
+    <p>隐公元年「不书即位」，传曰「摄也」：他不是正式即位，是替年幼的桓公摄政。整卷隐公，都在这个「摄」字下写。</p>
   </div>
-
-  <div class="act">
-    <h2>第二幕　莒人入向</h2>
-    <div class="step">
-      <div><em>书</em>夏五月，莒人入向。</div>
-      <div><em>义</em>入者，得而不居——攻进去，不占其国。</div>
-      <div><em>实</em>以姜氏还。</div>
-    </div>
-    <p>经只四字，传补一句「以姜氏还」，起因结果都在。兵不为地，为一女子。</p>
+  <div class="effect"><b>后果</b>摄位之君，一切外交都要挂在先君名下。</div>
+  <div class="src"><b>史源</b>二年春，公会戎于潜，修惠公之好也。（《左传·隐公二年》）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>向姜不安莒而归</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>莒子娶于向。向姜在莒不安，回了娘家。</p>
+    <p>「不安」两个字极轻，后果极重：一个妇人的不适，成了两国开兵的由头。</p>
   </div>
-
-  <div class="act">
-    <h2>第三幕　三处盟会</h2>
-    <div class="step">
-      <div><em>潜</em>公会戎于潜，修惠公之好也。戎请盟，公辞。</div>
-      <div><em>唐</em>秋，盟于唐，复修戎好也。</div>
-      <div><em>密</em>纪子帛、莒子盟于密，鲁故也。</div>
-    </div>
-    <p>一年三会盟，皆「修旧好」与「为鲁故」。强者未起之时，弱者的活法就是不断续约。</p>
-    <div class="src"><b>史源</b>　《左传·隐公二年》：「冬，纪子帛、莒子盟于密，鲁故也。」</div>
+  <div class="effect"><b>后果</b>史书常把大战的起头，写成一个人的不适。</div>
+  <div class="src"><b>史源</b>莒子娶于向，向姜不安莒而归。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>夏：莒人入向，以姜氏还</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>莒人入向，把姜氏带回去了。经书「入」，是入其国而不有其地——兵进去了，国还在。</p>
+    <p>同夏，司空无骇帅师入极。一夜之间，两个小国被「入」。</p>
   </div>
-
-  <div class="act">
-    <h2>第四幕　郑人伐卫</h2>
-    <p>去岁的兄弟之争，今年换了国界：共叔段之子公孙滑奔卫，卫人为之伐郑。</p>
-    <p>——一个人的失败，变成一群人的理由；一国之乱，变成两国之兵。</p>
-    <div class="src"><b>史源</b>　《左传·隐公二年》：「郑人伐卫，讨公孙滑之乱也。」</div>
+  <div class="effect"><b>后果</b>「入」与「灭」不同：入是兵临，灭是国除。史官分得很清。</div>
+  <div class="src"><b>史源</b>夏，莒人入向，以姜氏还。（同上）</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>九月：纪裂繻来逆女</h2><span class="when">九月</span></div>
+  <div class="scene">
+    <p>纪裂繻来迎娶鲁女。传曰「卿为君逆也」——派卿来迎，是为国君迎妻，礼数不轻。</p>
+    <p>冬，纪子帛、莒子盟于密，为鲁故也——纪与莒结盟，是为了鲁国。</p>
   </div>
-
-  <div class="foot">本书按：本年无大战，然「入向」「伐卫」二事，皆自前年之隙生。读《左传》须记：兵事多起于人事。</div>
+  <div class="effect"><b>后果</b>婚事、兵事、盟事，一年之内互为因果。</div>
+  <div class="src"><b>史源</b>九月，纪裂繻来逆女，卿为君逆也。（同上）</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>会戎于潜，修先君之好</span></div><div class="tl-item"><em>夏</em><span>莒入向，以姜氏还</span></div><div class="tl-item"><em>夏</em><span>无骇入极</span></div><div class="tl-item"><em>九月</em><span>纪裂繻逆女</span></div><div class="tl-item"><em>冬</em><span>纪莒盟于密</span></div></div></div>
+<div class="after"><b>余波</b><p>这一格的三次盟（潜、密、以及纪鲁之婚），都在做同一件事：用关系把位子稳住。而两次「入」，说明关系不稳时，兵比盟快。隐公摄位，凡事都要绕一圈——这就是「摄」的代价。</p></div>
+<div class="howto"><b>读法</b><ol><li>先记住「摄」字：隐公不是正式即位，整卷的权力都带一个引号。</li><li>看「入」与「灭」的分法：一字之差，一国存亡。</li><li>把向姜一事当作典型：史书如何把结构性的冲突，写成一个人的动作。</li></ol></div>
+  <div class="foot">本书按：会、入、逆、盟，一年四事。摄位之君的外交，处处要挂先君之名。　润泽说 道可道之左传 · ZZ002</div>
 </div>
 </body>
 </html>
