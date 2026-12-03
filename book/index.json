@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.56",
- "count": 56,
+ "version": "0.1.57",
+ "count": 57,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 745647,
- "section_total": 784,
+ "full_bytes": 764226,
+ "section_total": 798,
  "sections": [
   "章旨",
   "经传",
@@ -27,7 +27,7 @@
  "pian": {
   "隐公": 11,
   "桓公": 18,
-  "庄公": 27
+  "庄公": 28
  },
  "chapters": [
   {
@@ -6031,7 +6031,7 @@
    "pian": "庄公",
    "pian_no": 3,
    "zhang_no": "庄公27年",
-   "title": "庄公·庄公27年",
+   "title": "庄公·庄公二十七年",
    "section_count": 14,
    "题目": "战所畜也：三处「非」讲名目，一句「畜」讲底子。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ056.md",
@@ -6046,91 +6046,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 731390,
-   "full_end": 745647,
+   "full_end": 745654,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 731422,
-     "end": 732602
+     "start": 731429,
+     "end": 732609
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 732602,
-     "end": 733559
+     "start": 732609,
+     "end": 733566
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 733559,
-     "end": 736064
+     "start": 733566,
+     "end": 736071
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 736064,
-     "end": 737053
+     "start": 736071,
+     "end": 737060
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 737053,
-     "end": 737567
+     "start": 737060,
+     "end": 737574
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 737567,
-     "end": 738378
+     "start": 737574,
+     "end": 738385
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 738378,
-     "end": 739948
+     "start": 738385,
+     "end": 739955
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 739948,
-     "end": 740476
+     "start": 739955,
+     "end": 740483
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 740476,
-     "end": 741657
+     "start": 740483,
+     "end": 741664
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 741657,
-     "end": 742005
+     "start": 741664,
+     "end": 742012
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 742005,
-     "end": 743335
+     "start": 742012,
+     "end": 743342
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 743335,
-     "end": 743924
+     "start": 743342,
+     "end": 743931
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 743924,
-     "end": 744379
+     "start": 743931,
+     "end": 744386
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 744379,
-     "end": 745647
+     "start": 744386,
+     "end": 745654
+    }
+   ]
+  },
+  {
+   "id": "ZZ057",
+   "slug": "zz057",
+   "pian": "庄公",
+   "pian_no": 3,
+   "zhang_no": "庄公28年",
+   "title": "庄公·庄公28年",
+   "section_count": 14,
+   "题目": "二五耦：三个儿子被三句真话送出了都城；乌鸦落在空营上，救了一座城。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ057.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ057.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz057.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz057.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz057a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz057a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz057b-nei-xu-ze-wai-qiu.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz057b-nei-xu-ze-wai-qiu.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 745654,
+   "full_end": 764226,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 745686,
+     "end": 746939
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 746939,
+     "end": 748818
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 748818,
+     "end": 752727
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 752727,
+     "end": 753711
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 753711,
+     "end": 754366
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 754366,
+     "end": 756124
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 756124,
+     "end": 758065
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 758065,
+     "end": 758523
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 758523,
+     "end": 759761
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 759761,
+     "end": 760216
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 760216,
+     "end": 761603
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 761603,
+     "end": 762245
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 762245,
+     "end": 762679
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 762679,
+     "end": 764226
     }
    ]
   }
