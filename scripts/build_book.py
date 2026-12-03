@@ -80,7 +80,8 @@ FRONTIS = kit.frontis(
 )
 
 SECTIONS = [("前言", "前言-读左传之前.md"), ("序", "序-为什么读左传.md"),
-            ("体例", "体例.md"), ("篇目表", "卷表.md")]
+            ("体例", "体例.md"), ("篇目表", "卷表.md"),
+            ("卷末小结 · 桓公卷", "卷末小结-桓公.md")]
 body = []
 for name, fn in SECTIONS:
     p = os.path.join(book, fn)
