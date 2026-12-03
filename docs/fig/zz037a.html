@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 及瓜而代</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>及瓜而代</h1>
+    <div class="sub">鲁庄公八年　·　《左传·庄公八年》　·　四个字，一条人命</div>
+  </div>
+<div class="meta"><div><b>时</b><span>庄公八年</span></div><div><b>地</b><span>郎 / 郕 / 葵丘 / 姑棼·贝丘</span></div><div><b>人</b><span>庄公、仲庆父、齐襄公诸儿、连称、管至父、公孙无知、徒人费</span></div><div><b>事</b><span>师次郎—围郕降齐（我实不德）—戍葵丘期而不代—姑棼遇豕—弑诸儿立无知</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>围郕：出力的是鲁，得城的是齐</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>师及齐师围郕，郕降于齐师。同围一城，而降于齐。</p>
+    <p>仲庆父请伐齐师，夺回所当得。</p>
+    <p>公曰：我实不德，齐师何罪？——认自己的不德，比争一场胜负更难。</p>
+    <div class="dlg"><span class="who">鲁庄公</span><span class="say">「我实不德，齐师何罪？罪我由己，其何不济？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君子是以善鲁庄公。</div>
+  <div class="src"><b>史源</b>夏，师及齐师围郕……君子是以善鲁庄公。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>戍葵丘：一句承诺，四个字</h2><span class="when">瓜时</span></div>
+  <div class="scene">
+    <p>齐侯使连称、管至父戍葵丘，瓜时而往，曰：「及瓜而代。」</p>
+    <p>以物候为期，是古法：承诺写进季节里。</p>
+    <p>极简单的四个字，后来成了这一年的全部祸根。</p>
+    <div class="dlg"><span class="who">齐襄公</span><span class="say">「及瓜而代。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句话许下去，就欠下了。</div>
+  <div class="src"><b>史源</b>齐侯使连称、管至父戍葵丘……曰：及瓜而代。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>公问不至：失信是三件事</h2><span class="when">期戍</span></div>
+  <div class="scene">
+    <p>到期了：公问不至——连一句慰问都没有。</p>
+    <p>请代，弗许——请求替换，不许。</p>
+    <p>不许、不问、不认：三件事叠加，戍卒成了刺客。</p>
+  </div>
+  <div class="effect"><b>后果</b>故谋作乱。四个字，是这一整段的骨头。</div>
+  <div class="src"><b>史源</b>期戍，公问不至。请代，弗许。故谋作乱。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>绌无知·间公：旧怨加新怨</h2><span class="when">—</span></div>
+  <div class="scene">
+    <p>公孙无知有宠于僖公，衣服礼秩如适；襄公一即位就削之。</p>
+    <p>连称有从妹在公宫，无宠，使间公，许以「事成，你为夫人」。</p>
+    <p>又一次许诺，又一次利用失宠者——手段与失信，同出一源。</p>
+    <div class="dlg"><span class="who">连称</span><span class="say">「捷，吾以女为夫人。」</span></div>
+  </div>
+  <div class="src"><b>史源</b>僖公之母弟曰夷仲年……使间公……</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>姑棼遇豕：鬼由债生</h2><span class="when">冬十二月</span></div>
+  <div class="scene">
+    <p>齐侯游于姑棼，田于贝丘，见大豕。从者曰：「公子彭生也。」</p>
+    <p>彭生为襄公杀鲁桓公，又被襄公所杀；豕人立而啼，不是妖，是债。</p>
+    <p>公惧，队于车，伤足丧屦——一国之君的死，从一只鞋开始。</p>
+  </div>
+  <div class="effect"><b>后果</b>其死因写在三年前。</div>
+  <div class="src"><b>史源</b>冬十二月，齐侯游于姑棼……伤足丧屦。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>徒人费：被鞭见血的人替他死了</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>反，诛屦于徒人费，弗得，鞭之见血。</p>
+    <p>贼至，费袒而示之背以取信，伏公而出，斗，死于门中。</p>
+    <p>石之纷如死于阶下；孟阳被杀于床；「非君也，不类」——贼从门下的脚认出了真君。</p>
+    <div class="dlg"><span class="who">徒人费</span><span class="say">「我奚御哉？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>遂弑之，而立无知。</div>
+  <div class="src"><b>史源</b>反，诛屦于徒人费……遂弑之，而立无知。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>师次于郎，俟陈蔡</span></div><div class="tl-item"><em>夏</em><span>围郕，郕降于齐；我实不德</span></div><div class="tl-item"><em>秋</em><span>师还，君子善庄公</span></div><div class="tl-item"><em>瓜时</em><span>许以「及瓜而代」</span></div><div class="tl-item"><em>期戍</em><span>公问不至，请代弗许，谋乱</span></div><div class="tl-item"><em>冬十二月</em><span>姑棼遇豕，伤足丧屦</span></div><div class="tl-item"><em>冬</em><span>费死门中，孟阳死床，弑诸儿，立无知</span></div></div></div>
+<div class="after"><b>余波</b><p>这一年两条线分岔：一条守信而得（庄公认不德而不伐齐师，君子善之），一条失信而死（襄公四字不兑，戍卒成刺客）。最刺人的是徒人费：被鞭见血的人，袒背取信、藏君斗死。待下如何，决定危难时谁替你死——而襄公的死，也因此更轻。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看两条线：让与失。</li><li>再看「公问不至」：失信是三件事，不是一件。</li><li>最后看费之死：下之忠，反照上之不仁。</li></ol></div>
+  <div class="foot">本书按：承诺的期限。　润泽说 道可道之左传 · ZZ037</div>
+</div>
+</body>
+</html>
