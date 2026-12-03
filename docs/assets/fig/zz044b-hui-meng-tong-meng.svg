@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">会与同盟</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">威望能开局，制度才能续命。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 会</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">北杏五国，只见一面</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 盟</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">柯地歃血，两国有誓</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 同盟</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">幽之九国，共一载书</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">九国位次即秩序</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">齐为首　·　宋次之</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">陈卫郑　·　依次而列</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">许男滑伯滕子 ·　各依本爵</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">小国列名，即得其位</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">伯</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">长也，非王</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">名分不越，四十年不倒</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">同</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">共一载书</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">可反复援引，故能续命</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：一个组织的真正成立，不在第一次开会，在第一次把会写成章程。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">十五年春，复会焉，齐始伯也。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">庄公十五年·ZZ044</text>
+</svg>
