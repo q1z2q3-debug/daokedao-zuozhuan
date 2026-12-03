@@ -89,12 +89,12 @@ for p in sorted(glob.glob('docs/fig/zz*.html')):
 warns = []
 for p in sorted(glob.glob('book/ZZ*.md')):
     t = open(p, encoding='utf-8').read()
-    if '本年经文' in t and '暂阙' in t:
+    if '经文此本未收' in t or ('本年经文' in t and '暂阙' in t):
         warns.append(os.path.basename(p).split('-')[0])
 
 print('守门：%d 项问题' % len(fails))
 if warns:
-    print('提示：%d 格经文暂阙待补 —— %s' % (len(warns), '、'.join(warns)))
+    print('提示：%d 格经文未收待回填 —— %s' % (len(warns), '、'.join(warns)))
 for f in fails[:20]:
     print(' -', f)
 raise SystemExit(1 if fails else 0)
