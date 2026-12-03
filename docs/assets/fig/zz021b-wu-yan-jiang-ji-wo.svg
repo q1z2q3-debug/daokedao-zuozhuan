@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">无厌将及我</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">贪求不止，就是把对方从「献」逼到「伐」。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 谮</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">詹父有辞，辞化为兵</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 求</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">玉已献，剑又来</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 战</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">周班后郑，六年成兵</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四事一线：破裂的四种次序</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">谮言　·　背后说坏话，最省力</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">索求　·　当面索求，最直接</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">不遇　·　约而不来，最冷</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">来战　·　动兵，最后的语言</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">怀璧其罪</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">无罪而祸在物</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">八字一条风险学</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">无厌及我</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">贪使人看见尽头</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">献与伐只差一步</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：小动作都被记住了；名分的账，账期很长。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">是无厌也。无厌，将及我。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">桓公十年·ZZ021</text>
+</svg>
