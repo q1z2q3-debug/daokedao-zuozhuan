@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">让之两种：让许与让位</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">退本身不是德，退得成才是。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 让许</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">服而舍之，使许叔居东偏</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 让位</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">将授之矣，营菟裘以老</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 分</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">一有成，一无成</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">让之成败，差在三事</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">其一　名分　·　让许有王命、有齐郑之众，故可让</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">其二　程序　·　让位只在心里定，未在朝上定</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">其三　人选　·　羽父试探，公以真话答之，反被卖</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">结局　·　许存社稷；公死于寪氏，桓公立</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">郑之自知</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">「吾子孙其覆亡之不暇」</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">知守不住，比假装守得住更近礼</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">鲁之未定</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">「为其少故也，吾将授之矣」</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">心已定而纸上未定</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：权力交接，最怕「心里定了、纸上没定」。此语古今通用。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">为其少故也，吾将授之矣。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">隐公十一年·ZZ011</text>
+</svg>
