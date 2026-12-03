@@ -1,0 +1,468 @@
+{
+ "book": "润泽说 道可道之左传",
+ "version": "0.1.63",
+ "count": 4,
+ "total": 255,
+ "license": "CC BY-NC-SA 4.0",
+ "author": "润泽（Runze）",
+ "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
+ "full_bytes": 52036,
+ "section_total": 56,
+ "sections": [
+  "章旨",
+  "经传",
+  "传文",
+  "校勘",
+  "字义与句读",
+  "今译",
+  "史要",
+  "三传异同",
+  "义理",
+  "时代之问",
+  "跨典",
+  "存疑",
+  "双卡",
+  "少年读"
+ ],
+ "pian": {
+  "隐公": 4
+ },
+ "chapters": [
+  {
+   "id": "ZZ001",
+   "slug": "zz001",
+   "pian": "隐公",
+   "pian_no": 1,
+   "zhang_no": "隐公1年",
+   "title": "隐公·隐公1年",
+   "section_count": 14,
+   "题目": "能让势自己走的人，才有资格说「可矣」；能在一句誓上回头的人，才配得上那个「可矣」。。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz001.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz001.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz001a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz001a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz001b-duo-xing-bu-yi.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz001b-duo-xing-bu-yi.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 934,
+   "full_end": 16256,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 965,
+     "end": 2031
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 2031,
+     "end": 2750
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 2750,
+     "end": 4944
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 4944,
+     "end": 5834
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 5834,
+     "end": 6934
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 6934,
+     "end": 9644
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 9644,
+     "end": 10574
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 10574,
+     "end": 11624
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 11624,
+     "end": 12457
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 12457,
+     "end": 13131
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 13131,
+     "end": 13750
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 13750,
+     "end": 14529
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 14529,
+     "end": 14933
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 14933,
+     "end": 16256
+    }
+   ]
+  },
+  {
+   "id": "ZZ002",
+   "slug": "zz002",
+   "pian": "隐公",
+   "pian_no": 1,
+   "zhang_no": "隐公2年",
+   "title": "隐公·隐公2年",
+   "section_count": 14,
+   "题目": "史书只写四个字，事里却有一个女子的不安和一个国家的兵——字数从不等于分量。。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ002.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ002.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz002.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz002.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz002a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz002a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz002b-yi-zi-zhi-qing-zhong.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz002b-yi-zi-zhi-qing-zhong.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 16256,
+   "full_end": 25368,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 16287,
+     "end": 16958
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 16958,
+     "end": 17643
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 17643,
+     "end": 18274
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 18274,
+     "end": 19000
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 19000,
+     "end": 19763
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 19763,
+     "end": 20338
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 20338,
+     "end": 21199
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 21199,
+     "end": 21712
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 21712,
+     "end": 22415
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 22415,
+     "end": 22937
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 22937,
+     "end": 23377
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 23377,
+     "end": 23872
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 23872,
+     "end": 24255
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 24255,
+     "end": 25368
+    }
+   ]
+  },
+  {
+   "id": "ZZ003",
+   "slug": "zz003",
+   "pian": "隐公",
+   "pian_no": 1,
+   "zhang_no": "隐公3年",
+   "title": "隐公·隐公3年",
+   "section_count": 14,
+   "题目": "信不出于内心，人质无用；礼若还在，条款可省。。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ003.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ003.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz003.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz003.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz003a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz003a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz003b-xin-bu-you-zhong.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz003b-xin-bu-you-zhong.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 25368,
+   "full_end": 39296,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 25399,
+     "end": 26282
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 26282,
+     "end": 26922
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 26922,
+     "end": 29211
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 29211,
+     "end": 29868
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 29868,
+     "end": 30775
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 30775,
+     "end": 33322
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 33322,
+     "end": 34244
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 34244,
+     "end": 34914
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 34914,
+     "end": 35770
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 35770,
+     "end": 36515
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 36515,
+     "end": 37112
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 37112,
+     "end": 37749
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 37749,
+     "end": 38030
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 38030,
+     "end": 39296
+    }
+   ]
+  },
+  {
+   "id": "ZZ004",
+   "slug": "zz004",
+   "pian": "隐公",
+   "pian_no": 1,
+   "zhang_no": "隐公4年",
+   "title": "隐公·隐公4年",
+   "section_count": 14,
+   "题目": "兵如火焰，不收则先烧自己；恃兵而安忍的人，位得而不可居。。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ004.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ004.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz004.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz004.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz004a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz004a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz004b-bing-you-huo.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz004b-bing-you-huo.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 39296,
+   "full_end": 52036,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 39327,
+     "end": 40253
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 40253,
+     "end": 41132
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 41132,
+     "end": 42752
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 42752,
+     "end": 43357
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 43357,
+     "end": 44209
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 44209,
+     "end": 45967
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 45967,
+     "end": 46785
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 46785,
+     "end": 47403
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 47403,
+     "end": 48251
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 48251,
+     "end": 48949
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 48949,
+     "end": 49613
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 49613,
+     "end": 50292
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 50292,
+     "end": 50621
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 50621,
+     "end": 52036
+    }
+   ]
+  }
+ ]
+}

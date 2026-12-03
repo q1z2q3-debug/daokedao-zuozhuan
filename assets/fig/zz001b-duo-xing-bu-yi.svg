@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">多行不义必自毙</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">「待」不是忍，是把对方的行事当会自己长成结果的东西。</text>
+
+  <rect x="44" y="134" width="208" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="153" font-size="11.5" fill="#9A4B2A">一 · 请制</text>
+  <text x="58" y="173" font-size="11" fill="#3A322A">不以险邑与弟</text>
+  <rect x="272" y="134" width="208" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="153" font-size="11.5" fill="#9A4B2A">二 · 请京</text>
+  <text x="286" y="173" font-size="11" fill="#3A322A">逾制而不问</text>
+  <rect x="500" y="134" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="153" font-size="11.5" fill="#9A4B2A">三 · 贰鄙</text>
+  <text x="514" y="173" font-size="11" fill="#3A322A">不斥，只等</text>
+  <text x="260" y="168" font-size="13" fill="#C9BFAC">→</text>
+  <text x="490" y="168" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">三劝不动：每一次都在换理由</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="238">祭仲　都城过百雉，国之害也　·　先王制度不可越　→　答：姜氏欲之</text>
+    <text x="44" y="258">公子吕　国不堪贰，君将若之何　·　国无二属　→　答：无庸，将自及</text>
+    <text x="44" y="278">子封　可矣，厚将得众　·　地大则人附　→　答：不义不昵，厚将崩</text>
+    <text x="44" y="298">三条理由，三种读法：礼、势、人心——庄公只答最后一条，且倒过来用</text>
+  </g>
+
+  <rect x="44" y="316" width="320" height="78" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="336" font-size="11.5" fill="#9A4B2A">算得清的一半</text>
+  <text x="58" y="356" font-size="11" fill="#3A322A">利害：京之强弱、鄙之贰属、车之乘数</text>
+  <text x="58" y="376" font-size="11" fill="#8A7E6D">这一半，庄公算到「闻其期」</text>
+
+  <rect x="396" y="316" width="320" height="78" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="336" font-size="11.5" fill="#9A4B2A">算不清的一半</text>
+  <text x="410" y="356" font-size="11" fill="#3A322A">人伦：一句誓、一位母亲、一次悔</text>
+  <text x="410" y="376" font-size="11" fill="#8A7E6D">这一半，他输在城颍，收在隧道</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">左氏断语　段不弟，故不言弟；如二君，故曰克；称郑伯，讥失教也。</text>
+  <text x="44" y="436" font-size="11" fill="#8A7E6D">罪不在「他反了」，在「本可以早教」。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">多行不义必自毙，子姑待之。</text>
+  <text x="380" y="500" font-size="12" fill="#7C6D5C" text-anchor="middle">隐公元年·ZZ001</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">兵犹火也，弗戢将自焚</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">以力立者，位得而不可居。</text>
+
+  <rect x="44" y="136" width="330" height="90" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="156" font-size="11.5" fill="#9A4B2A">阻兵</text>
+  <text x="58" y="178" font-size="11.5" fill="#3A322A">恃兵之险，以力为屏障</text>
+  <text x="58" y="198" font-size="11" fill="#8A7E6D">→ 无众：服者非心服</text>
+  <text x="58" y="216" font-size="11" fill="#8A7E6D">→ 众叛：一胜之后，无人可用</text>
+
+  <rect x="386" y="136" width="330" height="90" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="400" y="156" font-size="11.5" fill="#9A4B2A">安忍</text>
+  <text x="400" y="178" font-size="11.5" fill="#3A322A">习于残忍，以杀为常</text>
+  <text x="400" y="198" font-size="11" fill="#8A7E6D">→ 无亲：近者先惧</text>
+  <text x="400" y="216" font-size="11" fill="#8A7E6D">→ 亲离：连弑君同谋亦被卖</text>
+
+  <text x="380" y="250" font-size="12" fill="#9A4B2A" text-anchor="middle" letter-spacing="2">众叛亲离　·　难以济矣</text>
+
+  <rect x="44" y="266" width="694" height="70" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="286" font-size="11.5" fill="#9A4B2A">史证　州吁</text>
+  <text x="58" y="308" font-size="11.5" fill="#3A322A">弑桓公自立 → 借宋、陈、蔡伐郑，围东门五日而还 → 秋再伐，败郑徒兵、取其禾 → 仍「未能和其民」→ 朝陈被执，九月死于濮。</text>
+  <text x="58" y="326" font-size="11" fill="#8A7E6D">两胜未换一信；一败不待一战。</text>
+
+  <text x="44" y="362" font-size="12" fill="#9A4B2A" letter-spacing="2">石碏之断：三步，不着一兵</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="384">一　问定君 → 答「王觐为可」：给一条看似可行的正路</text>
+    <text x="44" y="404">二　行其路 → 朝陈请代请于王：把人送到别人手里</text>
+    <text x="44" y="424">三　告于陈 → 「此二人者，实弑寡君」：借陈之刀，不自举兵</text>
+  </g>
+
+  <text x="44" y="444" font-size="11" fill="#8A7E6D">本书按：石碏之许，在「厚与焉」三字——罪及其亲，非亲可灭。</text>
+
+  <line x1="44" y1="456" x2="716" y2="456" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="482" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">夫兵犹火也，弗戢，将自焚也。</text>
+  <text x="380" y="504" font-size="12" fill="#7C6D5C" text-anchor="middle">隐公四年·ZZ004</text>
+</svg>

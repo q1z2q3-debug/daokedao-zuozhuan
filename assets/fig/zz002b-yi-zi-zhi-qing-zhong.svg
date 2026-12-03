@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">一字之轻重</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">史书的字数，从不等同于事的分量。</text>
+
+  <rect x="44" y="136" width="694" height="60" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="156" font-size="11.5" fill="#9A4B2A">经 · 四字</text>
+  <text x="58" y="178" font-size="13" fill="#3A322A">「莒人入向」——攻进去，不占其国，带走一个人。</text>
+
+  <rect x="44" y="206" width="694" height="60" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="226" font-size="11.5" fill="#9A4B2A">传 · 一句</text>
+  <text x="58" y="248" font-size="13" fill="#3A322A">「以姜氏还」——兵不为地，为一女子之不安。</text>
+
+  <text x="44" y="292" font-size="12" fill="#9A4B2A" letter-spacing="2">三种字的重量</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="314">入　得而不居　·　与「灭」相对：能取其国而不居，是力有余而志不在土</text>
+    <text x="44" y="334">逆　迎也　　　·　婚礼正名之词，非今日「不顺」之义</text>
+    <text x="44" y="354">胜　克也　　　·　费伯与无骇分功，一字见两军之序</text>
+    <text x="44" y="374">盟　要信也　　·　一年三盟，皆「修旧好」，正见旧好之已疏</text>
+  </g>
+
+  <rect x="44" y="392" width="320" height="50" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="412" font-size="11.5" fill="#9A4B2A">读法一</text>
+  <text x="58" y="430" font-size="11" fill="#3A322A">以字义求之：入、逆、胜、盟，各有专诂</text>
+
+  <rect x="396" y="392" width="320" height="50" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="412" font-size="11.5" fill="#9A4B2A">读法二</text>
+  <text x="410" y="430" font-size="11" fill="#3A322A">以事求之：四个字背后，一个女子的去与回</text>
+
+  <text x="44" y="462" font-size="11" fill="#8A7E6D">本书按：两读不可废一。废字义则穿凿，废事则空疏。</text>
+
+  <line x1="44" y1="474" x2="716" y2="474" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="498" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">四个字，一个人，一场兵。</text>
+  <text x="380" y="518" font-size="12" fill="#7C6D5C" text-anchor="middle">隐公二年·ZZ002</text>
+</svg>

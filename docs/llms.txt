@@ -1,0 +1,40 @@
+# 润泽说 道可道之左传
+
+> 《左传》经传通释读本：十二公、二百五十五年、二百五十五格；每格固定十四节，经文取《春秋》经传本，传依《春秋左传正义》（杜预注 · 孔颖达疏），异文入「校勘」、异说入「存疑」。
+
+## 怎么取（先读这四条再动手）
+
+1. 通读：读 `FULL.md`（约 0.0 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
+2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。
+
+3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；回链分两种：机读取文本走 raw（`md_raw`/`page_raw_html`/`fig_raw_svg`，纯文本、跨环境稳）；人要看图必须走 Pages（`story`/`fig`）——raw 的 html/svg 以 text/plain 返回，打开是源码不是画面。
+4. 不要假设 Pages 可达：部分抓取环境会拦 `github.io`；raw 一侧始终可用。
+
+## 已知限制
+
+- 单篇 md 内两处图以 Markdown 链接给出（raw），SVG 本体在 `fig_raw_svg`。
+- `fig`（SVG）为 760×540；故事图页内联高度按 1560 px 预留（`story_min_height`）。
+- 断语在每篇末「本篇题目」一行；引用时请连断语一并引。
+- 故事图是 HTML：给读者看必须用 `story`（Pages）；把 `story_raw_html` 贴进渲染器只会得到源码。
+
+## 授权与签名
+
+- APK 长期沿用 debug 证书（SHA-256 `25bfd298…`），不做正式 release 证书；代价是保留 `.debug.keystore` 即可覆盖升级，keystore 丢失则同包名无法直升。
+
+## 入口
+
+- 合卷：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md
+- 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/index.json
+- 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md … ZZ064.md
+- 站点卷首：https://q1z2q3-debug.github.io/daokedao-zuozhuan/book.html
+- 版本：v0.1.63；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+
+## 逐篇（源文）
+
+
+### 隐公（4 章）
+
+- ZZ001 隐公·隐公1年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md
+- ZZ002 隐公·隐公2年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ002.md
+- ZZ003 隐公·隐公3年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ003.md
+- ZZ004 隐公·隐公4年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ004.md

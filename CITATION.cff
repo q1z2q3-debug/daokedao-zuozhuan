@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "润泽说 道可道之左传"
+type: book
+authors:
+  - family-names: 乔
+    given-names: 忠
+    alias: 润泽（Runze）
+version: 0.1.0
+date-released: 2026-12-02
+license: CC-BY-NC-SA-4.0
+repository-code: https://github.com/q1z2q3-debug/daokedao-zuozhuan
+url: https://q1z2q3-debug.github.io/daokedao-zuozhuan/
+abstract: "《左传》十三篇通释读本：十三篇为卷、文意为章，共六十四章，每章十四节，双图双版。"
