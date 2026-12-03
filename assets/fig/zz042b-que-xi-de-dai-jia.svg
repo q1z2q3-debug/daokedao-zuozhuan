@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">缺席的代价</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">不来，就要付代价——制度从第一次处置违规者开始。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 会</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">北杏五国，鲁不与</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 灭</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">遂不至，夏即灭</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 平</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">柯之盟，始及齐平</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">一年三步</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">会　·　齐、宋、陈、蔡、邾</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">不与　·　经不书「公」</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">灭　·　遂以小国先当其锋</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">平　·　鲁一年之内转向</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">名义</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">以平宋乱</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">名义对，阻力小</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">分寸</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">始及齐平</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">不曰「服」，曰「平」</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：规则的有效性，从第一次对违规者的处置开始计算。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">公会齐侯盟于柯，始及齐平也。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">庄公十三年·ZZ042</text>
+</svg>
