@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">君举必书</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">位置越高，可做的事反而越少。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">鲁 · 观社</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">五事之外，君不举</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">鲁 · 丹楹</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">饰庙娶妇，理由正当</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">晋 · 谮富</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">借群公子之手削群</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">一张清单，一支笔</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">会：训上下之则，制财用之节</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">朝：正班爵，帅长幼之序</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">征伐：讨其不然；朝王、巡守：大习之</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">五事之外，即「不法」</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">书／观</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">君举必书／后嗣何观</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">记而不法，玷不可磨</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">次序／借刀</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">先除最富／与群谋之</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">让对手替自己下手</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：你做的事一定会被记下来——记的人可能是下属、对手，或你的孩子。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">君举必书，书而不法，后嗣何观？</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">庄公二十三年·ZZ052</text>
+</svg>
