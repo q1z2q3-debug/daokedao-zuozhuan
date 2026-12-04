@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 吉凶由人</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>吉凶由人</h1>
+    <div class="sub">鲁僖公十六年　·　《左传·僖公十六年》　·　五块石头和六只鸟，都不肯替人说话</div>
+  </div>
+<div class="meta"><div><b>时</b><span>僖公十六年</span></div><div><b>地</b><span>宋都；狐厨、受铎、昆都；淮；鄫</span></div><div><b>人</b><span>宋襄公、周内史叔兴、齐桓公、太子华、公子季友、狄、周襄王</span></div><div><b>事</b><span>陨石于宋五、六鹢退飞；叔兴「是阴阳之事，非吉凶所生也。吉凶由人」；齐伐厉不克；狄侵晋「因晋败也」；齐征诸侯戍周；郑杀子华；淮之会谋鄫东略，城鄫役人病，夜呼「齐有乱」而不果城</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>陨石于宋五，陨星也</h2><span class="when">春王正月戊申朔</span></div>
+  <div class="scene">
+    <p>五块石头落在宋。</p>
+    <p>传只用七个字解释：「陨石于宋五，陨星也。」</p>
+    <p>不写「异」，只写「星」。</p>
+  </div>
+  <div class="effect"><b>后果</b>不引申，才是态度。</div>
+  <div class="src"><b>史源</b>十六年春，陨石于宋五，陨星也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>六鹢退飞，风也</h2><span class="when">是月</span></div>
+  <div class="scene">
+    <p>六只鹢倒退着飞过宋都。</p>
+    <p>「六鹢退飞，过宋都，风也。」</p>
+    <p>一句「风也」，把神迹还原成气象。</p>
+  </div>
+  <div class="effect"><b>后果</b>五字，风把神迹吹散了。</div>
+  <div class="src"><b>史源</b>六鹢退飞，过宋都，风也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>是何祥也？吉凶焉在</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>周内史叔兴聘于宋，恰逢二异。</p>
+    <p>宋襄公问他。</p>
+    <p>问句本身，就把天象当成了人事的答案纸。</p>
+    <div class="dlg"><span class="who">宋襄公</span><span class="say">「是何祥也？吉凶焉在？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>问法一错，答得再准也是废的。</div>
+  <div class="src"><b>史源</b>宋襄公问焉，曰：是何祥也？吉凶焉在？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>三句都应验了</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「今兹鲁多大丧」——本年经书三丧。</p>
+    <p>「明年齐有乱」——齐桓之死、五公子争立。</p>
+    <p>「君将得诸侯而不终」——泓之战伤股而卒。</p>
+    <div class="dlg"><span class="who">叔兴</span><span class="say">「今兹鲁多大丧，明年齐有乱，君将得诸侯而不终。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>最准的三句，是他不肯认的三句。</div>
+  <div class="src"><b>史源</b>对曰：今兹鲁多大丧，明年齐有乱，君将得诸侯而不终。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>君失问</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>退而告人，第一句是「君失问」。</p>
+    <p>三个字，是全书对灾异之问的评语。</p>
+    <p>不是君问得无礼，是问得不对题。</p>
+    <div class="dlg"><span class="who">叔兴</span><span class="say">「君失问。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把提问者的责任点出来。</div>
+  <div class="src"><b>史源</b>退而告人曰：君失问。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>是阴阳之事，非吉凶所生也</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>天象有它的因，人事有它的因。</p>
+    <p>「是阴阳之事，非吉凶所生也。」</p>
+    <p>两者不互证。</p>
+  </div>
+  <div class="effect"><b>后果</b>把天象拆成物，就是把人间留给人。</div>
+  <div class="src"><b>史源</b>是阴阳之事，非吉凶所生也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>吉凶由人</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>四字，本年断语。</p>
+    <p>上一年韩简说「职竞由人」，这一年叔兴说「吉凶由人」。</p>
+    <p>占卜与天象，都被放在「人」的后面。</p>
+    <div class="dlg"><span class="who">叔兴</span><span class="say">「吉凶由人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>连用两年，一句系于筮，一句系于星。</div>
+  <div class="src"><b>史源</b>吉凶由人，吾不敢逆君故也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">08</span><h2>吾不敢逆君故也：当面说礼，退后说实</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>他不是不敢说真话。</p>
+    <p>他是不肯在错的问法里给真答案。</p>
+    <p>「吾不敢逆君故也。」</p>
+  </div>
+  <div class="effect"><b>后果</b>一个「礼」字，隔开了两处说话。</div>
+  <div class="src"><b>史源</b>吾不敢逆君故也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>齐伐厉不克</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>上年诸侯「次于匡以待之」，救徐。</p>
+    <p>本年「齐伐厉不克，救徐而还」。</p>
+    <p>救到最后，是不克而还。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸业的余力，写在「不克」二字。</div>
+  <div class="src"><b>史源</b>夏，齐伐厉不克，救徐而还。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>狄侵晋：因晋败也</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「取狐厨、受铎，涉汾，及昆都。」</p>
+    <p>一条水路，写出了晋国的空。</p>
+    <p>「因晋败也」——四个字，韩原的余震。</p>
+  </div>
+  <div class="effect"><b>后果</b>一国被俘了君，邻狄就敢涉汾。</div>
+  <div class="src"><b>史源</b>秋，狄侵晋，取狐厨、受铎，涉汾，及昆都，因晋败也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">11</span><h2>齐征诸侯而戍周</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「王以戎难告于齐。」</p>
+    <p>「齐征诸侯而戍周。」</p>
+    <p>霸主的最后一项常职能：替王守门。</p>
+  </div>
+  <div class="effect"><b>后果</b>王室有事，仍要告齐。</div>
+  <div class="src"><b>史源</b>王以戎难告于齐，齐征诸侯而戍周。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>郑杀子华</h2><span class="when">冬十一月乙卯</span></div>
+  <div class="scene">
+    <p>上年子华请去三族、请以郑为内臣。</p>
+    <p>管仲三驳，齐侯辞焉，子华得罪。</p>
+    <p>本年「郑杀子华」。</p>
+  </div>
+  <div class="effect"><b>后果</b>想借外力上位的人：先被外力抛弃，再被本国清算。</div>
+  <div class="src"><b>史源</b>冬十一月乙卯，郑杀子华。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">13</span><h2>会于淮：谋鄫，且东略也</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>八国诸侯会于淮。</p>
+    <p>「谋鄫，且东略也。」</p>
+    <p>「东略」二字，是齐桓晚年的方向。</p>
+  </div>
+  <div class="effect"><b>后果</b>会盟的目标，已经从此前的「救」变成「略」。</div>
+  <div class="src"><b>史源</b>十二月，会于淮，谋鄫，且东略也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">14</span><h2>城鄫，役人病</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>筑鄫城，役夫疲病。</p>
+    <p>一句「役人病」，比任何讥刺都重。</p>
+    <p>八个国家的城，压在役夫的肩上。</p>
+  </div>
+  <div class="effect"><b>后果</b>城的进度，是役政的体温计。</div>
+  <div class="src"><b>史源</b>城鄫，役人病。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>一声夜呼，喝停八国之师</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>「有夜登丘而呼曰：齐有乱。」</p>
+    <p>「不果城而还。」</p>
+    <p>没有敌军，没有败报，只有一句没头没尾的话。</p>
+    <div class="dlg"><span class="who">役人</span><span class="say">「齐有乱！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>齐桓的威，先在心里塌了，才在鄫城下塌。</div>
+  <div class="src"><b>史源</b>有夜登丘而呼曰：齐有乱。不果城而还。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春正月</em><span>陨石于宋五；六鹢退飞过宋都</span></div><div class="tl-item"><em>春</em><span>叔兴聘宋，「吉凶由人」</span></div><div class="tl-item"><em>三月</em><span>公子季友卒</span></div><div class="tl-item"><em>夏</em><span>齐伐厉不克，救徐而还</span></div><div class="tl-item"><em>秋</em><span>狄侵晋，取狐厨、受铎，涉汾及昆都</span></div><div class="tl-item"><em>秋</em><span>王告戎难，齐征诸侯戍周</span></div><div class="tl-item"><em>十一月</em><span>郑杀子华</span></div><div class="tl-item"><em>十二月</em><span>会于淮，谋鄫东略；城鄫役人病，夜呼而还</span></div></div></div>
+<div class="after"><b>余波</b><p>僖公十六年在整部《左传》里是个小格，却是全书立场最清楚的一格：天象只被拆成「星」与「风」两个词，吉凶被交还给人。同一年，齐桓的霸业在「不克」「役人病」「齐有乱」三处悄悄漏水；晋国在韩原之后，连狄人都挡不住。天没有变，变的是人。</p></div>
+<div class="howto"><b>读法</b><ol><li>记七个字：「陨石于宋五，陨星也。」</li><li>记五个字：「六鹢退飞，风也。」</li><li>记四个字：「吉凶由人。」</li></ol></div>
+  <div class="foot">本书按：不肯把天拉来给人做保人，是一种分寸。　润泽说 道可道之左传 · ZZ079</div>
+</div>
+</body>
+</html>

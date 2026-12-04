@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.80",
- "count": 78,
+ "version": "0.1.81",
+ "count": 79,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1146685,
- "section_total": 1092,
+ "full_bytes": 1162906,
+ "section_total": 1106,
  "sections": [
   "章旨",
   "经传",
@@ -29,7 +29,7 @@
   "桓公": 18,
   "庄公": 32,
   "闵公": 2,
-  "僖公": 15
+  "僖公": 16
  },
  "chapters": [
   {
@@ -8431,7 +8431,7 @@
    "pian": "僖公",
    "pian_no": 5,
    "zhang_no": "僖公15年",
-   "title": "僖公·僖公15年",
+   "title": "僖公·僖公十五年",
    "section_count": 14,
    "题目": "愎谏违卜：五条赖掉的账，在韩原的泥里一次结清。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ078.md",
@@ -8446,91 +8446,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1104387,
-   "full_end": 1146685,
+   "full_end": 1146689,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1104419,
-     "end": 1109079
+     "start": 1104423,
+     "end": 1109083
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1109079,
-     "end": 1115438
+     "start": 1109083,
+     "end": 1115442
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1115438,
-     "end": 1126576
+     "start": 1115442,
+     "end": 1126580
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1126576,
-     "end": 1127943
+     "start": 1126580,
+     "end": 1127947
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1127943,
-     "end": 1129054
+     "start": 1127947,
+     "end": 1129058
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1129054,
-     "end": 1135227
+     "start": 1129058,
+     "end": 1135231
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1135227,
-     "end": 1137377
+     "start": 1135231,
+     "end": 1137381
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1137377,
-     "end": 1137976
+     "start": 1137381,
+     "end": 1137980
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1137976,
-     "end": 1139481
+     "start": 1137980,
+     "end": 1139485
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1139481,
-     "end": 1139951
+     "start": 1139485,
+     "end": 1139955
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1139951,
-     "end": 1142097
+     "start": 1139955,
+     "end": 1142101
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1142097,
-     "end": 1143322
+     "start": 1142101,
+     "end": 1143326
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1143322,
-     "end": 1143888
+     "start": 1143326,
+     "end": 1143892
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1143888,
-     "end": 1146685
+     "start": 1143892,
+     "end": 1146689
+    }
+   ]
+  },
+  {
+   "id": "ZZ079",
+   "slug": "zz079",
+   "pian": "僖公",
+   "pian_no": 5,
+   "zhang_no": "僖公16年",
+   "title": "僖公·僖公16年",
+   "section_count": 14,
+   "题目": "吉凶由人：五块石头和六只鸟，都不肯替人说话。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ079.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ079.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz079.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz079.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz079a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz079a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz079b-ji-xiong-you-ren.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz079b-ji-xiong-you-ren.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 1146689,
+   "full_end": 1162906,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 1146721,
+     "end": 1148546
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 1148546,
+     "end": 1149591
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 1149591,
+     "end": 1152207
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 1152207,
+     "end": 1152772
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 1152772,
+     "end": 1153360
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 1153360,
+     "end": 1154161
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 1154161,
+     "end": 1155531
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 1155531,
+     "end": 1156019
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 1156019,
+     "end": 1157457
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 1157457,
+     "end": 1157876
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 1157876,
+     "end": 1160157
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 1160157,
+     "end": 1160919
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 1160919,
+     "end": 1161425
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 1161425,
+     "end": 1162906
     }
    ]
   }
