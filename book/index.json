@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.63",
- "count": 62,
+ "version": "0.1.64",
+ "count": 63,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 825839,
- "section_total": 868,
+ "full_bytes": 849191,
+ "section_total": 882,
  "sections": [
   "章旨",
   "经传",
@@ -28,7 +28,7 @@
   "隐公": 11,
   "桓公": 18,
   "庄公": 32,
-  "闵公": 1
+  "闵公": 2
  },
  "chapters": [
   {
@@ -6686,7 +6686,7 @@
    "pian": "闵公",
    "pian_no": 4,
    "zhang_no": "闵公1年",
-   "title": "闵公·闵公1年",
+   "title": "闵公·闵公元年",
    "section_count": 14,
    "题目": "本必先颠：鲁之所以动不得，不是因为它强，是因为它还守着规矩。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ062.md",
@@ -6701,91 +6701,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 811806,
-   "full_end": 825839,
+   "full_end": 825841,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 811837,
-     "end": 812844
+     "start": 811839,
+     "end": 812846
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 812844,
-     "end": 814006
+     "start": 812846,
+     "end": 814008
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 814006,
-     "end": 816679
+     "start": 814008,
+     "end": 816681
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 816679,
-     "end": 817164
+     "start": 816681,
+     "end": 817166
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 817164,
-     "end": 817795
+     "start": 817166,
+     "end": 817797
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 817795,
-     "end": 818951
+     "start": 817797,
+     "end": 818953
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 818951,
-     "end": 820221
+     "start": 818953,
+     "end": 820223
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 820221,
-     "end": 820719
+     "start": 820223,
+     "end": 820721
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 820719,
-     "end": 821867
+     "start": 820721,
+     "end": 821869
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 821867,
-     "end": 822283
+     "start": 821869,
+     "end": 822285
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 822283,
-     "end": 823484
+     "start": 822285,
+     "end": 823486
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 823484,
-     "end": 824057
+     "start": 823486,
+     "end": 824059
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 824057,
-     "end": 824455
+     "start": 824059,
+     "end": 824457
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 824455,
-     "end": 825839
+     "start": 824457,
+     "end": 825841
+    }
+   ]
+  },
+  {
+   "id": "ZZ063",
+   "slug": "zz063",
+   "pian": "闵公",
+   "pian_no": 4,
+   "zhang_no": "闵公2年",
+   "title": "闵公·闵公2年",
+   "section_count": 14,
+   "题目": "所好即所亡：卫国的禄位给了鹤，晋国的兵给了不被信任的太子。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ063.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ063.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz063.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz063.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz063a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz063a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz063b-suo-hao-ji-suo-wang.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz063b-suo-hao-ji-suo-wang.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 825841,
+   "full_end": 849191,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 825872,
+     "end": 827204
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 827204,
+     "end": 830857
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 830857,
+     "end": 835647
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 835647,
+     "end": 836420
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 836420,
+     "end": 837182
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 837182,
+     "end": 840283
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 840283,
+     "end": 842680
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 842680,
+     "end": 843357
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 843357,
+     "end": 844492
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 844492,
+     "end": 844877
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 844877,
+     "end": 846189
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 846189,
+     "end": 847010
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 847010,
+     "end": 847423
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 847423,
+     "end": 849191
     }
    ]
   }

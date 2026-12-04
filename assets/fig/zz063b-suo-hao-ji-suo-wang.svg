@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">所好即所亡</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">禄位给了鹤，兵给了被厌的人，衣服给了不被立的太子。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">卫 · 鹤</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">鹤有乘轩，人无死志</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">郑 · 弃</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">久而弗召，师溃</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">晋 · 玦</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">偏衣金玦，弃其衷</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四件小事，四个亡国之兆</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">一亩田：夺之不禁，怨者成刀</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">一群鹤：禄位错置，甲士不战</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">一次不召：给兵不召，是除人</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">一件半衣：廢立不必下诏</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">鹤／禄位</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">大夫之车／国之所系</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">资源流向比口号准</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">衣／佩</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">偏衣远身／金玦弃衷</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">衣与佩，都是话</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：把最好的位置给了什么，就等于宣布了什么最重要。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">使鹤，鹤实有禄位，余焉能战！</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">闵公二年·ZZ063</text>
+</svg>

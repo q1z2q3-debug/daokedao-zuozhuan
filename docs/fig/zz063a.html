@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 所好即所亡</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>所好即所亡</h1>
+    <div class="sub">鲁闵公二年　·　《左传·闵公二年》　·　禄位给了鹤，兵给了不被信任的太子</div>
+  </div>
+<div class="meta"><div><b>时</b><span>闵公二年</span></div><div><b>地</b><span>鲁之武闱·密；卫之荧泽·曹；郑之河上；晋之东山</span></div><div><b>人</b><span>共仲、卜齮、成季、僖公、奚斯、哀姜、卫懿公、史华龙滑、礼孔、戴公、许穆夫人、高克、申生、里克、狐突</span></div><div><b>事</b><span>吉禘速；卜齮弑闵公，共仲自缢，哀姜被杀；狄灭卫，遗民立戴公；郑弃其师；申生受偏衣金玦</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>吉禘速：急不是孝</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>庄公薨才二十二月，就为庄公行吉禘。</p>
+    <p>传只两字断：「速也。」</p>
+    <p>丧祭太早，是急，不是孝。</p>
+  </div>
+  <div class="effect"><b>后果</b>仪式的早晚，也是政治的表。</div>
+  <div class="src"><b>史源</b>二年，夏，吉禘于庄公，速也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>一亩田换一条命</h2><span class="when">秋八月</span></div>
+  <div class="scene">
+    <p>闵公之傅夺卜齮之田，公不禁。</p>
+    <p>共仲使卜齮贼公于武闱。</p>
+    <p>用怨者，是最省的杀法——不必自己动手。</p>
+  </div>
+  <div class="effect"><b>后果</b>怨气是最好的刀。</div>
+  <div class="src"><b>史源</b>初，公傅夺卜齮田，公不禁。秋八月辛丑，共仲使卜齮贼公于武闱。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>奚斯之声：买回来的乱源自己缢了</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>成季以僖公适邾；共仲奔莒；鲁以赂求共仲于莒。</p>
+    <p>至密，使公子鱼（奚斯）请，不许。</p>
+    <p>奚斯哭而往，共仲曰：「奚斯之声也。」乃缢。</p>
+    <div class="dlg"><span class="who">共仲</span><span class="say">「奚斯之声也。」</span></div>
+    <div class="dlg"><span class="who">公子鱼</span><span class="say">「（哭而往，不敢言不许）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>政治不必动手，把门关好就行。</div>
+  <div class="src"><b>史源</b>及密，使公子鱼请，不许，哭而往。共仲曰：奚斯之声也。乃缢。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>哀姜：杀之者母家，葬之者夫家</h2><span class="when">秋·冬</span></div>
+  <div class="scene">
+    <p>共仲通于哀姜；闵公之死，哀姜与知之。</p>
+    <p>孙于邾，齐人取之，杀之于夷，以其尸归。</p>
+    <p>僖公请而葬之。</p>
+  </div>
+  <div class="effect"><b>后果</b>一国之内乱，两家来收尾。</div>
+  <div class="src"><b>史源</b>闵公之死也，哀姜与知之，故孙于邾。齐人取而杀之于夷……僖公请而葬之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>季氏亡，则鲁不昌</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>成季将生，桓公使卜，曰：男也，名友，为公室辅。</p>
+    <p>「季氏亡，则鲁不昌。」</p>
+    <p>又筮，遇《大有》之《乾》：同复于父，敬如君所。生而有文在手曰「友」。</p>
+  </div>
+  <div class="effect"><b>后果</b>一句卜辞，应验两百余年。</div>
+  <div class="src"><b>史源</b>季氏亡，则鲁不昌。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>卫：鹤有乘轩</h2><span class="when">冬十二月</span></div>
+  <div class="scene">
+    <p>卫懿公好鹤，鹤有乘轩者——鹤有大夫之车。</p>
+    <p>将战，国人受甲者皆曰：「使鹤，鹤实有禄位，余焉能战！」</p>
+    <p>他不是被狄人打败的，是被自己的爱好打败的。</p>
+    <div class="dlg"><span class="who">国人</span><span class="say">「使鹤，鹤实有禄位，余焉能战！」</span></div>
+    <div class="dlg"><span class="who">卫侯</span><span class="say">「听于二子。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>禄位是国之所系，给了鹤，人就不战。</div>
+  <div class="src"><b>史源</b>卫懿公好鹤，鹤有乘轩者。将战，国人受甲者皆曰：使鹤，鹤实有禄位，余焉能战！</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>荧泽与河：一国之亡的过程</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>战于荧泽，卫师败绩；卫侯不去其旗，是以甚败。</p>
+    <p>狄囚史华龙滑与礼孔，二人以「掌其祭」为辞先入，告守者「不可待也」。</p>
+    <p>狄入卫，又败诸河。</p>
+  </div>
+  <div class="effect"><b>后果</b>旗是身份，也是靶子。</div>
+  <div class="src"><b>史源</b>及狄人战于荧泽，卫师败绩，遂灭卫……又败诸河。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">08</span><h2>七百三十人：亡国之数</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>卫之遗民男女七百有三十人，益以共、滕之民为五千人。</p>
+    <p>立戴公以庐于曹——一国之君，寄居于曹。</p>
+    <p>许穆夫人赋《载驰》。</p>
+  </div>
+  <div class="effect"><b>后果</b>亡国的数字，史官一个不省。</div>
+  <div class="src"><b>史源</b>卫之遗民男女七百有三十人……立戴公以庐于曹。许穆夫人赋《载驰》。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>齐桓救卫：一张清单</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>使公子无亏帅车三百乘、甲士三千人戍曹。</p>
+    <p>赠公乘马、祭服五称、牛羊豕鸡狗各三百、门材；</p>
+    <p>赠夫人鱼轩、重锦三十两。救亡不是口号，是清单。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸业的分量，用清单称出来。</div>
+  <div class="src"><b>史源</b>齐侯使公子无亏帅车三百乘、甲士三千人以戍曹……重锦三十两。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>郑弃其师：不召，就是弃</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>郑人恶高克，使帅师次于河上，久而弗召。</p>
+    <p>师溃而归，高克奔陈。</p>
+    <p>郑人为之赋《清人》。</p>
+  </div>
+  <div class="effect"><b>后果</b>给兵而不召，不是用兵，是除人。</div>
+  <div class="src"><b>史源</b>郑人恶高克，使帅师次于河上，久而弗召，师溃而归，高克奔陈。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>偏衣金玦：一句话没说出口的废立</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>晋侯使太子申生伐东山皋落氏；里克谏「嗣适不可以帅师」。</p>
+    <p>公曰：寡人有子，未知其谁立焉。</p>
+    <p>衣之偏衣、佩之金玦——狐突读懂了：閟其事、远其身、弃其衷。</p>
+    <div class="dlg"><span class="who">晋侯</span><span class="say">「寡人有子，未知其谁立焉。」</span></div>
+    <div class="dlg"><span class="who">狐突</span><span class="say">「时，事之征也；衣，身之章也；佩，衷之旗也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>要废太子，不必下诏，换一件衣服就够了。</div>
+  <div class="src"><b>史源</b>公衣之偏衣，佩之金玦……尨凉冬杀，金寒玦离，胡可恃也？</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>夏五月</em><span>吉禘于庄公，速也</span></div><div class="tl-item"><em>秋八月辛丑</em><span>卜齮弑闵公于武闱</span></div><div class="tl-item"><em>秋</em><span>成季立僖公；赂求共仲，至密自缢</span></div><div class="tl-item"><em>秋·冬</em><span>哀姜孙邾，齐人杀之于夷</span></div><div class="tl-item"><em>冬十二月</em><span>狄伐卫，荧泽败，灭卫；遗民立戴公于曹</span></div><div class="tl-item"><em>冬</em><span>齐公子无亏戍曹，馈遗成清单</span></div><div class="tl-item"><em>冬</em><span>郑弃其师，高克奔陈</span></div><div class="tl-item"><em>冬</em><span>晋使申生伐东山，衣偏衣、佩金玦</span></div></div></div>
+<div class="after"><b>余波</b><p>闵公二年一卷收尾：鲁难以一人自缢结账，卫以一群鹤亡国，郑以一次不召弃师，晋以一件偏衣预告废嫡。四件事四个量词：一亩田、一群鹤、一次不召、一件半衣——都是小的，结果都是大的。</p></div>
+<div class="howto"><b>读法</b><ol><li>先记「使鹤，鹤实有禄位」：资源给了谁，就等于宣布了什么最重要。</li><li>再看「奚斯之声」：乱源买回来，自己就缢了。</li><li>最后读狐突三句：衣与佩，都是话。</li></ol></div>
+  <div class="foot">本书按：所好即所亡。　润泽说 道可道之左传 · ZZ063</div>
+</div>
+</body>
+</html>
