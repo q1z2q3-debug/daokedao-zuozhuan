@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.67",
- "count": 65,
+ "version": "0.1.68",
+ "count": 66,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 874559,
- "section_total": 910,
+ "full_bytes": 886310,
+ "section_total": 924,
  "sections": [
   "章旨",
   "经传",
@@ -29,7 +29,7 @@
   "桓公": 18,
   "庄公": 32,
   "闵公": 2,
-  "僖公": 2
+  "僖公": 3
  },
  "chapters": [
   {
@@ -7014,7 +7014,7 @@
    "pian": "僖公",
    "pian_no": 5,
    "zhang_no": "僖公2年",
-   "title": "僖公·僖公2年",
+   "title": "僖公·僖公二年",
    "section_count": 14,
    "题目": "唇亡齿寒：一边把国家扶起来，一边拿两件宝贝买一条路。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ065.md",
@@ -7029,91 +7029,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 862738,
-   "full_end": 874559,
+   "full_end": 874561,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 862769,
-     "end": 863410
+     "start": 862771,
+     "end": 863412
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 863410,
-     "end": 864124
+     "start": 863412,
+     "end": 864126
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 864124,
-     "end": 865792
+     "start": 864126,
+     "end": 865794
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 865792,
-     "end": 866327
+     "start": 865794,
+     "end": 866329
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 866327,
-     "end": 866787
+     "start": 866329,
+     "end": 866789
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 866787,
-     "end": 867357
+     "start": 866789,
+     "end": 867359
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 867357,
-     "end": 868801
+     "start": 867359,
+     "end": 868803
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 868801,
-     "end": 869298
+     "start": 868803,
+     "end": 869300
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 869298,
-     "end": 870414
+     "start": 869300,
+     "end": 870416
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 870414,
-     "end": 870794
+     "start": 870416,
+     "end": 870796
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 870794,
-     "end": 872001
+     "start": 870796,
+     "end": 872003
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 872001,
-     "end": 872670
+     "start": 872003,
+     "end": 872672
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 872670,
-     "end": 873050
+     "start": 872672,
+     "end": 873052
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 873050,
-     "end": 874559
+     "start": 873052,
+     "end": 874561
+    }
+   ]
+  },
+  {
+   "id": "ZZ066",
+   "slug": "zz066",
+   "pian": "僖公",
+   "pian_no": 5,
+   "zhang_no": "僖公3年",
+   "title": "僖公·僖公3年",
+   "section_count": 14,
+   "题目": "小怨成大兵：一叶舟上的玩笑，最后成了一场诸侯大战的由头。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ066.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ066.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz066.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz066.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz066a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz066a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz066b-xian-yu-yin-xian.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz066b-xian-yu-yin-xian.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 874561,
+   "full_end": 886310,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 874592,
+     "end": 875630
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 875630,
+     "end": 876321
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 876321,
+     "end": 878063
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 878063,
+     "end": 878512
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 878512,
+     "end": 879053
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 879053,
+     "end": 879625
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 879625,
+     "end": 880794
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 880794,
+     "end": 881256
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 881256,
+     "end": 882242
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 882242,
+     "end": 882637
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 882637,
+     "end": 883916
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 883916,
+     "end": 884553
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 884553,
+     "end": 885005
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 885005,
+     "end": 886310
     }
    ]
   }
