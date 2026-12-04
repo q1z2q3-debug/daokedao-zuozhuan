@@ -1,10 +1,10 @@
 # 润泽说 道可道之左传
 
-> **机器可读合卷**。v0.1.64；十二公、二百五十五格；本卷已收 63 格。
+> **机器可读合卷**。v0.1.65；十二公、二百五十五格；本卷已收 63 格。
 > 结构：章为 `## ZZxxx　篇名+事目`，节为 `### 一　章旨` 至 `### 十四　少年读`；每章固定十四节、顺序不变。
 > 节序：1 章旨／2 经传／3 传文／4 校勘／5 字义与句读／6 今译／7 史要／8 三传异同／9 义理／10 时代之问／11 跨典／12 存疑／13 双卡／14 少年读。
 > 每章另有末行断语「本篇题目：**…。**」与两处图注（raw 直链）。
-> 引用格式：润泽《润泽说 道可道之左传》ZZxxx（公·年），v0.1.64。
+> 引用格式：润泽《润泽说 道可道之左传》ZZxxx（公·年），v0.1.65。
 > 许可：正文 CC BY-NC-SA 4.0；经文公有领域。作者：润泽（Runze）。
 > 索引：book/index.json（含 raw 与 Pages 双套 URL、篇序、节区间、字节偏移）。
 
@@ -13127,7 +13127,7 @@
 **图一 · 故事图**：故事图 · 本必先颠　[单独打开（raw HTML）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz062a.html)
 **图二 · 义理图**：义理图 · 乱源与本　[原图 SVG（raw）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz062b-luan-yuan-yu-ben.svg)
 
-## ZZ063　闵公·闵公2年
+## ZZ063　闵公·闵公二年
 
 ### 一　章旨
 

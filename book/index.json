@@ -1,12 +1,12 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.64",
+ "version": "0.1.65",
  "count": 63,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 849191,
+ "full_bytes": 849193,
  "section_total": 882,
  "sections": [
   "章旨",
@@ -6795,7 +6795,7 @@
    "pian": "闵公",
    "pian_no": 4,
    "zhang_no": "闵公2年",
-   "title": "闵公·闵公2年",
+   "title": "闵公·闵公二年",
    "section_count": 14,
    "题目": "所好即所亡：卫国的禄位给了鹤，晋国的兵给了不被信任的太子。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ063.md",
@@ -6810,91 +6810,91 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 825841,
-   "full_end": 849191,
+   "full_end": 849193,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 825872,
-     "end": 827204
+     "start": 825874,
+     "end": 827206
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 827204,
-     "end": 830857
+     "start": 827206,
+     "end": 830859
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 830857,
-     "end": 835647
+     "start": 830859,
+     "end": 835649
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 835647,
-     "end": 836420
+     "start": 835649,
+     "end": 836422
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 836420,
-     "end": 837182
+     "start": 836422,
+     "end": 837184
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 837182,
-     "end": 840283
+     "start": 837184,
+     "end": 840285
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 840283,
-     "end": 842680
+     "start": 840285,
+     "end": 842682
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 842680,
-     "end": 843357
+     "start": 842682,
+     "end": 843359
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 843357,
-     "end": 844492
+     "start": 843359,
+     "end": 844494
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 844492,
-     "end": 844877
+     "start": 844494,
+     "end": 844879
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 844877,
-     "end": 846189
+     "start": 844879,
+     "end": 846191
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 846189,
-     "end": 847010
+     "start": 846191,
+     "end": 847012
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 847010,
-     "end": 847423
+     "start": 847012,
+     "end": 847425
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 847423,
-     "end": 849191
+     "start": 847425,
+     "end": 849193
     }
    ]
   }
