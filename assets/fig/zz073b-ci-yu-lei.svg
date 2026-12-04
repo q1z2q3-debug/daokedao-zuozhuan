@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">辞与类</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">话能把人定成罪人，也能把国许给别人。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一·信</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">叛王即狄，王不救</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二·辞</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">欲加之罪，其无辞乎</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三·类</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">神不歆非类，民不祀非族</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">这一年，四条人命与一句话</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">里克：不有废也，君何以兴</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">申生：将以晋畀秦，秦将祀余</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">狐突：且民何罪？君其图之</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">郤芮：币重而言甘，诱我也</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">功／罪</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">微子则不及此／弑二君一大夫</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">功越大，越是一份提醒</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">杀／众</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">一次杀七舆大夫／失众焉能杀</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">还能杀人，就还没失众</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：连鬼都要讲理，人却常常不讲。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">欲加之罪，其无辞乎？</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">僖公十年·ZZ073</text>
+</svg>
