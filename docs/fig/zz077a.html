@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 皮之不存</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>皮之不存</h1>
+    <div class="sub">鲁僖公十四年　·　《左传·僖公十四年》　·　去年粮过河，今年粮关门</div>
+  </div>
+<div class="meta"><div><b>时</b><span>僖公十四年</span></div><div><b>地</b><span>杞之缘陵；鲁之防；沙鹿；秦晋之间</span></div><div><b>人</b><span>齐桓公、杞、鲁僖公、鄫季姬、鄫子、晋卜偃、晋惠公、庆郑、虢射、秦穆公</span></div><div><b>事</b><span>诸侯城缘陵而迁杞，「不书其人，有阙也」；鄫季姬来宁被止，遇于防而鄫子来朝；沙鹿崩，卜偃「期年将有大咎，几亡国」；秦饥乞籴于晋，晋人弗与，庆郑四德皆失，虢射「皮之不存，毛将安傅」，弗听</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>城缘陵而迁杞：霸主的解法是搬家</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>上年「淮夷病杞」，本年「诸侯城缘陵而迁杞焉」。</p>
+    <p>不与之战，为它另筑一城。</p>
+    <p>会盟立名，筑城立命。</p>
+  </div>
+  <div class="effect"><b>后果</b>有时候解决问题的办法，是把人挪走。</div>
+  <div class="src"><b>史源</b>十四年春，诸侯城缘陵而迁杞焉。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>有阙：史官肯说「我不知道」</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「不书其人，有阙也。」</p>
+    <p>筑城的人是谁？史官不知道。</p>
+    <p>他就写「记载有缺」。</p>
+  </div>
+  <div class="effect"><b>后果</b>春秋的可靠性，一半来自这种诚实。</div>
+  <div class="src"><b>史源</b>不书其人，有阙也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>把女儿扣下，办成一件国事</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「鄫季姬来宁，公怒，止之，以鄫子之不朝也。」</p>
+    <p>「遇于防，而使来朝。」</p>
+    <p>一件家事，办成一件国事。</p>
+  </div>
+  <div class="effect"><b>后果</b>礼在这里，是一件可议价的工具。</div>
+  <div class="src"><b>史源</b>鄫季姬来宁，公怒，止之，以鄫子之不朝也。夏，遇于防，而使来朝。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>沙鹿崩：只报期限，不说缘由</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「秋八月辛卯，沙鹿崩。」</p>
+    <p>「期年将有大咎，几亡国。」</p>
+    <p>史书把天变与人事排在一起，不作因果，只作对照。</p>
+    <div class="dlg"><span class="who">卜偃</span><span class="say">「期年将有大咎，几亡国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>明年，韩原。</div>
+  <div class="src"><b>史源</b>秋八月辛卯，沙鹿崩。晋卜偃曰：期年将有大咎，几亡国。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>秦饥乞籴：去年粮过河，今年粮关门</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「冬，秦饥，使乞籴于晋，晋人弗与。」</p>
+    <p>上年秦输粟，「自雍及绛相继」。</p>
+    <p>同一条河，两个方向。</p>
+  </div>
+  <div class="effect"><b>后果</b>忘恩不需要理由，只需要一次饥荒。</div>
+  <div class="src"><b>史源</b>冬，秦饥，使乞籴于晋，晋人弗与。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>四德皆失：四句一排</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「背施无亲，幸灾不仁，贪爱不祥，怒邻不义。」</p>
+    <p>亲、仁、祥、义，一德一句。</p>
+    <p>「四德皆失，何以守国？」</p>
+    <div class="dlg"><span class="who">庆郑</span><span class="say">「背施无亲，幸灾不仁，贪爱不祥，怒邻不义。四德皆失，何以守国？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>《左传》最整齐的一次列举。</div>
+  <div class="src"><b>史源</b>庆郑曰：背施无亲，幸灾不仁，贪爱不祥，怒邻不义。四德皆失，何以守国？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>皮之不存，毛将安傅：把德降成附属品</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「皮」是当年许秦的五城——根本没给。</p>
+    <p>「毛」是这次输粟的德。</p>
+    <p>「皮之不存，毛将安傅？」八个字，把道德问题改成算术问题。</p>
+    <div class="dlg"><span class="who">虢射</span><span class="say">「皮之不存，毛将安傅？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他不否认德，只是把德降了格。</div>
+  <div class="src"><b>史源</b>虢射曰：皮之不存，毛将安傅？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>患孰恤之：只问一个问题</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「弃信背邻，患孰恤之？」</p>
+    <p>「无信患作，失援必毙。」</p>
+    <p>庆郑只问：下次你饥，谁来？</p>
+    <div class="dlg"><span class="who">庆郑</span><span class="say">「弃信背邻，患孰恤之？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>问句比陈述有力，因为它要对方回答。</div>
+  <div class="src"><b>史源</b>庆郑曰：弃信背邻，患孰恤之？无信患作，失援必毙。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>算漏了本国：近犹仇之</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>虢射：「无损于怨而厚于寇，不如勿与。」——算外。</p>
+    <p>庆郑：「背施幸灾，民所弃也。近犹仇之，况怨敌乎？」——算内。</p>
+    <p>一个算外，一个算内；虢射算漏了本国。</p>
+    <div class="dlg"><span class="who">庆郑</span><span class="say">「背施幸灾，民所弃也。近犹仇之，况怨敌乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把判断权交给「民」。</div>
+  <div class="src"><b>史源</b>背施幸灾，民所弃也。近犹仇之，况怨敌乎？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>君其悔是哉：把「悔」字提前放下</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「弗听。退曰：君其悔是哉！」</p>
+    <p>他不评判，只把「悔」这个字放在这里。</p>
+    <p>第二年，韩原。</p>
+    <div class="dlg"><span class="who">庆郑</span><span class="say">「君其悔是哉！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>史书不作结论，只把日期留给下一年。</div>
+  <div class="src"><b>史源</b>弗听。退曰：君其悔是哉！</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>诸侯城缘陵而迁杞；不书其人，有阙也</span></div><div class="tl-item"><em>夏</em><span>鄫季姬来宁被止，遇于防，鄫子来朝</span></div><div class="tl-item"><em>秋八月</em><span>沙鹿崩；卜偃「期年将有大咎，几亡国」</span></div><div class="tl-item"><em>冬</em><span>秦饥乞籴，晋人弗与</span></div><div class="tl-item"><em>冬</em><span>庆郑四德皆失；虢射「皮之不存，毛将安傅」</span></div><div class="tl-item"><em>冬</em><span>弗听，庆郑「君其悔是哉」</span></div></div></div>
+<div class="after"><b>余波</b><p>僖公十四年把两条水路并排放在一起：一条是去年秦国的粮船，一条是今年晋国关上的门。虢射用「皮之不存」把德降成附属品，庆郑用「四德皆失」把账算回本国。晋君选了前者，于是「君其悔是哉」这五个字，只需要等一年。</p></div>
+<div class="howto"><b>读法</b><ol><li>先记四句：「背施无亲，幸灾不仁，贪爱不祥，怒邻不义。」</li><li>再记八字：「皮之不存，毛将安傅？」</li><li>最后记：「近犹仇之，况怨敌乎？」——他算的是本国。</li></ol></div>
+  <div class="foot">本书按：正因为皮没了，才要赶紧长点毛。　润泽说 道可道之左传 · ZZ077</div>
+</div>
+</body>
+</html>

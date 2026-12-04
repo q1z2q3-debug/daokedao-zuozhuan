@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.78",
- "count": 76,
+ "version": "0.1.79",
+ "count": 77,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1088144,
- "section_total": 1064,
+ "full_bytes": 1104383,
+ "section_total": 1078,
  "sections": [
   "章旨",
   "经传",
@@ -29,7 +29,7 @@
   "桓公": 18,
   "庄公": 32,
   "闵公": 2,
-  "僖公": 13
+  "僖公": 14
  },
  "chapters": [
   {
@@ -8213,7 +8213,7 @@
    "pian": "僖公",
    "pian_no": 5,
    "zhang_no": "僖公13年",
-   "title": "僖公·僖公13年",
+   "title": "僖公·僖公十三年",
    "section_count": 14,
    "题目": "泛舟之役：一国的粮，逆流而上去救一个背信过的邻国。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ076.md",
@@ -8228,91 +8228,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1071735,
-   "full_end": 1088144,
+   "full_end": 1088148,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1071767,
-     "end": 1073612
+     "start": 1071771,
+     "end": 1073616
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1073612,
-     "end": 1074597
+     "start": 1073616,
+     "end": 1074601
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1074597,
-     "end": 1077363
+     "start": 1074601,
+     "end": 1077367
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1077363,
-     "end": 1078113
+     "start": 1077367,
+     "end": 1078117
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1078113,
-     "end": 1078750
+     "start": 1078117,
+     "end": 1078754
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1078750,
-     "end": 1079635
+     "start": 1078754,
+     "end": 1079639
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1079635,
-     "end": 1081107
+     "start": 1079639,
+     "end": 1081111
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1081107,
-     "end": 1081617
+     "start": 1081111,
+     "end": 1081621
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1081617,
-     "end": 1083029
+     "start": 1081621,
+     "end": 1083033
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1083029,
-     "end": 1083486
+     "start": 1083033,
+     "end": 1083490
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1083486,
-     "end": 1085052
+     "start": 1083490,
+     "end": 1085056
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1085052,
-     "end": 1085881
+     "start": 1085056,
+     "end": 1085885
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1085881,
-     "end": 1086351
+     "start": 1085885,
+     "end": 1086355
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1086351,
-     "end": 1088144
+     "start": 1086355,
+     "end": 1088148
+    }
+   ]
+  },
+  {
+   "id": "ZZ077",
+   "slug": "zz077",
+   "pian": "僖公",
+   "pian_no": 5,
+   "zhang_no": "僖公14年",
+   "title": "僖公·僖公14年",
+   "section_count": 14,
+   "题目": "皮之不存：去年粮过河，今年粮关门。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ077.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ077.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz077.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz077.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz077a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz077a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz077b-pi-yu-mao.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz077b-pi-yu-mao.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 1088148,
+   "full_end": 1104383,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 1088180,
+     "end": 1089919
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 1089919,
+     "end": 1090861
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 1090861,
+     "end": 1093298
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 1093298,
+     "end": 1094092
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 1094092,
+     "end": 1094741
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 1094741,
+     "end": 1095637
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 1095637,
+     "end": 1097093
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 1097093,
+     "end": 1097630
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 1097630,
+     "end": 1099068
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 1099068,
+     "end": 1099522
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 1099522,
+     "end": 1101245
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 1101245,
+     "end": 1102131
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 1102131,
+     "end": 1102646
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 1102646,
+     "end": 1104383
     }
    ]
   }
