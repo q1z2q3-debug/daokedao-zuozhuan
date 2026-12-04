@@ -1,12 +1,12 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.61",
+ "version": "0.1.62",
  "count": 61,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 811764,
+ "full_bytes": 811771,
  "section_total": 854,
  "sections": [
   "章旨",
@@ -6576,7 +6576,7 @@
    "pian": "庄公",
    "pian_no": 3,
    "zhang_no": "庄公32年",
-   "title": "庄公·庄公32年",
+   "title": "庄公·庄公三十二年",
    "section_count": 14,
    "题目": "听于民：庄公看准了该杀谁，却没有杀；虢公举国奉神，却没有德。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ061.md",
@@ -6591,91 +6591,91 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 796082,
-   "full_end": 811764,
+   "full_end": 811771,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 796114,
-     "end": 796961
+     "start": 796121,
+     "end": 796968
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 796961,
-     "end": 798330
+     "start": 796968,
+     "end": 798337
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 798330,
-     "end": 801357
+     "start": 798337,
+     "end": 801364
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 801357,
-     "end": 801972
+     "start": 801364,
+     "end": 801979
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 801972,
-     "end": 802537
+     "start": 801979,
+     "end": 802544
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 802537,
-     "end": 803933
+     "start": 802544,
+     "end": 803940
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 803933,
-     "end": 805605
+     "start": 803940,
+     "end": 805612
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 805605,
-     "end": 806154
+     "start": 805612,
+     "end": 806161
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 806154,
-     "end": 807275
+     "start": 806161,
+     "end": 807282
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 807275,
-     "end": 807657
+     "start": 807282,
+     "end": 807664
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 807657,
-     "end": 808990
+     "start": 807664,
+     "end": 808997
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 808990,
-     "end": 809602
+     "start": 808997,
+     "end": 809609
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 809602,
-     "end": 810039
+     "start": 809609,
+     "end": 810046
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 810039,
-     "end": 811764
+     "start": 810046,
+     "end": 811771
     }
    ]
   }
