@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.60",
- "count": 60,
+ "version": "0.1.61",
+ "count": 61,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 796075,
- "section_total": 840,
+ "full_bytes": 811764,
+ "section_total": 854,
  "sections": [
   "章旨",
   "经传",
@@ -27,7 +27,7 @@
  "pian": {
   "隐公": 11,
   "桓公": 18,
-  "庄公": 31
+  "庄公": 32
  },
  "chapters": [
   {
@@ -6467,7 +6467,7 @@
    "pian": "庄公",
    "pian_no": 3,
    "zhang_no": "庄公31年",
-   "title": "庄公·庄公31年",
+   "title": "庄公·庄公三十一年",
    "section_count": 14,
    "题目": "功有归处：齐桓做了最难的一件事，却在最后一步失分。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ060.md",
@@ -6482,91 +6482,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 787387,
-   "full_end": 796075,
+   "full_end": 796082,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 787419,
-     "end": 788074
+     "start": 787426,
+     "end": 788081
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 788074,
-     "end": 788372
+     "start": 788081,
+     "end": 788379
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 788372,
-     "end": 789219
+     "start": 788379,
+     "end": 789226
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 789219,
-     "end": 789634
+     "start": 789226,
+     "end": 789641
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 789634,
-     "end": 790100
+     "start": 789641,
+     "end": 790107
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 790100,
-     "end": 790321
+     "start": 790107,
+     "end": 790328
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 790321,
-     "end": 791237
+     "start": 790328,
+     "end": 791244
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 791237,
-     "end": 791749
+     "start": 791244,
+     "end": 791756
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 791749,
-     "end": 792605
+     "start": 791756,
+     "end": 792612
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 792605,
-     "end": 792998
+     "start": 792612,
+     "end": 793005
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 792998,
-     "end": 794190
+     "start": 793005,
+     "end": 794197
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 794190,
-     "end": 794612
+     "start": 794197,
+     "end": 794619
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 794612,
-     "end": 795025
+     "start": 794619,
+     "end": 795032
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 795025,
-     "end": 796075
+     "start": 795032,
+     "end": 796082
+    }
+   ]
+  },
+  {
+   "id": "ZZ061",
+   "slug": "zz061",
+   "pian": "庄公",
+   "pian_no": 3,
+   "zhang_no": "庄公32年",
+   "title": "庄公·庄公32年",
+   "section_count": 14,
+   "题目": "听于民：庄公看准了该杀谁，却没有杀；虢公举国奉神，却没有德。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ061.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ061.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz061.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz061.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz061a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz061a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz061b-yi-ren-er-xing.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz061b-yi-ren-er-xing.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 796082,
+   "full_end": 811764,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 796114,
+     "end": 796961
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 796961,
+     "end": 798330
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 798330,
+     "end": 801357
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 801357,
+     "end": 801972
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 801972,
+     "end": 802537
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 802537,
+     "end": 803933
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 803933,
+     "end": 805605
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 805605,
+     "end": 806154
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 806154,
+     "end": 807275
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 807275,
+     "end": 807657
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 807657,
+     "end": 808990
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 808990,
+     "end": 809602
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 809602,
+     "end": 810039
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 810039,
+     "end": 811764
     }
    ]
   }
