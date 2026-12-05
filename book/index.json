@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.5.1",
- "count": 116,
+ "version": "0.5.2",
+ "count": 117,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 2136007,
- "section_total": 1624,
+ "full_bytes": 2164198,
+ "section_total": 1638,
  "sections": [
   "章旨",
   "经传",
@@ -31,7 +31,7 @@
   "闵公": 2,
   "僖公": 33,
   "文公": 18,
-  "宣公": 2
+  "宣公": 3
  },
  "chapters": [
   {
@@ -12575,7 +12575,7 @@
    "pian": "宣公",
    "pian_no": 7,
    "zhang_no": "宣公2年",
-   "title": "宣公·宣公2年",
+   "title": "宣公·宣公二年",
    "section_count": 14,
    "题目": "槐与桑：一块羊肉败一国，一篮饭救一命，一支笔钉住一个人。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ116.md",
@@ -12590,91 +12590,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 2097784,
-   "full_end": 2136007,
+   "full_end": 2136009,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 2097815,
-     "end": 2100628
+     "start": 2097817,
+     "end": 2100630
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 2100628,
-     "end": 2105035
+     "start": 2100630,
+     "end": 2105037
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 2105035,
-     "end": 2116503
+     "start": 2105037,
+     "end": 2116505
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 2116503,
-     "end": 2118319
+     "start": 2116505,
+     "end": 2118321
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 2118319,
-     "end": 2121114
+     "start": 2118321,
+     "end": 2121116
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 2121114,
-     "end": 2125308
+     "start": 2121116,
+     "end": 2125310
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 2125308,
-     "end": 2127229
+     "start": 2125310,
+     "end": 2127231
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 2127229,
-     "end": 2128269
+     "start": 2127231,
+     "end": 2128271
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 2128269,
-     "end": 2129836
+     "start": 2128271,
+     "end": 2129838
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 2129836,
-     "end": 2130495
+     "start": 2129838,
+     "end": 2130497
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 2130495,
-     "end": 2131379
+     "start": 2130497,
+     "end": 2131381
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 2131379,
-     "end": 2132283
+     "start": 2131381,
+     "end": 2132285
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 2132283,
-     "end": 2132769
+     "start": 2132285,
+     "end": 2132771
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 2132769,
-     "end": 2136007
+     "start": 2132771,
+     "end": 2136009
+    }
+   ]
+  },
+  {
+   "id": "ZZ117",
+   "slug": "zz117",
+   "pian": "宣公",
+   "pian_no": 7,
+   "zhang_no": "宣公3年",
+   "title": "宣公·宣公3年",
+   "section_count": 14,
+   "题目": "鼎与兰：一个问不该问的轻重，一个信不该信的生死。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ117.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ117.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz117.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz117.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz117a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz117a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz117b-zai-de-bu-zai-ding.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz117b-zai-de-bu-zai-ding.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 2136009,
+   "full_end": 2164198,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 2136040,
+     "end": 2139118
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 2139118,
+     "end": 2141608
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 2141608,
+     "end": 2149332
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 2149332,
+     "end": 2151130
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 2151130,
+     "end": 2152777
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 2152777,
+     "end": 2155150
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 2155150,
+     "end": 2156667
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 2156667,
+     "end": 2157317
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 2157317,
+     "end": 2158619
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 2158619,
+     "end": 2159385
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 2159385,
+     "end": 2160342
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 2160342,
+     "end": 2161332
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 2161332,
+     "end": 2161785
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 2161785,
+     "end": 2164198
     }
    ]
   }
