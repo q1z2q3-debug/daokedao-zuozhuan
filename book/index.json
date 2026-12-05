@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.94",
- "count": 92,
+ "version": "0.1.95",
+ "count": 93,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1490986,
- "section_total": 1288,
+ "full_bytes": 1516388,
+ "section_total": 1302,
  "sections": [
   "章旨",
   "经传",
@@ -29,7 +29,7 @@
   "桓公": 18,
   "庄公": 32,
   "闵公": 2,
-  "僖公": 29
+  "僖公": 30
  },
  "chapters": [
   {
@@ -9957,7 +9957,7 @@
    "pian": "僖公",
    "pian_no": 5,
    "zhang_no": "僖公29年",
-   "title": "僖公·僖公29年",
+   "title": "僖公·僖公二十九年",
    "section_count": 14,
    "题目": "其音云：等一个没见过的人，听见一头牛。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ092.md",
@@ -9972,91 +9972,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1475472,
-   "full_end": 1490986,
+   "full_end": 1490993,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1475504,
-     "end": 1477247
+     "start": 1475511,
+     "end": 1477254
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1477247,
-     "end": 1477998
+     "start": 1477254,
+     "end": 1478005
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1477998,
-     "end": 1479624
+     "start": 1478005,
+     "end": 1479631
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1479624,
-     "end": 1480152
+     "start": 1479631,
+     "end": 1480159
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1480152,
-     "end": 1480978
+     "start": 1480159,
+     "end": 1480985
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1480978,
-     "end": 1481595
+     "start": 1480985,
+     "end": 1481602
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1481595,
-     "end": 1482751
+     "start": 1481602,
+     "end": 1482758
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1482751,
-     "end": 1483329
+     "start": 1482758,
+     "end": 1483336
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1483329,
-     "end": 1484909
+     "start": 1483336,
+     "end": 1484916
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1484909,
-     "end": 1485307
+     "start": 1484916,
+     "end": 1485314
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1485307,
-     "end": 1487908
+     "start": 1485314,
+     "end": 1487915
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1487908,
-     "end": 1488765
+     "start": 1487915,
+     "end": 1488772
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1488765,
-     "end": 1489373
+     "start": 1488772,
+     "end": 1489380
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1489373,
-     "end": 1490986
+     "start": 1489380,
+     "end": 1490993
+    }
+   ]
+  },
+  {
+   "id": "ZZ093",
+   "slug": "zz093",
+   "pian": "僖公",
+   "pian_no": 5,
+   "zhang_no": "僖公30年",
+   "title": "僖公·僖公30年",
+   "section_count": 14,
+   "题目": "因人之力而敝之，不仁：一夜缒城，一篇辞令，一句不仁。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ093.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ093.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz093.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz093.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz093a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz093a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz093b-yin-ren-zhi-li.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz093b-yin-ren-zhi-li.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 1490993,
+   "full_end": 1516388,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 1491025,
+     "end": 1494371
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 1494371,
+     "end": 1496312
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 1496312,
+     "end": 1501008
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 1501008,
+     "end": 1501870
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 1501870,
+     "end": 1503262
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 1503262,
+     "end": 1504970
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 1504970,
+     "end": 1506675
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 1506675,
+     "end": 1507244
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 1507244,
+     "end": 1508641
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 1508641,
+     "end": 1509113
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 1509113,
+     "end": 1512096
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 1512096,
+     "end": 1513129
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 1513129,
+     "end": 1513713
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 1513713,
+     "end": 1516388
     }
    ]
   }
