@@ -6,7 +6,7 @@
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1614819,
+ "full_bytes": 1614451,
  "section_total": 1358,
  "sections": [
   "章旨",
@@ -10503,7 +10503,7 @@
    "pian": "文公",
    "pian_no": 6,
    "zhang_no": "文公1年",
-   "title": "文公·文公1年",
+   "title": "文公·文公元年",
    "section_count": 14,
    "题目": "蜂目而豺声：一年之内，两次看相，一句吉，一句凶。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ097.md",
@@ -10518,91 +10518,91 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1589312,
-   "full_end": 1614819,
+   "full_end": 1614451,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1589343,
-     "end": 1590689
+     "start": 1589345,
+     "end": 1590321
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1590689,
-     "end": 1592690
+     "start": 1590321,
+     "end": 1592322
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1592690,
-     "end": 1599507
+     "start": 1592322,
+     "end": 1599139
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1599507,
-     "end": 1600859
+     "start": 1599139,
+     "end": 1600491
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1600859,
-     "end": 1601994
+     "start": 1600491,
+     "end": 1601626
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1601994,
-     "end": 1604847
+     "start": 1601626,
+     "end": 1604479
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1604847,
-     "end": 1606920
+     "start": 1604479,
+     "end": 1606552
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1606920,
-     "end": 1607809
+     "start": 1606552,
+     "end": 1607441
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1607809,
-     "end": 1609572
+     "start": 1607441,
+     "end": 1609204
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1609572,
-     "end": 1610136
+     "start": 1609204,
+     "end": 1609768
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1610136,
-     "end": 1611610
+     "start": 1609768,
+     "end": 1611242
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1611610,
-     "end": 1613159
+     "start": 1611242,
+     "end": 1612791
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1613159,
-     "end": 1613579
+     "start": 1612791,
+     "end": 1613211
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1613579,
-     "end": 1614819
+     "start": 1613211,
+     "end": 1614451
     }
    ]
   }

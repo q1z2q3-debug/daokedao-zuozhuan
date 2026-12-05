@@ -25269,7 +25269,7 @@
 **图一 · 故事图**：故事图 · 殽与唾　[单独打开（raw HTML）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz096a.html)
 **图二 · 义理图**：义理图 · 超乘与免胄　[原图 SVG（raw）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz096b-wu-li-ze-tuo.svg)
 
-## ZZ097　文公·文公1年
+## ZZ097　文公·文公元年
 
 ### 一　章旨
 
@@ -25292,9 +25292,6 @@
 **——蜂一样的眼睛，豺一样的嗓音，这是个狠人，不能立。**
 
 **两句话，一句在鲁，一句在楚；一句说「必有后」，一句说「必为乱」。而这一年，两句都应了。**
-
-**图一 · 故事图**：故事图 · 丰下与蜂目　[单独打开（raw HTML）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz097a.html)
-**图二 · 义理图**：义理图 · 二相与一谥　[原图 SVG（raw）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz097b-feng-mu-chai-sheng.svg)
 
 ### 二　经传
 

@@ -145,4 +145,4 @@
 
 ### 文公（1 章）
 
-- ZZ097 文公·文公1年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ097.md
+- ZZ097 文公·文公元年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ097.md
