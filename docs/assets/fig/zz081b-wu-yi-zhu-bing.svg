@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">铜与誓</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">一句誓言管不住一炉已出的铜。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一·托</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">宋以诸侯伐齐，立孝公</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二·铜</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">赐金而悔，盟无以铸兵</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三·实</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">梁益国而不能实</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四种接法，只有一种奏效</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">宋襄：接一句托付，打一仗</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">楚成：送一炉铜，要一句誓</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">卫侯：让一个位子，换人心</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">梁伯：给新地取名，秦取之</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">誓／物</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">盟曰无以铸兵／故以铸三钟</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">守约守到字面上</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">名／实</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">命曰新里／不能实</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">加名字的国家，加完就没了</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：能让的位子，才换得动人心；能实的疆土，才守得住。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">无以铸兵。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">僖公十八年·ZZ081</text>
+</svg>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 无以铸兵</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>无以铸兵</h1>
+    <div class="sub">鲁僖公十八年　·　《左传·僖公十八年》　·　一句誓言管不住一炉已经出手的铜</div>
+  </div>
+<div class="meta"><div><b>时</b><span>僖公十八年</span></div><div><b>地</b><span>甗；菟圃、訾娄；新里</span></div><div><b>人</b><span>宋襄公、齐孝公、公子无亏、郑文公、楚成王、卫文公（燬）、梁伯、邢、狄、秦</span></div><div><b>事</b><span>宋襄公以诸侯伐齐，齐人杀无亏；郑伯始朝楚，楚子赐金而悔，盟「无以铸兵」，故铸三钟；四公子之徒与宋战于甗而败，宋立孝公而还；八月葬齐桓公；邢狄伐卫围菟圃，卫侯让国而师于訾娄，狄师还；梁伯益国而不能实，命曰新里，秦取之</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>宋襄公以诸侯伐齐：托付变成兵权</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>他手里只有一句话：桓公与管仲的托付。</p>
+    <p>「宋襄公以诸侯伐齐。」</p>
+    <p>一句话，被他用成了联军。</p>
+  </div>
+  <div class="effect"><b>后果</b>图霸的第一笔资本。</div>
+  <div class="src"><b>史源</b>十八年春，宋襄公以诸侯伐齐。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>齐人杀无亏：四个月的人</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>「三月，齐人杀无亏。」</p>
+    <p>易牙所立的人，四个月就被自己人杀掉。</p>
+    <p>立他的人还在，护他的人没有。</p>
+  </div>
+  <div class="effect"><b>后果</b>政变立起来的君，最先被政变吃掉。</div>
+  <div class="src"><b>史源</b>三月，齐人杀无亏。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>郑伯始朝于楚：「始」字是一道门</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「郑伯始朝于楚。」</p>
+    <p>一个「始」字，是一个转向的记号。</p>
+    <p>中原的郑，从此两头看。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸主一死，朝贡就换方向。</div>
+  <div class="src"><b>史源</b>郑伯始朝于楚。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>赐之金，既而悔之</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「楚子赐之金，既而悔之。」</p>
+    <p>金即铜：可铸兵，可铸钟。</p>
+    <p>悔的不是赐，是赐得太多。</p>
+  </div>
+  <div class="effect"><b>后果</b>已经出手的东西，收不回来。</div>
+  <div class="src"><b>史源</b>楚子赐之金，既而悔之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>无以铸兵：用誓言补一个漏洞</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「与之盟曰：无以铸兵。」</p>
+    <p>铜已经进了别人的库，誓言只能管炉子。</p>
+    <p>这是《左传》最好的一则小讽。</p>
+    <div class="dlg"><span class="who">楚成王</span><span class="say">「无以铸兵。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>誓言是信用的补丁，不是收回的手。</div>
+  <div class="src"><b>史源</b>与之盟曰：无以铸兵。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>故以铸三钟：字面上守了盟</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「故以铸三钟。」</p>
+    <p>钟不是兵器。</p>
+    <p>一克铜也没退。</p>
+  </div>
+  <div class="effect"><b>后果</b>守约守到字面上，就是最干净的反抗。</div>
+  <div class="src"><b>史源</b>故以铸三钟。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>四公子之徒：立一个君要压四党</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「齐人将立孝公，不胜四公子之徒。」</p>
+    <p>孝公有外援，四公子有内众。</p>
+    <p>「遂与宋人战。」</p>
+  </div>
+  <div class="effect"><b>后果</b>外援与内众，终究要在战场上见。</div>
+  <div class="src"><b>史源</b>齐人将立孝公，不胜四公子之徒，遂与宋人战。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">08</span><h2>宋败齐师于甗，立孝公而还</h2><span class="when">五月戊寅</span></div>
+  <div class="scene">
+    <p>「宋师及齐师战于甗，齐师败绩。」</p>
+    <p>「立孝公而还。」</p>
+    <p>一场胜仗，办成两件事：立君、示威。</p>
+  </div>
+  <div class="effect"><b>后果</b>宋襄以为自己接住了齐桓的位置。</div>
+  <div class="src"><b>史源</b>夏五月，宋败齐师于甗，立孝公而还。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>狄救齐：救齐的竟是狄</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>经书「狄救齐」。</p>
+    <p>霸主之地，来救的是狄。</p>
+    <p>诸侯不来，狄来。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸业一空，救兵的名字就变了。</div>
+  <div class="src"><b>史源</b>狄救齐。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>八月，葬齐桓公：隔了八个月</h2><span class="when">秋八月</span></div>
+  <div class="scene">
+    <p>上年十二月「辛巳，夜殡」。</p>
+    <p>本年「秋八月，葬齐桓公」。</p>
+    <p>一场葬礼，隔了八个月。</p>
+  </div>
+  <div class="effect"><b>后果</b>夜殡是急，八月葬是等——等政局定。</div>
+  <div class="src"><b>史源</b>秋八月，葬齐桓公。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">11</span><h2>围菟圃：邢与狄同来</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「邢人、狄人伐卫，围菟圃。」</p>
+    <p>邢是小国，敢与狄同来。</p>
+    <p>卫在中原的边上。</p>
+  </div>
+  <div class="effect"><b>后果</b>小国也学会了趁人之危。</div>
+  <div class="src"><b>史源</b>冬，邢人、狄人伐卫，围菟圃。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>以国让父兄子弟：先让国，再出兵</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「卫侯以国让父兄子弟。」</p>
+    <p>朝众曰：「苟能治之，燬请从焉。」</p>
+    <p>他把自己的位子摆到桌上。</p>
+    <div class="dlg"><span class="who">卫文公</span><span class="say">「苟能治之，燬请从焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>让，不是退，是换人心。</div>
+  <div class="src"><b>史源</b>卫侯以国让父兄子弟……苟能治之，燬请从焉。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">13</span><h2>众不可，而后师于訾娄，狄师还</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「众不可，而后师于訾娄。」</p>
+    <p>「狄师还。」</p>
+    <p>人心退了敌。</p>
+  </div>
+  <div class="effect"><b>后果</b>让国让出了底气。</div>
+  <div class="src"><b>史源</b>众不可，而后师于訾娄。狄师还。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">14</span><h2>益其国而不能实：只会加名字的国家</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「梁伯益其国而不能实也。」</p>
+    <p>「命曰新里。」一个新名字，盖住一片空地。</p>
+    <p>「秦取之。」三个字，一个国家的结局。</p>
+  </div>
+  <div class="effect"><b>后果</b>国与家，同一年被算清。</div>
+  <div class="src"><b>史源</b>梁伯益其国而不能实也，命曰新里，秦取之。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>宋襄公以诸侯伐齐</span></div><div class="tl-item"><em>三月</em><span>齐人杀无亏</span></div><div class="tl-item"><em>春</em><span>郑伯始朝楚；赐金而盟，铸三钟</span></div><div class="tl-item"><em>夏</em><span>四公子之徒与宋战；五月戊寅败于甗</span></div><div class="tl-item"><em>夏</em><span>狄救齐</span></div><div class="tl-item"><em>秋八月</em><span>葬齐桓公</span></div><div class="tl-item"><em>冬</em><span>邢狄伐卫围菟圃；卫侯让国，师于訾娄，狄还</span></div><div class="tl-item"><em>冬</em><span>梁伯命新里，秦取之</span></div></div></div>
+<div class="after"><b>余波</b><p>僖公十八年是「接位」的一年：宋襄用一句托付换了一场胜仗，楚成用一炉铜换了一句空誓，卫文公用一个位子换了人心，梁伯用一个新名字换来了灭国。四种接法，只有让国那一种奏效。而下一年，宋襄将在曹南之会上开始真正地号令诸侯——也一步步走向泓。</p></div>
+<div class="howto"><b>读法</b><ol><li>记六字：「无以铸兵。故以铸三钟。」</li><li>记六字：「苟能治之，燬请从焉。」</li><li>记十九字：「梁伯益其国而不能实也，命曰新里，秦取之。」</li></ol></div>
+  <div class="foot">本书按：誓言管不住已经出手的东西；能让的位子，才换得动人心。　润泽说 道可道之左传 · ZZ081</div>
+</div>
+</body>
+</html>

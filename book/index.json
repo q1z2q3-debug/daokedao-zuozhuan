@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.82",
- "count": 80,
+ "version": "0.1.83",
+ "count": 81,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1181639,
- "section_total": 1120,
+ "full_bytes": 1196584,
+ "section_total": 1134,
  "sections": [
   "章旨",
   "经传",
@@ -29,7 +29,7 @@
   "桓公": 18,
   "庄公": 32,
   "闵公": 2,
-  "僖公": 17
+  "僖公": 18
  },
  "chapters": [
   {
@@ -8649,7 +8649,7 @@
    "pian": "僖公",
    "pian_no": 5,
    "zhang_no": "僖公17年",
-   "title": "僖公·僖公17年",
+   "title": "僖公·僖公十七年",
    "section_count": 14,
    "题目": "辛巳夜殡：一个能合天下的人，合不了自己的家。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ080.md",
@@ -8664,91 +8664,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1162910,
-   "full_end": 1181639,
+   "full_end": 1181643,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1162942,
-     "end": 1165347
+     "start": 1162946,
+     "end": 1165351
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1165347,
-     "end": 1166727
+     "start": 1165351,
+     "end": 1166731
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1166727,
-     "end": 1170139
+     "start": 1166731,
+     "end": 1170143
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1170139,
-     "end": 1171028
+     "start": 1170143,
+     "end": 1171032
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1171028,
-     "end": 1171647
+     "start": 1171032,
+     "end": 1171651
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1171647,
-     "end": 1172863
+     "start": 1171651,
+     "end": 1172867
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1172863,
-     "end": 1174443
+     "start": 1172867,
+     "end": 1174447
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1174443,
-     "end": 1174925
+     "start": 1174447,
+     "end": 1174929
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1174925,
-     "end": 1176270
+     "start": 1174929,
+     "end": 1176274
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1176270,
-     "end": 1176674
+     "start": 1176274,
+     "end": 1176678
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1176674,
-     "end": 1178799
+     "start": 1176678,
+     "end": 1178803
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1178799,
-     "end": 1179567
+     "start": 1178803,
+     "end": 1179571
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1179567,
-     "end": 1180100
+     "start": 1179571,
+     "end": 1180104
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1180100,
-     "end": 1181639
+     "start": 1180104,
+     "end": 1181643
+    }
+   ]
+  },
+  {
+   "id": "ZZ081",
+   "slug": "zz081",
+   "pian": "僖公",
+   "pian_no": 5,
+   "zhang_no": "僖公18年",
+   "title": "僖公·僖公18年",
+   "section_count": 14,
+   "题目": "无以铸兵：一句誓言管不住一炉已经出手的铜。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ081.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ081.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz081.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz081.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz081a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz081a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz081b-wu-yi-zhu-bing.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz081b-wu-yi-zhu-bing.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 1181643,
+   "full_end": 1196584,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 1181675,
+     "end": 1183596
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 1183596,
+     "end": 1184420
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 1184420,
+     "end": 1186625
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 1186625,
+     "end": 1187030
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 1187030,
+     "end": 1187546
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 1187546,
+     "end": 1188164
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 1188164,
+     "end": 1189398
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 1189398,
+     "end": 1189862
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 1189862,
+     "end": 1191422
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 1191422,
+     "end": 1191803
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 1191803,
+     "end": 1193739
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 1193739,
+     "end": 1194399
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 1194399,
+     "end": 1194932
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 1194932,
+     "end": 1196584
     }
    ]
   }
