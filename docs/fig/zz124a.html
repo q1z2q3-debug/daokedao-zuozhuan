@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 戏与弑</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>戏与弑</h1>
+    <div class="sub">鲁宣公十年　·　《左传·宣公十年》　·　一句话可以杀人，一口棺材可以被审</div>
+  </div>
+<div class="meta"><div><b>时</b><span>宣公十年（前599）</span></div><div><b>地</b><span>济西、绎、颍北、宛丘夏氏之厩</span></div><div><b>人</b><span>鲁宣公、齐惠公（元）、崔杼、高氏、国氏、公孙归父（子家）、季孙行父、刘康公（王季子）、陈灵公（平国）、孔宁、仪行父、夏徵舒、士会、郑襄公、郑子家（公子归生）</span></div><div><b>事</b><span>春公如齐，齐以「我服」归济西之田；齐惠公卒，崔杼有宠被高、国所逐而奔卫，书「崔氏」明「非其罪」并出大夫出奔赴告之凡；陈灵公与孔宁、仪行父饮于夏氏，公戏「徵舒似女」、行父答「亦似君」，徵舒病之，自厩射杀灵公，二子奔楚；宋师伐滕；诸侯之师伐郑取成；刘康公来报聘；伐邾取绎；季文子初聘于齐；国武子来报聘；楚伐郑，士会救郑逐楚师于颍北；郑子家卒，郑人讨幽公之乱斫其棺而逐其族，改葬幽公谥曰灵</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>归田：一个「服」字</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「公如齐。」</p>
+    <p>「齐侯以我服故，归济西之田。」</p>
+    <p>八年前为买君位送出去的田，还回来了。</p>
+  </div>
+  <div class="effect"><b>后果</b>还田的理由不在田上，在「服」字上。</div>
+  <div class="src"><b>史源</b>十年春，公如齐。齐侯以我服故，归济西之田。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>崔杼奔卫：书族不书名</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「崔杼有宠于惠公。」</p>
+    <p>「高、国畏其逼也，公卒而逐之，奔卫。」</p>
+    <p>「书曰崔氏，非其罪也。」</p>
+  </div>
+  <div class="effect"><b>后果</b>《春秋》不肯因为一个人后来变坏，就把他的从前算作罪。</div>
+  <div class="src"><b>史源</b>夏，齐惠公卒。崔杼有宠于惠公，高、国畏其逼也，公卒而逐之，奔卫。书曰崔氏，非其罪也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>赴告之辞：六个字的制度</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「某氏之守臣某，失守宗庙，敢告。」</p>
+    <p>有玉帛往来的国家才告，没有的不告。</p>
+    <p>能不能上史，先看有没有人来告。</p>
+  </div>
+  <div class="effect"><b>后果</b>《春秋》不是记者之书，是告者之书。</div>
+  <div class="src"><b>史源</b>凡诸侯之大夫违，告于诸侯曰：某氏之守臣某，失守宗庙，敢告。所有玉帛之使者则告，不然则否。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>夏氏之饮：一句话</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「陈灵公与孔宁、仪行父饮酒于夏氏。」</p>
+    <p>「公谓行父曰：徵舒似女。」</p>
+    <p>「对曰：亦似君。」</p>
+    <div class="dlg"><span class="who">陈灵公</span><span class="say">「徵舒似女。」</span></div>
+    <div class="dlg"><span class="who">仪行父</span><span class="say">「亦似君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>说一个人像谁，等于说他属于谁。</div>
+  <div class="src"><b>史源</b>公谓行父曰：徵舒似女。对曰：亦似君。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>病之：三个字的决定</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「徵舒病之。」</p>
+    <p>病，不是生病，是以之为耻。</p>
+    <p>《左传》不写他心里想了什么。</p>
+  </div>
+  <div class="effect"><b>后果</b>它只写他「病」了，然后写箭。</div>
+  <div class="src"><b>史源</b>徵舒病之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>自其厩：一箭</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「公出，自其厩射而杀之。」</p>
+    <p>不是朝堂，不是战场，是臣子家的马厩。</p>
+    <p>国君死在最不体面的地方。</p>
+  </div>
+  <div class="effect"><b>后果</b>历史常常不是在战场上转弯的，是在一句话上转弯的。</div>
+  <div class="src"><b>史源</b>公出，自其厩射而杀之。二子奔楚。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>宋师伐滕：理由换了一层</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>「滕人恃晋而不事宋。」</p>
+    <p>去年「因其丧」，今年「恃晋」。</p>
+    <p>同一个小国，连着两年被打。</p>
+  </div>
+  <div class="effect"><b>后果</b>理由一次比一次体面，事情一次比一次难看。</div>
+  <div class="src"><b>史源</b>滕人恃晋而不事宋，六月，宋师伐滕。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">08</span><h2>取成而还：兵是笔</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「郑及楚平。」</p>
+    <p>「诸侯之师伐郑，取成而还。」</p>
+    <p>不为灭国，不为取地。</p>
+  </div>
+  <div class="effect"><b>后果</b>只为让对方在盟书上落一笔。</div>
+  <div class="src"><b>史源</b>郑及楚平。诸侯之师伐郑，取成而还。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>一年四聘：礼的密集</h2><span class="when">秋冬</span></div>
+  <div class="scene">
+    <p>刘康公来报聘；伐邾取绎。</p>
+    <p>「季文子初聘于齐。」</p>
+    <p>子家如齐「伐邾故也」；国武子来报聘。</p>
+  </div>
+  <div class="effect"><b>后果</b>打了邾，得向齐报备：小国的战利品要先给霸主过目。</div>
+  <div class="src"><b>史源</b>秋，刘康公来报聘。师伐邾，取绎。季文子初聘于齐。冬，子家如齐，伐邾故也。国武子来报聘。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>颍北：逐而不杀</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「楚子伐郑。」</p>
+    <p>「晋士会救郑，逐楚师于颍北。」</p>
+    <p>「诸侯之师戍郑。」</p>
+  </div>
+  <div class="effect"><b>后果</b>逐，不是败，不是灭；只能让楚今天不吞郑。</div>
+  <div class="src"><b>史源</b>楚子伐郑。晋士会救郑，逐楚师于颍北。诸侯之师戍郑。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">11</span><h2>斫棺：账算到骨头上</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「郑子家卒。」</p>
+    <p>「郑人讨幽公之乱，斫子家之棺而逐其族。」</p>
+    <p>「改葬幽公，谥之曰灵。」</p>
+  </div>
+  <div class="effect"><b>后果</b>人已死，罚不能加于身，就加于棺。</div>
+  <div class="src"><b>史源</b>郑子家卒。郑人讨幽公之乱，斫子家之棺而逐其族。改葬幽公，谥之曰灵。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>灵：一个不痛不痒的恶谥</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「乱而不损曰灵。」</p>
+    <p>国家乱了，却没有伤到根本。</p>
+    <p>郑人既要洗清自己，又不肯把话说尽。</p>
+  </div>
+  <div class="effect"><b>后果</b>谥法是最省的判决：一个字，盖一生。</div>
+  <div class="src"><b>史源</b>改葬幽公，谥之曰灵。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>公如齐；齐归济西田</span></div><div class="tl-item"><em>夏</em><span>齐惠公卒；崔杼奔卫（书崔氏，非其罪）</span></div><div class="tl-item"><em>夏</em><span>公如齐奔丧</span></div><div class="tl-item"><em>是岁</em><span>陈灵公饮于夏氏，戏「似女」被杀，二子奔楚</span></div><div class="tl-item"><em>六月</em><span>宋师伐滕</span></div><div class="tl-item"><em>是岁</em><span>郑及楚平；诸侯之师伐郑，取成而还</span></div><div class="tl-item"><em>秋</em><span>刘康公来报聘；伐邾取绎</span></div><div class="tl-item"><em>秋</em><span>大水</span></div><div class="tl-item"><em>冬</em><span>季文子初聘于齐；子家如齐</span></div><div class="tl-item"><em>冬</em><span>国武子来报聘；饥</span></div><div class="tl-item"><em>冬</em><span>楚伐郑，士会逐楚师于颍北</span></div><div class="tl-item"><em>冬</em><span>郑子家卒，斫棺逐族；改葬幽公，谥灵</span></div></div></div>
+<div class="after"><b>余波</b><p>这一年：一句「亦似君」换来一支箭；一口棺材被劈开，替六年前的一桩弑君结账。</p></div>
+<div class="howto"><b>读法</b><ol><li>记三字：「亦似君。」</li><li>记四字：「非其罪也。」</li><li>记五字：「斫子家之棺。」</li></ol></div>
+  <div class="foot">本书按：史书不制止箭，它让箭有出处。　润泽说 道可道之左传 · ZZ124</div>
+</div>
+</body>
+</html>
