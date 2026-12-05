@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 质与信</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>质与信</h1>
+    <div class="sub">鲁宣公十五年　·　《左传·宣公十五年》　·　一个以身为质，一个以命守信</div>
+  </div>
+<div class="meta"><div><b>时</b><span>宣公十五年（前594）</span></div><div><b>地</b><span>宋、曲梁、潞、辅氏、稷、瓜衍、无娄</span></div><div><b>人</b><span>鲁宣公、公孙归父、楚庄王、晋景公、伯宗、解扬、乐婴齐、申犀、申叔时、子反、华元、潞子婴儿、酆舒、荀林父、士伯（士渥浊）、羊舌职、魏颗、魏武子、杜回、秦桓公、赵同（原叔）、刘康公、王孙苏、召戴公、毛伯卫、仲孙蔑、齐高固</span></div><div><b>事</b><span>归父会楚子于宋；宋告急于晋，伯宗「虽鞭之长，不及马腹」「川泽纳污，山薮藏疾，瑾瑜匿瑕，国君含垢」；解扬使宋被囚，三许而登楼车致君命，「义无二信，信无二命」「死而成命，臣之禄也」；申犀稽首「王弃言焉」，申叔时「筑室反耕」，华元夜登子反之床「易子而食，析骸以爨」「城下之盟，有以国毙」，退三十里，华元为质，盟「我无尔诈，尔无我虞」；伯宗论狄五罪「恃才与众，亡之道也」「反正为乏」，荀林父败赤狄于曲梁，灭潞，杀酆舒；王孙苏争政杀召戴公、毛伯卫；秦伐晋，魏颗败秦师于辅氏获杜回，结草之报；晋赏桓子狄臣千室、士伯瓜衍之县，羊舌职论「庸庸祗祗」；赵同献俘不敬，刘康公「天夺之魄」；初税亩「非礼也，谷出不过藉」；蝝生饥「幸之也」</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>鞭长不及马腹</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「宋人使乐婴齐告急于晋。晋侯欲救之。」</p>
+    <p>「虽鞭之长，不及马腹。」</p>
+    <p>「天方授楚，未可与争。」</p>
+    <div class="dlg"><span class="who">伯宗</span><span class="say">「虽鞭之长，不及马腹。天方授楚，未可与争。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>承认够不到，才叫自知。</div>
+  <div class="src"><b>史源</b>伯宗曰：不可。古人有言曰：虽鞭之长，不及马腹……君其待之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>国君含垢：四个比喻</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「川泽纳污，山薮藏疾，瑾瑜匿瑕。」</p>
+    <p>「国君含垢，天之道也。」</p>
+    <p>「君其待之。」</p>
+    <div class="dlg"><span class="who">伯宗</span><span class="say">「川泽纳污，山薮藏疾，瑾瑜匿瑕，国君含垢，天之道也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个国君的伟大，不在于不受辱，在于能装下辱。</div>
+  <div class="src"><b>史源</b>谚曰：高下在心……君其待之。乃止。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>解扬：用话代替兵</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「使解扬如宋，使无降楚。」</p>
+    <p>「晋师悉起，将至矣。」</p>
+    <p>不出兵，但要让人相信兵在路上。</p>
+  </div>
+  <div class="effect"><b>后果</b>弱者的另一种战法：话代替兵。</div>
+  <div class="src"><b>史源</b>使解扬如宋，使无降楚，曰：晋师悉起，将至矣。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>三许：撑到第三次</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「郑人囚而献诸楚。」</p>
+    <p>「楚子厚赂之，使反其言，不许，三而许之。」</p>
+    <p>撑到第三次，才让「许」不像预谋。</p>
+  </div>
+  <div class="effect"><b>后果</b>他不是一开始就假意答应。</div>
+  <div class="src"><b>史源</b>郑人囚而献诸楚，楚子厚赂之，使反其言，不许，三而许之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>楼车：遂致其君命</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「登诸楼车，使呼宋人而告之。」</p>
+    <p>「遂致其君命。」</p>
+    <p>他要喊的是「晋军到了」。</p>
+  </div>
+  <div class="effect"><b>后果</b>答应的话，要看它是为了什么。</div>
+  <div class="src"><b>史源</b>登诸楼车，使呼宋人而告之。遂致其君命。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>义无二信，信无二命</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「君能制命为义，臣能承命为信。」</p>
+    <p>「义无二信，信无二命。」</p>
+    <p>「君之赂臣，不知命也。」</p>
+    <div class="dlg"><span class="who">解扬</span><span class="say">「受命以出，有死无霣，又可赂乎？臣之许君，以成命也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>信的对象不是人，是那一纸命令。</div>
+  <div class="src"><b>史源</b>对曰：臣闻之，君能制命为义……楚子舍之以归。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>死而成命，臣之禄也</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「死而成命，臣之禄也。」</p>
+    <p>「寡君有信臣，下臣获考死。」</p>
+    <p>「又何求？」</p>
+    <div class="dlg"><span class="who">解扬</span><span class="say">「寡君有信臣，下臣获考死，又何求？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把死说成「福」，是这一年最硬的一句。</div>
+  <div class="src"><b>史源</b>死而成命，臣之禄也……楚子舍之以归。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>王弃言焉：一句问住霸主</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>「楚师将去宋。」</p>
+    <p>「申犀稽首于王之马前。」</p>
+    <p>「毋畏知死而不敢废王命，王弃言焉。」</p>
+    <div class="dlg"><span class="who">申犀</span><span class="say">「毋畏知死而不敢废王命，王弃言焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「王不能答」四个字，是这一年的骨头。</div>
+  <div class="src"><b>史源</b>申犀稽首于王之马前，曰：毋畏知死而不敢废王命，王弃言焉。王不能答。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>筑室反耕：让你看见我要长住</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>「申叔时仆。」</p>
+    <p>「筑室反耕者，宋必听命。」</p>
+    <p>不攻城，不骂阵，只造房子。</p>
+  </div>
+  <div class="effect"><b>后果</b>宋人怕的不是明天的兵，是明年还在的兵。</div>
+  <div class="src"><b>史源</b>申叔时仆，曰：筑室反耕者，宋必听命。从之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>登子反之床</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>「宋人惧，使华元夜入楚师。」</p>
+    <p>「登子反之床，起之。」</p>
+    <p>一个敌国执政，摸到了楚军主帅的床上。</p>
+  </div>
+  <div class="effect"><b>后果</b>一个国家的谈判代表，能用的最后一件武器是自己的命。</div>
+  <div class="src"><b>史源</b>宋人惧，使华元夜入楚师，登子反之床，起之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>易子而食，析骸以爨</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>「寡君使元以病告。」</p>
+    <p>「敝邑易子而食，析骸以爨。」</p>
+    <p>不写死了多少人，写人怎么活下来。</p>
+    <div class="dlg"><span class="who">华元</span><span class="say">「敝邑易子而食，析骸以爨。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>中国史上写围城最狠的一句。</div>
+  <div class="src"><b>史源</b>曰：寡君使元以病告，曰：敝邑易子而食，析骸以爨。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>城下之盟，有以国毙</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>「虽然，城下之盟，有以国毙，不能从也。」</p>
+    <p>「去我三十里，唯命是听。」</p>
+    <p>把最惨的说尽，只守一条线。</p>
+    <div class="dlg"><span class="who">华元</span><span class="say">「城下之盟，有以国毙，不能从也。去我三十里，唯命是听。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>极弱与极强同时说出，才有「退三十里」。</div>
+  <div class="src"><b>史源</b>虽然，城下之盟，有以国毙，不能从也。去我三十里，唯命是听。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">13</span><h2>我无尔诈，尔无我虞</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>「子反惧，与之盟而告王。」</p>
+    <p>「退三十里。宋及楚平，华元为质。」</p>
+    <p>「我无尔诈，尔无我虞。」</p>
+  </div>
+  <div class="effect"><b>后果</b>不要求忠义，只要求不骗我——签在「易子而食」之后。</div>
+  <div class="src"><b>史源</b>子反惧，与之盟而告王。退三十里。宋及楚平，华元为质。盟曰：我无尔诈，尔无我虞。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>狄五罪：伐的不是弱，是罪</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「酆舒为政而杀之，又伤潞子之目。」</p>
+    <p>诸大夫：「酆舒有三俊才，不如待后之人。」</p>
+    <p>「狄有五罪，俊才虽多，何补焉？」</p>
+    <div class="dlg"><span class="who">伯宗</span><span class="say">「必伐之。狄有五罪，俊才虽多，何补焉？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不祀、耆酒、夺地、虐伯姬、伤君目——没有一条是「弱」。</div>
+  <div class="src"><b>史源</b>伯宗曰：必伐之。狄有五罪……五也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">15</span><h2>恃才与众，亡之道也</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「怙其俊才，而不以茂德，滋益罪也。」</p>
+    <p>「恃才与众，亡之道也。商纣由之，故灭。」</p>
+    <p>「故文反正为乏。尽在狄矣。」</p>
+  </div>
+  <div class="effect"><b>后果</b>才与众人都是可以数清的东西，总有比它更多的。</div>
+  <div class="src"><b>史源</b>夫恃才与众，亡之道也。商纣由之，故灭……尽在狄矣。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">16</span><h2>灭潞：卫人又递一个人</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>「六月癸卯，晋荀林父败赤狄于曲梁。」</p>
+    <p>「辛亥，灭潞。」</p>
+    <p>「酆舒奔卫，卫人归诸晋，晋人杀之。」</p>
+  </div>
+  <div class="effect"><b>后果</b>卫国在大国之间，做的常常是「递人」的活。</div>
+  <div class="src"><b>史源</b>六月癸卯，晋荀林父败赤狄于曲梁。辛亥，灭潞。酆舒奔卫，卫人归诸晋，晋人杀之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">17</span><h2>王孙苏：三行的王室</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「王孙苏与召氏、毛氏争政。」</p>
+    <p>「使王子捷杀召戴公及毛伯卫。」</p>
+    <p>「卒立召襄。」</p>
+  </div>
+  <div class="effect"><b>后果</b>一个天子的朝廷，用暗杀解决执政之争。</div>
+  <div class="src"><b>史源</b>王孙苏与召氏、毛氏争政，使王子捷杀召戴公及毛伯卫。卒立召襄。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">18</span><h2>辅氏：结草</h2><span class="when">秋七月</span></div>
+  <div class="scene">
+    <p>「魏颗败秦师于辅氏。获杜回，秦之力人也。」</p>
+    <p>「老人结草以亢杜回，杜回踬而颠。」</p>
+    <p>「余，而所嫁妇人之父也。尔用先人之治命，余是以报。」</p>
+  </div>
+  <div class="effect"><b>后果</b>一件没有人在看的善事，在战场上结成了草绳。</div>
+  <div class="src"><b>史源</b>及辅氏之役，颗见老人结草以亢杜回……余是以报。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>吾从其治也</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「武子疾，命颗曰：必嫁是。」</p>
+    <p>「疾病，则曰：必以为殉。」</p>
+    <p>「疾病则乱，吾从其治也。」</p>
+    <div class="dlg"><span class="who">魏颗</span><span class="say">「疾病则乱，吾从其治也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>孝不是照办每一句话，是分辨哪一句是他真正的话。</div>
+  <div class="src"><b>史源</b>及卒，颗嫁之，曰：疾病则乱，吾从其治也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>庸庸祗祗：赏的是识人</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「赏桓子狄臣千室，亦赏士伯以瓜衍之县。」</p>
+    <p>「微子，吾丧伯氏矣。」</p>
+    <p>「士伯庸中行伯，君信之，亦庸士伯，此之谓明德矣。」</p>
+    <div class="dlg"><span class="who">羊舌职</span><span class="say">「《周书》所谓庸庸祗祗者，谓此物也夫。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>赏的不是功，是「识人」这件事本身。</div>
+  <div class="src"><b>史源</b>羊舌职说是赏也，曰：《周书》所谓庸庸祗祗者，谓此物也夫……其何不济？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>天夺之魄：十年的账</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「晋侯使赵同献狄俘于周，不敬。」</p>
+    <p>「不及十年，原叔必有大咎。」</p>
+    <p>「天夺之魄矣。」</p>
+    <div class="dlg"><span class="who">刘康公</span><span class="say">「不及十年，原叔必有大咎，天夺之魄矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是罚他，是说他心里那根弦已经断了。</div>
+  <div class="src"><b>史源</b>刘康公曰：不及十年，原叔必有大咎，天夺之魄矣。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">22</span><h2>初税亩：一个「初」字</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「初税亩，非礼也。」</p>
+    <p>「谷出不过藉，以丰财也。」</p>
+    <p>凡「初」，都是不可逆的。</p>
+  </div>
+  <div class="effect"><b>后果</b>一部守礼的书，替一次破礼的改革留下了准确的时间戳。</div>
+  <div class="src"><b>史源</b>初税亩，非礼也。谷出不过藉，以丰财也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">23</span><h2>蝝生，饥：所幸未大</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「冬，蝝生，饥。」</p>
+    <p>「幸之也。」</p>
+    <p>制度在变，天时也在逼。</p>
+  </div>
+  <div class="effect"><b>后果</b>三字评语，是史官的克制。</div>
+  <div class="src"><b>史源</b>冬，蝝生，饥。幸之也。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>归父会楚子于宋；宋告急，伯宗谏不救，遣解扬</span></div><div class="tl-item"><em>春</em><span>解扬被囚，三许，登楼车致君命而免</span></div><div class="tl-item"><em>夏五月</em><span>申犀稽首「王弃言焉」；申叔时「筑室反耕」</span></div><div class="tl-item"><em>夏五月</em><span>华元夜登子反之床，退三十里，宋楚平</span></div><div class="tl-item"><em>夏五月</em><span>华元为质，盟「我无尔诈，尔无我虞」</span></div><div class="tl-item"><em>六月癸卯</em><span>荀林父败赤狄于曲梁</span></div><div class="tl-item"><em>六月辛亥</em><span>灭潞；酆舒奔卫，卫人归之，晋杀之</span></div><div class="tl-item"><em>是岁</em><span>王孙苏杀召戴公、毛伯卫，立召襄</span></div><div class="tl-item"><em>秋七月</em><span>秦伐晋，次于辅氏；晋治兵于稷，略狄土，立黎侯</span></div><div class="tl-item"><em>秋</em><span>魏颗败秦师于辅氏，获杜回；结草之报</span></div><div class="tl-item"><em>秋</em><span>螽</span></div><div class="tl-item"><em>是岁</em><span>晋赏桓子狄臣千室、士伯瓜衍之县；羊舌职论明德</span></div><div class="tl-item"><em>是岁</em><span>赵同献狄俘不敬，刘康公「天夺之魄」</span></div><div class="tl-item"><em>是岁</em><span>初税亩；仲孙蔑会齐高固于无娄</span></div><div class="tl-item"><em>冬</em><span>蝝生，饥</span></div></div></div>
+<div class="after"><b>余波</b><p>这一年：一个以身为质，一个以命守信；一场围城以「不骗你」收场。</p></div>
+<div class="howto"><b>读法</b><ol><li>记六字：「鞭长不及马腹。」</li><li>记八字：「易子而食，析骸以爨。」</li><li>记八字：「我无尔诈，尔无我虞。」</li></ol></div>
+  <div class="foot">本书按：把最难的说出来，才有资格谈条件。　润泽说 道可道之左传 · ZZ129</div>
+</div>
+</body>
+</html>
