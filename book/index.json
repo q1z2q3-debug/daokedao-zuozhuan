@@ -1,12 +1,12 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.98",
+ "version": "0.1.99",
  "count": 96,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1589272,
+ "full_bytes": 1589279,
  "section_total": 1344,
  "sections": [
   "章旨",
@@ -10393,7 +10393,7 @@
    "pian": "僖公",
    "pian_no": 5,
    "zhang_no": "僖公33年",
-   "title": "僖公·僖公33年",
+   "title": "僖公·僖公三十三年",
    "section_count": 14,
    "题目": "轻则寡谋，无礼则脱：一顶头盔的两次用法。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ096.md",
@@ -10408,91 +10408,91 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1556295,
-   "full_end": 1589272,
+   "full_end": 1589279,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1556327,
-     "end": 1557428
+     "start": 1556334,
+     "end": 1557435
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1557428,
-     "end": 1559609
+     "start": 1557435,
+     "end": 1559616
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1559609,
-     "end": 1567947
+     "start": 1559616,
+     "end": 1567954
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1567947,
-     "end": 1569256
+     "start": 1567954,
+     "end": 1569263
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1569256,
-     "end": 1571140
+     "start": 1569263,
+     "end": 1571147
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1571140,
-     "end": 1576897
+     "start": 1571147,
+     "end": 1576904
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1576897,
-     "end": 1579944
+     "start": 1576904,
+     "end": 1579951
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1579944,
-     "end": 1581250
+     "start": 1579951,
+     "end": 1581257
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1581250,
-     "end": 1583281
+     "start": 1581257,
+     "end": 1583288
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1583281,
-     "end": 1583821
+     "start": 1583288,
+     "end": 1583828
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1583821,
-     "end": 1585542
+     "start": 1583828,
+     "end": 1585549
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1585542,
-     "end": 1587298
+     "start": 1585549,
+     "end": 1587305
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1587298,
-     "end": 1587736
+     "start": 1587305,
+     "end": 1587743
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1587736,
-     "end": 1589272
+     "start": 1587743,
+     "end": 1589279
     }
    ]
   }
