@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md … ZZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-zuozhuan/book.html
-- 版本：v0.5.2；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.5.3；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -164,8 +164,9 @@
 - ZZ113 文公·文公十七年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ113.md
 - ZZ114 文公·文公十八年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ114.md
 
-### 宣公（3 章）
+### 宣公（4 章）
 
 - ZZ115 宣公·宣公元年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ115.md
 - ZZ116 宣公·宣公二年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ116.md
-- ZZ117 宣公·宣公3年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ117.md
+- ZZ117 宣公·宣公三年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ117.md
+- ZZ118 宣公·宣公4年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ118.md
