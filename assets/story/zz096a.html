@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 殽与唾</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>殽与唾</h1>
+    <div class="sub">鲁僖公三十三年　·　《左传·僖公三十三年》　·　一顶头盔的两次用法</div>
+  </div>
+<div class="meta"><div><b>时</b><span>僖公三十三年春二月—冬十二月</span></div><div><b>地</b><span>周北门、滑、殽、箕、冀、小寝</span></div><div><b>人</b><span>王孙满、弦高、皇武子、郑穆公、孟明、西乞术、白乙丙、先轸、栾枝、晋襄公、文嬴、阳处父、秦穆公、郤缺、臼季、鲁僖公、楚子上、商臣</span></div><div><b>事</b><span>春秦师过周北门「超乘者三百乘」，王孙满断其必败；及滑，郑商弦高以乘韦先牛十二犒师，且使遽告于郑；郑穆公视客馆「束载、厉兵、秣马矣」，皇武子辞客，杞子奔齐、逢孙杨孙奔宋；孟明「郑有备矣」灭滑而还；晋原轸主战「天奉我也」，栾枝以「未报秦施」为问，先轸答「秦不哀吾丧而伐吾同姓」，墨衰绖兴姜戎；夏四月辛巳败秦师于殽，获三帅，「晋于是始墨」；文嬴请三帅，襄公许之，先轸「不顾而唾」；阳处父追及诸河，赠左骖，孟明「三年将拜君赐」；秦伯素服郊次「孤之罪也」「不以一眚掩大德」；狄伐晋及箕，晋败狄于箕，先轸「免胄入狄师」死，「狄人归其元，面如生」；臼季荐冀缺「敬，德之聚也」，三命先且居、再命胥臣、一命郤缺；冬僖公如齐，反薨于小寝「即安也」；晋陈郑伐许；楚子上与阳处父夹泜而军，退舍而被谗死</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>周北门：三百乘的一个动作</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「秦师过周北门，左右免胄而下，超乘者三百乘。」</p>
+    <p>过天子之门，当卷甲束兵、下车而趋。他们只摘盔，又跳上车。</p>
+    <p>「轻则寡谋，无礼则脱。入险而脱，又不能谋，能无败乎？」</p>
+    <div class="dlg"><span class="who">王孙满（时尚幼）</span><span class="say">「秦师轻而无礼，必败。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个孩子在城下，断了一千里外的败。</div>
+  <div class="src"><b>史源</b>三十三年春，秦师过周北门……王孙满尚幼，观之，言于王曰：秦师轻而无礼，必败。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>滑：十二头牛挡住一支军</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「及滑，郑商人弦高将市于周，遇之。」</p>
+    <p>「以乘韦先牛十二犒师」——四张熟牛皮在前，十二头牛在后。</p>
+    <p>「居则具一日之积，行则备一夕之卫。」</p>
+    <div class="dlg"><span class="who">弦高</span><span class="say">「寡君闻吾子将步师出于敝邑，敢犒从者。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他不是官，他自称「寡君」的使者。</div>
+  <div class="src"><b>史源</b>以乘韦先牛十二犒师，曰：寡君闻吾子将步师出于敝邑，敢犒从者。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>遽告：一边拖，一边跑</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「且使遽告于郑。」</p>
+    <p>「遽」是最快的驿传。</p>
+    <p>他在牛与话之间，买到了几个时辰。</p>
+  </div>
+  <div class="effect"><b>后果</b>救国的成本是一场买卖，速度是一匹快马。</div>
+  <div class="src"><b>史源</b>且使遽告于郑。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>客馆：束载、厉兵、秣马</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「郑穆公使视客馆，则束载、厉兵、秣马矣。」</p>
+    <p>捆行装、磨兵器、喂战马——内应已备。</p>
+    <p>「郑之有原圃，犹秦之有具囿也，吾子取其麋鹿，以闲敝邑，若何？」</p>
+    <div class="dlg"><span class="who">皇武子</span><span class="say">「吾子取其麋鹿，以闲敝邑，若何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不抓，只送客。三个人分头跑，一个没留。</div>
+  <div class="src"><b>史源</b>使皇武子辞焉……杞子奔齐，逢孙、杨孙奔宋。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>灭滑而还：一场没有目标的远征</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「郑有备矣，不可冀也。攻之不克，围之不继，吾其还也。」</p>
+    <p>千里出兵，一无所得。</p>
+    <p>回头把路过的小国灭了，算给国君一个交代。</p>
+    <div class="dlg"><span class="who">孟明</span><span class="say">「郑有备矣，不可冀也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「灭滑而还」四字，是这一年最难看的收场。</div>
+  <div class="src"><b>史源</b>孟明曰：郑有备矣……灭滑而还。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>原轸：天奉我也</h2><span class="when">夏（丧中）</span></div>
+  <div class="scene">
+    <p>「秦违蹇叔，而以贪勤民，天奉我也。奉不可失，敌不可纵。」</p>
+    <p>栾枝反问：「未报秦施而伐其师，其为死君乎？」</p>
+    <p>「秦不哀吾丧而伐吾同姓，秦则无礼，何施之为？」</p>
+    <div class="dlg"><span class="who">先轸</span><span class="say">「一日纵敌，数世之患也。谋及子孙，可谓死君乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他把「报恩」换成了「谁先无礼」。</div>
+  <div class="src"><b>史源</b>先轸曰：秦不哀吾丧而伐吾同姓，秦则无礼，何施之为？</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>墨衰绖：穿着孝服去打仗</h2><span class="when">夏四月</span></div>
+  <div class="scene">
+    <p>「子墨衰绖，梁弘御戎，莱驹为右。」</p>
+    <p>「夏四月辛巳，败秦师于殽。」</p>
+    <p>「获百里孟明视、西乞术、白乙丙以归。」</p>
+  </div>
+  <div class="effect"><b>后果</b>三个主帅，一个不落。</div>
+  <div class="src"><b>史源</b>夏四月辛巳，败秦师于殽，获百里孟明视、西乞术、白乙丙以归。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">08</span><h2>始墨：礼被国难改了一次</h2><span class="when">夏四月癸巳</span></div>
+  <div class="scene">
+    <p>「遂墨以葬文公。」</p>
+    <p>「晋于是始墨。」</p>
+    <p>六个字，一套丧服制度的起点。</p>
+  </div>
+  <div class="effect"><b>后果</b>改礼的理由，是国难。</div>
+  <div class="src"><b>史源</b>遂墨以葬文公。晋于是始墨。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>不顾而唾：一句最狠的话</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「武夫力而拘诸原，妇人暂而免诸国。」</p>
+    <p>「堕军实而长寇仇，亡无日矣！」</p>
+    <p>「不顾而唾。」——不回头，当着国君吐了一口。</p>
+    <div class="dlg"><span class="who">先轸</span><span class="say">「武夫力而拘诸原，妇人暂而免诸国，堕军实而长寇仇，亡无日矣！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>这是无礼，也是忠之极处。</div>
+  <div class="src"><b>史源</b>先轸怒曰……不顾而唾。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>及诸河：三年将拜君赐</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「公使阳处父追之，及诸河，则在舟中矣。」</p>
+    <p>解左骖，假王命以赠——诱他上岸。</p>
+    <p>「若从君惠而免之，三年将拜君赐。」</p>
+    <div class="dlg"><span class="who">孟明</span><span class="say">「三年将拜君赐。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>七个字，是谢辞，也是战书。</div>
+  <div class="src"><b>史源</b>孟明稽首曰……三年将拜君赐。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>素服郊次：孤之罪也</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「秦伯素服郊次，乡师而哭。」</p>
+    <p>「孤违蹇叔，以辱二三子，孤之罪也。」</p>
+    <p>「不替孟明……吾不以一眚掩大德。」</p>
+    <div class="dlg"><span class="who">秦穆公</span><span class="say">「孤之过也，大夫何罪？且吾不以一眚掩大德。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>败军之将不换，是秦所以再起之枢。</div>
+  <div class="src"><b>史源</b>秦伯素服郊次，乡师而哭，曰：孤违蹇叔……不以一眚掩大德。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>箕：免胄入狄师</h2><span class="when">秋八月戊子</span></div>
+  <div class="scene">
+    <p>「匹夫逞志于君而无讨，敢不自讨乎？」</p>
+    <p>「免胄入狄师，死焉。」</p>
+    <p>「狄人归其元，面如生。」</p>
+    <div class="dlg"><span class="who">先轸</span><span class="say">「敢不自讨乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>春天他判别人「免胄」必败，冬天他「免胄」求死。</div>
+  <div class="src"><b>史源</b>免胄入狄师，死焉。狄人归其元，面如生。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>冀缺：敬，德之聚也</h2><span class="when">初—反自箕</span></div>
+  <div class="scene">
+    <p>「见冀缺耨，其妻馌之，敬，相待如宾。」</p>
+    <p>「敬，德之聚也。能敬必有德。」</p>
+    <p>「采葑采菲，无以下体」——君取节焉可也。</p>
+    <div class="dlg"><span class="who">臼季</span><span class="say">「出门如宾，承事如祭，仁之则也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一年之内，杀伐与举贤并行。</div>
+  <div class="src"><b>史源</b>初，臼季使过冀，见冀缺耨……复与之冀。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春二月</em><span>秦人入滑；过周北门超乘，王孙满断其必败</span></div><div class="tl-item"><em>春</em><span>弦高犒师遽告；皇武子辞客；灭滑而还</span></div><div class="tl-item"><em>夏四月辛巳</em><span>败秦师于殽，获三帅</span></div><div class="tl-item"><em>癸巳</em><span>墨以葬文公，晋始墨</span></div><div class="tl-item"><em>夏</em><span>文嬴请三帅；先轸唾；阳处父追及诸河</span></div><div class="tl-item"><em>夏</em><span>秦伯素服郊次，不替孟明</span></div><div class="tl-item"><em>秋</em><span>公伐邾取訾娄；襄仲复伐邾；晋败狄于箕，先轸死</span></div><div class="tl-item"><em>冬</em><span>公如齐；反，薨于小寝；晋陈郑伐许</span></div></div></div>
+<div class="after"><b>余波</b><p>这一年，《春秋》记了十一件事，《左传》只把一件事说透了：礼。秦师无礼于周，败于殽；先轸无礼于君，死于狄；僖公死于小寝，书「即安也」。而救郑的是一个商人，认错的是一个国君，荐贤的是一个使者，还债的是一个中军主帅。杀伐与举贤，同在一岁。</p></div>
+<div class="howto"><b>读法</b><ol><li>记八字：「轻则寡谋，无礼则脱。」</li><li>记十四字：「武夫力而拘诸原，妇人暂而免诸国。」</li><li>记九字：「不以一眚掩大德。」</li></ol></div>
+  <div class="foot">本书按：礼不是仪节，是「能不能被自己管住」。　润泽说 道可道之左传 · ZZ096</div>
+</div>
+</body>
+</html>

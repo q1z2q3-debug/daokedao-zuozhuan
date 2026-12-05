@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.1.97",
- "count": 95,
+ "version": "0.1.98",
+ "count": 96,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1556288,
- "section_total": 1330,
+ "full_bytes": 1589272,
+ "section_total": 1344,
  "sections": [
   "章旨",
   "经传",
@@ -29,7 +29,7 @@
   "桓公": 18,
   "庄公": 32,
   "闵公": 2,
-  "僖公": 32
+  "僖公": 33
  },
  "chapters": [
   {
@@ -10284,7 +10284,7 @@
    "pian": "僖公",
    "pian_no": 5,
    "zhang_no": "僖公32年",
-   "title": "僖公·僖公32年",
+   "title": "僖公·僖公三十二年",
    "section_count": 14,
    "题目": "劳师以袭远：一场败仗，写在开战之前。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ095.md",
@@ -10299,91 +10299,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1535898,
-   "full_end": 1556288,
+   "full_end": 1556295,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1535930,
-     "end": 1538549
+     "start": 1535937,
+     "end": 1538556
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1538549,
-     "end": 1539810
+     "start": 1538556,
+     "end": 1539817
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1539810,
-     "end": 1543044
+     "start": 1539817,
+     "end": 1543051
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1543044,
-     "end": 1543723
+     "start": 1543051,
+     "end": 1543730
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1543723,
-     "end": 1544659
+     "start": 1543730,
+     "end": 1544666
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1544659,
-     "end": 1545789
+     "start": 1544666,
+     "end": 1545796
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1545789,
-     "end": 1547136
+     "start": 1545796,
+     "end": 1547143
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1547136,
-     "end": 1547633
+     "start": 1547143,
+     "end": 1547640
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1547633,
-     "end": 1549107
+     "start": 1547640,
+     "end": 1549114
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1549107,
-     "end": 1549443
+     "start": 1549114,
+     "end": 1549450
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1549443,
-     "end": 1552419
+     "start": 1549450,
+     "end": 1552426
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1552419,
-     "end": 1553220
+     "start": 1552426,
+     "end": 1553227
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1553220,
-     "end": 1553801
+     "start": 1553227,
+     "end": 1553808
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1553801,
-     "end": 1556288
+     "start": 1553808,
+     "end": 1556295
+    }
+   ]
+  },
+  {
+   "id": "ZZ096",
+   "slug": "zz096",
+   "pian": "僖公",
+   "pian_no": 5,
+   "zhang_no": "僖公33年",
+   "title": "僖公·僖公33年",
+   "section_count": 14,
+   "题目": "轻则寡谋，无礼则脱：一顶头盔的两次用法。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ096.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ096.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz096.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz096.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz096a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz096a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz096b-wu-li-ze-tuo.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz096b-wu-li-ze-tuo.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 1556295,
+   "full_end": 1589272,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 1556327,
+     "end": 1557428
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 1557428,
+     "end": 1559609
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 1559609,
+     "end": 1567947
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 1567947,
+     "end": 1569256
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 1569256,
+     "end": 1571140
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 1571140,
+     "end": 1576897
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 1576897,
+     "end": 1579944
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 1579944,
+     "end": 1581250
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 1581250,
+     "end": 1583281
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 1583281,
+     "end": 1583821
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 1583821,
+     "end": 1585542
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 1585542,
+     "end": 1587298
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 1587298,
+     "end": 1587736
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 1587736,
+     "end": 1589272
     }
    ]
   }
