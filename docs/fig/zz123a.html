@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 衵与忧</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>衵与忧</h1>
+    <div class="sub">鲁宣公九年　·　《左传·宣公九年》　·　一件内衣上了朝，一场胜仗成了灾</div>
+  </div>
+<div class="meta"><div><b>时</b><span>宣公九年（前600）</span></div><div><b>地</b><span>扈、根牟、柳棼、陈</span></div><div><b>人</b><span>鲁宣公、周定王、孟献子（仲孙蔑）、齐惠公、滕昭公、晋成公（黑臀）、宋文公、卫成公、郑襄公、曹文公、荀林父、陈灵公、孔宁、仪行父、夏姬、洩冶、楚庄王、郤缺、子良、孔子</span></div><div><b>事</b><span>春王使来征聘，夏孟献子聘周「王以为有礼，厚贿之」；秋取根牟「言易也」；滕昭公卒；扈之会讨不睦而陈侯不会，荀林父以诸侯之师伐陈，晋侯卒于扈乃还；宋人围滕「因其丧也」；陈灵公与孔宁、仪行父通于夏姬「皆衷其衵服以戏于朝」，洩冶谏「公卿宣淫，民无效焉」，公「吾能改矣」而告二子，二子请杀之「公弗禁，遂杀洩冶」，孔子引《诗》「民之多辟，无自立辟」；楚子为厉之役伐郑，郤缺救郑，郑伯败楚师于柳棼，国人皆喜「唯子良忧曰：是国之灾也，吾死无日矣」</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>征聘：天子要人来要</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「王使来征聘。」</p>
+    <p>「征」是索取。</p>
+    <p>连例行的朝聘都要催。</p>
+  </div>
+  <div class="effect"><b>后果</b>一个「征」字，见周室之势。</div>
+  <div class="src"><b>史源</b>九年春，王使来征聘。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>孟献子聘周：厚贿之</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「孟献子聘于周。」</p>
+    <p>「王以为有礼，厚贿之。」</p>
+    <p>周室没有兵，没有地，只有礼与赏。</p>
+  </div>
+  <div class="effect"><b>后果</b>它仍然认真地赏，因为这是它仅剩的权力形式。</div>
+  <div class="src"><b>史源</b>夏，孟献子聘于周，王以为有礼，厚贿之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>取根牟：一个字的分量</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「取根牟，言易也。」</p>
+    <p>伐是用力的，灭是绝其祀的，取是拿着不费劲的。</p>
+    <p>一个字，就是一份战报的口气。</p>
+  </div>
+  <div class="effect"><b>后果</b>《春秋》的字，都是判决。</div>
+  <div class="src"><b>史源</b>秋，取根牟，言易也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>扈之会：陈侯不来</h2><span class="when">九月</span></div>
+  <div class="scene">
+    <p>「会于扈，讨不睦也。」</p>
+    <p>「陈侯不会。」</p>
+    <p>会是为了讨「不来的人」。</p>
+  </div>
+  <div class="effect"><b>后果</b>而不来的人，已经先表了态。</div>
+  <div class="src"><b>史源</b>会于扈，讨不睦也。陈侯不会。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>荀林父伐陈：因一君之死收兵</h2><span class="when">九月</span></div>
+  <div class="scene">
+    <p>「晋荀林父以诸侯之师伐陈。」</p>
+    <p>「晋侯卒于扈，乃还。」</p>
+    <p>一场诸侯之师，半途而收。</p>
+  </div>
+  <div class="effect"><b>后果</b>春秋的兵，常不是打不赢，是主帅死了。</div>
+  <div class="src"><b>史源</b>晋荀林父以诸侯之师伐陈。晋侯卒于扈，乃还。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>宋人围滕，因其丧也</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「宋人围滕，因其丧也。」</p>
+    <p>六个字，一种彻底的下作。</p>
+    <p>你办丧事，我就来。</p>
+  </div>
+  <div class="effect"><b>后果</b>「因其丧」三字，把礼从战争里彻底拿掉。</div>
+  <div class="src"><b>史源</b>冬，宋人围滕，因其丧也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>衷其衵服：一件内衣上了朝</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「陈灵公与孔宁、仪行父通于夏姬。」</p>
+    <p>「皆衷其衵服以戏于朝。」</p>
+    <p>「衷」是穿在里面。</p>
+  </div>
+  <div class="effect"><b>后果</b>不是夜里的事，是朝堂上的事。</div>
+  <div class="src"><b>史源</b>陈灵公与孔宁、仪行父通于夏姬，皆衷其衵服以戏于朝。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>洩冶之谏：民无效焉</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「公卿宣淫，民无效焉。」</p>
+    <p>「且闻不令，君其纳之。」</p>
+    <p>不是「你该死」，是「百姓会学你」。</p>
+    <div class="dlg"><span class="who">洩冶</span><span class="say">「公卿宣淫，民无效焉，且闻不令，君其纳之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>在上位者，最大的责任是可被效法。</div>
+  <div class="src"><b>史源</b>洩冶谏曰：公卿宣淫，民无效焉，且闻不令，君其纳之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>吾能改矣：一句认错</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「公曰：吾能改矣。」</p>
+    <p>然后把这话告诉了那两个人。</p>
+    <p>认错，有时是转告的开始。</p>
+    <div class="dlg"><span class="who">陈灵公</span><span class="say">「吾能改矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句软话，成了杀人的引线。</div>
+  <div class="src"><b>史源</b>公曰：吾能改矣。公告二子。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>二子请杀，公弗禁</h2><span class="when">是岁</span></div>
+  <div class="scene">
+    <p>「二子请杀之。」</p>
+    <p>「公弗禁，遂杀洩冶。」</p>
+    <p>「弗禁」比「命杀」更冷。</p>
+  </div>
+  <div class="effect"><b>后果</b>把责任推给别人，也把自己变成帮凶。</div>
+  <div class="src"><b>史源</b>二子请杀之，公弗禁，遂杀洩冶。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>孔子引诗：无自立辟</h2><span class="when">后</span></div>
+  <div class="scene">
+    <p>「民之多辟，无自立辟。」</p>
+    <p>百姓已经很多邪僻，你不要自己再立一个法度。</p>
+    <p>听着像责备，其实是心疼。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「民之多辟，无自立辟。其洩冶之谓乎。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>坏地方，第一个被搬走的就是立规矩的人。</div>
+  <div class="src"><b>史源</b>孔子曰：《诗》云：民之多辟，无自立辟。其洩冶之谓乎。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>楚伐郑：为厉之役</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「楚子为厉之役故，伐郑。」</p>
+    <p>一笔旧账，一次新兵。</p>
+    <p>楚记得比郑清楚。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸主的记性，比小国的记性长。</div>
+  <div class="src"><b>史源</b>楚子为厉之役故，伐郑。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">13</span><h2>柳棼之胜：郤缺救郑</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「晋郤缺救郑。」</p>
+    <p>「郑伯败楚师于柳棼。」</p>
+    <p>小国打败了霸主。</p>
+  </div>
+  <div class="effect"><b>后果</b>胜仗来得太容易，账就来得太快。</div>
+  <div class="src"><b>史源</b>晋郤缺救郑，郑伯败楚师于柳棼。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>国人皆喜，唯子良忧</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「国人皆喜。」</p>
+    <p>「唯子良忧曰：是国之灾也。」</p>
+    <p>「吾死无日矣。」</p>
+    <div class="dlg"><span class="who">子良</span><span class="say">「是国之灾也，吾死无日矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>小国赢一次霸主，不是转机，是欠条。</div>
+  <div class="src"><b>史源</b>国人皆喜，唯子良忧曰：是国之灾也，吾死无日矣。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">15</span><h2>两场丧：晋侯、卫侯</h2><span class="when">秋冬</span></div>
+  <div class="scene">
+    <p>「晋侯黑臀卒于扈。」</p>
+    <p>「卫侯郑卒。」</p>
+    <p>两个君，一个死在会盟之地，一个死在国内。</p>
+  </div>
+  <div class="effect"><b>后果</b>晋成公一死，权就到了郤缺、赵氏这一代。</div>
+  <div class="src"><b>史源</b>辛酉，晋侯黑臀卒于扈。冬十月癸酉，卫侯郑卒。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>王使来征聘；公如齐</span></div><div class="tl-item"><em>夏</em><span>孟献子聘周，王厚贿之</span></div><div class="tl-item"><em>夏</em><span>齐侯伐莱</span></div><div class="tl-item"><em>秋</em><span>取根牟</span></div><div class="tl-item"><em>八月</em><span>滕昭公卒</span></div><div class="tl-item"><em>九月</em><span>扈之会，陈侯不会；荀林父伐陈</span></div><div class="tl-item"><em>九月辛酉</em><span>晋侯黑臀卒于扈，师还</span></div><div class="tl-item"><em>冬十月</em><span>卫侯郑卒</span></div><div class="tl-item"><em>冬</em><span>宋人围滕（因其丧）</span></div><div class="tl-item"><em>是岁</em><span>陈灵公等衷衵服戏于朝，杀洩冶</span></div><div class="tl-item"><em>冬</em><span>楚伐郑；郤缺救郑，郑败楚于柳棼</span></div></div></div>
+<div class="after"><b>余波</b><p>这一年：一件内衣上了朝，一个谏者被「不禁止」地杀掉；一场胜仗，只有一个人看出是灾。</p></div>
+<div class="howto"><b>读法</b><ol><li>记四字：「民无效焉。」</li><li>记三字：「公弗禁。」</li><li>记十一字：「是国之灾也，吾死无日矣。」</li></ol></div>
+  <div class="foot">本书按：坏地方最先被搬走的，是说「这样不对」的人。　润泽说 道可道之左传 · ZZ123</div>
+</div>
+</body>
+</html>
