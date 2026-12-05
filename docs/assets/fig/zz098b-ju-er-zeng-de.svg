@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">勇与顺</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">一个用死换名，一个用德换势，一个把序挪了。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一·勇</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">死而不义非勇</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二·德</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">惧而增德</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三·逆</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">跻僖公逆祀</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">三件「我这样是对的」</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">狼瞫：黜而宜，乃知我矣</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">狼瞫：以其属驰秦师，死焉</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">孟明：增修国政，重施于民</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">弗忌：新鬼大，故鬼小</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">勇之界</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">为谁而死／敢不敢死</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">勇不在胆量，在死所</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">序之界</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">亲不等于先／所见为礼</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">礼坏不在破，在不拦</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：怒不作乱，而以从师。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">惧而增德，不可当也。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">文公二年·ZZ098</text>
+</svg>
