@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 子家之书</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>子家之书</h1>
+    <div class="sub">鲁文公十七年　·　《左传·文公十七年》　·　一封账本式的长信，换回两个大夫做人质</div>
+  </div>
+<div class="meta"><div><b>时</b><span>文公十七年（前610）</span></div><div><b>地</b><span>黄父、扈、绛、鯈、邥垂、谷</span></div><div><b>人</b><span>晋荀林父、卫孔达、陈公孙宁、郑石楚、郑穆公、子家（公子归生）、郑太子夷、赵宣子（赵盾）、烛之武、侯宣多、晋灵公、巩朔、赵穿、公婿池、周甘歜、郑幽公</span></div><div><b>事</b><span>春四国伐宋「何故弑君」，犹立文公而还，「卿不书，失其所也」；葬声姜缓（有齐难）；齐伐鲁西鄙，盟于谷；晋蒐于黄父、复合诸侯于扈「无功」，晋侯不见郑伯以为贰于楚；郑子家使执讯致书赵宣子，历数二十年朝晋之账，「虽我小国则蔑以过之矣」「畏首畏尾，身其余几」「鹿死不择音」「德则其人不德则其鹿」「铤而走险急何能择」「将悉敝赋以待于鯈」；晋巩朔行成，赵穿、公婿池为质；甘歜败戎于邥垂乘其饮酒；郑太子夷、子家质于晋，郑伯拜成；子家卒，郑人讨幽公之乱斫其棺逐其族，改葬幽公谥灵</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>何故弑君：一场走过场的讨</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「晋荀林父、卫孔达、陈公孙宁、郑石楚伐宋。」</p>
+    <p>「讨曰：何故弑君？」</p>
+    <p>「犹立文公而还。卿不书，失其所也。」</p>
+  </div>
+  <div class="effect"><b>后果</b>讨完了，立的还是那个受益者。</div>
+  <div class="src"><b>史源</b>讨曰：何故弑君？犹立文公而还。卿不书，失其所也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>盟于谷：打一下，盟一次</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「夏四月癸亥，葬声姜。有齐难，是以缓。」</p>
+    <p>「齐侯伐我西鄙，襄仲请盟。」</p>
+    <p>「六月，盟于谷。」</p>
+  </div>
+  <div class="effect"><b>后果</b>盟不是和平，是下一次开战的间隔。</div>
+  <div class="src"><b>史源</b>齐侯伐我西鄙，襄仲请盟。六月，盟于谷。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>扈之会：无功</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「晋侯蒐于黄父，遂复合诸侯于扈，平宋也。」</p>
+    <p>「书曰诸侯，无功也。」</p>
+    <p>上年「无能为」，本年「无功」。</p>
+  </div>
+  <div class="effect"><b>后果</b>同一个地方，两年，两个评语，一个意思。</div>
+  <div class="src"><b>史源</b>晋侯蒐于黄父，遂复合诸侯于扈，平宋也……书曰诸侯，无功也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>不见郑伯：一句疑心等于一次判决</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「于是晋侯不见郑伯。」</p>
+    <p>「以为贰于楚也。」</p>
+    <p>一个跟了二十年的国家，被推到门外。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸主的疑心，就是判决。</div>
+  <div class="src"><b>史源</b>于是晋侯不见郑伯，以为贰于楚也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>执讯致书：小国派出一个送信的官</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「郑子家使执讯而与之书。」</p>
+    <p>「以告赵宣子。」</p>
+    <p>不是辩解，是账本。</p>
+  </div>
+  <div class="effect"><b>后果</b>弱者的尊严，常靠账目清楚来维持。</div>
+  <div class="src"><b>史源</b>郑子家使执讯而与之书，以告赵宣子。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>二十年之账（一）：从即位三年起</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「寡君即位三年，召蔡侯而与之事君。」</p>
+    <p>「敝邑以侯宣多之难，寡君是以不得与蔡侯偕。」</p>
+    <p>「十一月，克减侯宣多，而随蔡侯以朝于执事。」</p>
+  </div>
+  <div class="effect"><b>后果</b>哪一年、哪一月、谁去、办成什么，一笔一笔。</div>
+  <div class="src"><b>史源</b>寡君即位三年，召蔡侯而与之事君……十一月，克减侯宣多，而随蔡侯以朝于执事。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>二十年之账（二）：请陈侯于楚</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「十二年六月，归生佐寡君之嫡夷，以请陈侯于楚，而朝诸君。」</p>
+    <p>「十四年七月，寡君又朝，以蒇陈事。」</p>
+    <p>「十五年五月，陈侯自敝邑往朝于君。」</p>
+  </div>
+  <div class="effect"><b>后果</b>连陈、蔡都不敢二心，都是我们的功劳。</div>
+  <div class="src"><b>史源</b>以陈、蔡之密迩于楚，而不敢贰焉，则敝邑之故也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>二十年之账（三）：蔑以过之</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「在位之中，一朝于襄，而再见于君。」</p>
+    <p>「夷与孤之二三臣相及于绛。」</p>
+    <p>「虽我小国，则蔑以过之矣。」</p>
+    <div class="dlg"><span class="who">子家</span><span class="say">「虽我小国，则蔑以过之矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>小国至此，无以复加。</div>
+  <div class="src"><b>史源</b>虽敝邑之事君，何以不免？……虽我小国，则蔑以过之矣。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>畏首畏尾，身其余几</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「今大国曰：尔未逞吾志。」</p>
+    <p>「敝邑有亡，无以加焉。」</p>
+    <p>「古人有言曰：畏首畏尾，身其余几。」</p>
+    <div class="dlg"><span class="who">子家</span><span class="say">「畏首畏尾，身其余几。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>上面怕霸主，下面怕邻国，中间还剩什么？</div>
+  <div class="src"><b>史源</b>古人有言曰：畏首畏尾，身其余几。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>鹿死不择音</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「又曰：鹿死不择音。」</p>
+    <p>「德，则其人也；不德，则其鹿也。」</p>
+    <p>「铤而走险，急何能择？」</p>
+    <div class="dlg"><span class="who">子家</span><span class="say">「德，则其人也；不德，则其鹿也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>小国不是天生要叛，是被「不德」逼成鹿的。</div>
+  <div class="src"><b>史源</b>小国之事大国也，德，则其人也；不德，则其鹿也。铤而走险，急何能择？</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">11</span><h2>悉敝赋以待于鯈：把选择权交回去</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「命之罔极，亦知亡矣。」</p>
+    <p>「将悉敝赋以待于鯈，唯执事命之。」</p>
+    <p>他没有说「我要叛」，他说「你决定」。</p>
+  </div>
+  <div class="effect"><b>后果</b>这是弱者最后的强硬。</div>
+  <div class="src"><b>史源</b>将悉敝赋以待于鯈，唯执事命之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>又一段账：朝齐、侵蔡、成楚</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「文公二年六月壬申，朝于齐。」</p>
+    <p>「四年二月壬戌，为齐侵蔡，亦获成于楚。」</p>
+    <p>「居大国之间而从于强令，岂其罪也？」</p>
+  </div>
+  <div class="effect"><b>后果</b>不是我愿意，是我夹在中间。</div>
+  <div class="src"><b>史源</b>居大国之间而从于强令，岂其罪也？大国若弗图，无所逃命。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">13</span><h2>巩朔行成：两个人质</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「晋巩朔行成于郑。」</p>
+    <p>「赵穿、公婿池为质焉。」</p>
+    <p>赵穿是赵盾族人，公婿池是晋侯女婿。</p>
+  </div>
+  <div class="effect"><b>后果</b>一封信，换两个大夫的人身。</div>
+  <div class="src"><b>史源</b>晋巩朔行成于郑，赵穿、公婿池为质焉。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">14</span><h2>乘其饮酒：邥垂之败</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「周甘歜败戎于邥垂。」</p>
+    <p>「乘其饮酒也。」</p>
+    <p>胜负不在勇，在对方松懈那一刻。</p>
+  </div>
+  <div class="effect"><b>后果</b>《左传》记战，爱在这种地方留一笔。</div>
+  <div class="src"><b>史源</b>秋，周甘歜败戎于邥垂，乘其饮酒也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">15</span><h2>双向人质：和平的价格</h2><span class="when">冬十月</span></div>
+  <div class="scene">
+    <p>「郑大子夷、子家皆质于晋。」</p>
+    <p>「郑伯如晋拜成。」</p>
+    <p>晋送二人来，郑送太子与执政去。</p>
+  </div>
+  <div class="effect"><b>后果</b>和平的价格，是双方都交出最贵的人。</div>
+  <div class="src"><b>史源</b>冬十月，郑大子夷、子家皆质于晋，郑伯如晋拜成。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">16</span><h2>斫其棺，逐其族：最冷的收尾</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「子家卒。」</p>
+    <p>「郑人讨幽公之乱，斫子家之棺，而逐其族。」</p>
+    <p>「改葬幽公，谥之曰灵。」</p>
+  </div>
+  <div class="effect"><b>后果</b>一个替国家说了二十年话的人，死后被自己人劈了棺材。</div>
+  <div class="src"><b>史源</b>郑人讨幽公之乱，斫子家之棺，而逐其族。改葬幽公，谥之曰灵。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>四国伐宋「何故弑君」，仍立文公</span></div><div class="tl-item"><em>夏四月</em><span>葬声姜（缓，有齐难）</span></div><div class="tl-item"><em>夏</em><span>齐伐鲁西鄙</span></div><div class="tl-item"><em>六月</em><span>盟于谷</span></div><div class="tl-item"><em>夏</em><span>晋蒐黄父，复合诸侯于扈「无功」</span></div><div class="tl-item"><em>夏</em><span>晋侯不见郑伯，子家致书</span></div><div class="tl-item"><em>夏</em><span>晋巩朔行成，赵穿、公婿池为质</span></div><div class="tl-item"><em>秋</em><span>甘歜败戎于邥垂</span></div><div class="tl-item"><em>冬十月</em><span>郑太子夷、子家质于晋，郑伯拜成</span></div><div class="tl-item"><em>冬</em><span>子家卒；斫棺逐族；幽公谥灵</span></div></div></div>
+<div class="after"><b>余波</b><p>这一年：一场讨罪走过场，一次会盟无功，一封信把二十年的账摆上案，换回两个人质；而写信的人死后，棺材被自己人劈开。</p></div>
+<div class="howto"><b>读法</b><ol><li>记七个字：「畏首畏尾，身其余几。」</li><li>记七个字：「鹿死不择音。」</li><li>记十一字：「德则其人不德则其鹿。」</li></ol></div>
+  <div class="foot">本书按：弱者最硬的武器不是哭，是账。　润泽说 道可道之左传 · ZZ113</div>
+</div>
+</body>
+</html>
