@@ -143,7 +143,8 @@
 - ZZ095 僖公·僖公三十二年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ095.md
 - ZZ096 僖公·僖公三十三年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ096.md
 
-### 文公（2 章）
+### 文公（3 章）
 
 - ZZ097 文公·文公元年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ097.md
-- ZZ098 文公·文公2年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ098.md
+- ZZ098 文公·文公二年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ098.md
+- ZZ099 文公·文公3年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ099.md
