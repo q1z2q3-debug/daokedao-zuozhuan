@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">备与徼</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">同一个「知难」，一个拿去投机，一个拿来准备。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一·徼</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">康公袭戎</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二·败</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">徐吾氏</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三·备</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">修赋缮完</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">成公元年，两本账</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">王师：平戎而背盟，三月败绩</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">鲁国：作丘甲，为齐难先自厚</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">赤棘：新与晋盟，齐楚同我</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">臧孙：修赋缮完，知难而备</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">败之所由</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">不在兵寡／而在失信</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">神人弗助，何以胜</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">备之所效</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">不在求胜／而在不倒</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">目标定低，故能再战</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：目标定在「不被压垮」上，一国反而活了下来。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">知难而有备，乃可以逞。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">成公元年·ZZ133</text>
+</svg>
