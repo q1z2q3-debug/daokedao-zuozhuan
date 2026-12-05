@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.3.4",
- "count": 111,
+ "version": "0.3.5",
+ "count": 112,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1971718,
- "section_total": 1554,
+ "full_bytes": 2005594,
+ "section_total": 1568,
  "sections": [
   "章旨",
   "经传",
@@ -30,7 +30,7 @@
   "庄公": 32,
   "闵公": 2,
   "僖公": 33,
-  "文公": 15
+  "文公": 16
  },
  "chapters": [
   {
@@ -12029,7 +12029,7 @@
    "pian": "文公",
    "pian_no": 6,
    "zhang_no": "文公15年",
-   "title": "文公·文公15年",
+   "title": "文公·文公十五年",
    "section_count": 14,
    "题目": "多行无礼：一副棺材停在两国边界，八个国家被一份贿赂买散。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ111.md",
@@ -12044,91 +12044,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1940532,
-   "full_end": 1971718,
+   "full_end": 1971722,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1940564,
-     "end": 1943336
+     "start": 1940568,
+     "end": 1943340
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1943336,
-     "end": 1946600
+     "start": 1943340,
+     "end": 1946604
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1946600,
-     "end": 1956144
+     "start": 1946604,
+     "end": 1956148
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1956144,
-     "end": 1957096
+     "start": 1956148,
+     "end": 1957100
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1957096,
-     "end": 1959058
+     "start": 1957100,
+     "end": 1959062
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1959058,
-     "end": 1962080
+     "start": 1959062,
+     "end": 1962084
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1962080,
-     "end": 1964133
+     "start": 1962084,
+     "end": 1964137
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1964133,
-     "end": 1964876
+     "start": 1964137,
+     "end": 1964880
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1964876,
-     "end": 1966422
+     "start": 1964880,
+     "end": 1966426
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1966422,
-     "end": 1967244
+     "start": 1966426,
+     "end": 1967248
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1967244,
-     "end": 1968137
+     "start": 1967248,
+     "end": 1968141
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1968137,
-     "end": 1968922
+     "start": 1968141,
+     "end": 1968926
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1968922,
-     "end": 1969381
+     "start": 1968926,
+     "end": 1969385
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1969381,
-     "end": 1971718
+     "start": 1969385,
+     "end": 1971722
+    }
+   ]
+  },
+  {
+   "id": "ZZ112",
+   "slug": "zz112",
+   "pian": "文公",
+   "pian_no": 6,
+   "zhang_no": "文公16年",
+   "title": "文公·文公16年",
+   "section_count": 14,
+   "题目": "我能往，寇亦能往：一个饥国用「不逃」活下来，一个富国的国君被自己人杀掉。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ112.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ112.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz112.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz112.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz112a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz112a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz112b-wo-neng-wang.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz112b-wo-neng-wang.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 1971722,
+   "full_end": 2005594,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 1971754,
+     "end": 1975494
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 1975494,
+     "end": 1978533
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 1978533,
+     "end": 1988631
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 1988631,
+     "end": 1990109
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 1990109,
+     "end": 1992092
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 1992092,
+     "end": 1995045
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 1995045,
+     "end": 1997467
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 1997467,
+     "end": 1998369
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 1998369,
+     "end": 2000059
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 2000059,
+     "end": 2000812
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 2000812,
+     "end": 2001735
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 2001735,
+     "end": 2002468
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 2002468,
+     "end": 2002948
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 2002948,
+     "end": 2005594
     }
    ]
   }
