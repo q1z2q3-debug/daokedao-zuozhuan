@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.3.6",
- "count": 113,
+ "version": "0.4.0",
+ "count": 114,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 2032238,
- "section_total": 1582,
+ "full_bytes": 2074822,
+ "section_total": 1596,
  "sections": [
   "章旨",
   "经传",
@@ -30,7 +30,7 @@
   "庄公": 32,
   "闵公": 2,
   "僖公": 33,
-  "文公": 17
+  "文公": 18
  },
  "chapters": [
   {
@@ -12247,7 +12247,7 @@
    "pian": "文公",
    "pian_no": 6,
    "zhang_no": "文公17年",
-   "title": "文公·文公17年",
+   "title": "文公·文公十七年",
    "section_count": 14,
    "题目": "畏首畏尾：一封账本式的长信，换回两个大夫做人质。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ113.md",
@@ -12262,91 +12262,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 2005598,
-   "full_end": 2032238,
+   "full_end": 2032242,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 2005630,
-     "end": 2009003
+     "start": 2005634,
+     "end": 2009007
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 2009003,
-     "end": 2011301
+     "start": 2009007,
+     "end": 2011305
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 2011301,
-     "end": 2018624
+     "start": 2011305,
+     "end": 2018628
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 2018624,
-     "end": 2019634
+     "start": 2018628,
+     "end": 2019638
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 2019634,
-     "end": 2021003
+     "start": 2019638,
+     "end": 2021007
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 2021003,
-     "end": 2023123
+     "start": 2021007,
+     "end": 2023127
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 2023123,
-     "end": 2024759
+     "start": 2023127,
+     "end": 2024763
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 2024759,
-     "end": 2025412
+     "start": 2024763,
+     "end": 2025416
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 2025412,
-     "end": 2027048
+     "start": 2025416,
+     "end": 2027052
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 2027048,
-     "end": 2027796
+     "start": 2027052,
+     "end": 2027800
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 2027796,
-     "end": 2028698
+     "start": 2027800,
+     "end": 2028702
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 2028698,
-     "end": 2029503
+     "start": 2028702,
+     "end": 2029507
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 2029503,
-     "end": 2029938
+     "start": 2029507,
+     "end": 2029942
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 2029938,
-     "end": 2032238
+     "start": 2029942,
+     "end": 2032242
+    }
+   ]
+  },
+  {
+   "id": "ZZ114",
+   "slug": "zz114",
+   "pian": "文公",
+   "pian_no": 6,
+   "zhang_no": "文公18年",
+   "title": "文公·文公18年",
+   "section_count": 14,
+   "题目": "吉德与凶德：一个饥国灭了庸，一个富国杀了君，一个执政只敢认「去一凶」之功。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ114.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ114.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz114.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz114.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz114a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz114a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz114b-ji-de-xiong-de.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz114b-ji-de-xiong-de.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 2032242,
+   "full_end": 2074822,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 2032274,
+     "end": 2034892
+    },
+    {
+     "no": "二",
+     "title": "经传",
+     "start": 2034892,
+     "end": 2039872
+    },
+    {
+     "no": "三",
+     "title": "传文",
+     "start": 2039872,
+     "end": 2054676
+    },
+    {
+     "no": "四",
+     "title": "校勘",
+     "start": 2054676,
+     "end": 2056592
+    },
+    {
+     "no": "五",
+     "title": "字义与句读",
+     "start": 2056592,
+     "end": 2059919
+    },
+    {
+     "no": "六",
+     "title": "今译",
+     "start": 2059919,
+     "end": 2063885
+    },
+    {
+     "no": "七",
+     "title": "史要",
+     "start": 2063885,
+     "end": 2066263
+    },
+    {
+     "no": "八",
+     "title": "三传异同",
+     "start": 2066263,
+     "end": 2066964
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 2066964,
+     "end": 2069139
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 2069139,
+     "end": 2069948
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 2069948,
+     "end": 2070996
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 2070996,
+     "end": 2071804
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 2071804,
+     "end": 2072314
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 2072314,
+     "end": 2074822
     }
    ]
   }
