@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 让与选</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>让与选</h1>
+    <div class="sub">鲁僖公二十七年　·　《左传·僖公二十七年》　·　一支要打大仗的军队，先选读书人当元帅</div>
+  </div>
+<div class="meta"><div><b>时</b><span>僖公二十七年</span></div><div><b>地</b><span>杞；睽、蔿；宋；被庐</span></div><div><b>人</b><span>杞桓公、鲁僖公、齐孝公、公子遂、楚成王、子文、子玉、蒍贾、宋公孙固、先轸、狐偃、狐毛、赵衰、郤縠、郤溱、栾枝、荀林父、魏犨</span></div><div><b>事</b><span>杞用夷礼，贬称「子」，秋入杞责无礼；子文治兵于睽「终朝而毕，不戮一人」，子玉治兵于蔿「终日而毕，鞭七人，贯三人耳」，国老贺子文，蒍贾不贺，谓「靖诸内而败诸外，所获几何」「刚而无礼」「过三百乘其不能以入」；楚合诸侯围宋，公孙固告急，先轸「报施救患取威定霸」，狐偃画伐曹卫之策；蒐于被庐，作三军，谋元帅，赵衰荐郤縠「说礼乐而敦诗书」，引《夏书》「赋纳以言，明试以功，车服以庸」，郤縠将中军；狐偃让上军于狐毛，赵衰让卿于栾枝、先轸</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>杞用夷礼：一字之贬</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「杞桓公来朝，用夷礼，故曰子。」</p>
+    <p>「公卑杞，杞不共也。」</p>
+    <p>秋，「入杞，责无礼也」。春天的一句评价，秋天成了一支兵。</p>
+  </div>
+  <div class="effect"><b>后果</b>贬在礼，不在国大小。</div>
+  <div class="src"><b>史源</b>二十七年春，杞桓公来朝，用夷礼，故曰子。公卑杞，杞不共也。秋，入杞，责无礼也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>终朝而毕，不戮一人</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>楚子将围宋，使子文治兵于睽。</p>
+    <p>「终朝而毕，不戮一人。」</p>
+    <p>八字，旧令尹的威望。</p>
+  </div>
+  <div class="effect"><b>后果</b>一早上练完，不罚一人。</div>
+  <div class="src"><b>史源</b>使子文治兵于睽，终朝而毕，不戮一人。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>终日而毕，鞭七人，贯三人耳</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>「子玉复治兵于蔿，终日而毕。」</p>
+    <p>「鞭七人，贯三人耳。」</p>
+    <p>「终日」对「终朝」，差在法。</p>
+  </div>
+  <div class="effect"><b>后果</b>七个字，新令尹的方法。</div>
+  <div class="src"><b>史源</b>子玉复治兵于蔿，终日而毕，鞭七人，贯三人耳。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>蒍贾不贺：一场庆功酒上的少年</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>国老皆贺子文，子文饮之酒。</p>
+    <p>「蒍贾尚幼，后至，不贺。」</p>
+    <p>「不知所贺。」四字，把满座的话都堵了。</p>
+    <div class="dlg"><span class="who">蒍贾</span><span class="say">「不知所贺。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「尚幼」二字最要紧。</div>
+  <div class="src"><b>史源</b>国老皆贺子文，子文饮之酒。蒍贾尚幼，后至，不贺。子文问之，对曰：不知所贺。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>靖诸内而败诸外：一句算术</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>「子之传政于子玉，曰：以靖国也。」</p>
+    <p>「靖诸内而败诸外，所获几何？」</p>
+    <p>「子玉之败，子之举也。举以败国，将何贺焉？」</p>
+    <div class="dlg"><span class="who">蒍贾</span><span class="say">「靖诸内而败诸外，所获几何？子玉之败，子之举也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>荐人而败国，贺什么。</div>
+  <div class="src"><b>史源</b>对曰：子之传政于子玉，曰：以靖国也。靖诸内而败诸外，所获几何？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>刚而无礼：四年后的预言</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>「子玉刚而无礼，不可以治民。」</p>
+    <p>「过三百乘，其不能以入矣。」</p>
+    <p>「苟入而贺，何后之有？」</p>
+    <div class="dlg"><span class="who">蒍贾</span><span class="say">「过三百乘，其不能以入矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>没有一句骂人，全是推理。</div>
+  <div class="src"><b>史源</b>子玉刚而无礼，不可以治民。过三百乘，其不能以入矣。苟入而贺，何后之有？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>报施救患，取威定霸</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>楚子及诸侯围宋，宋公孙固如晋告急。</p>
+    <p>先轸曰：「报施救患，取威定霸，于是乎在矣。」</p>
+    <p>十六字，四件事，没有一句讲道理。</p>
+    <div class="dlg"><span class="who">先轸</span><span class="say">「报施救患，取威定霸，于是乎在矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>报恩、救难、取威、定霸，一笔算清。</div>
+  <div class="src"><b>史源</b>先轸曰：报施救患，取威定霸，于是乎在矣。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>伐曹卫以解宋：把战场搬走</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「楚始得曹而新昏于卫。」</p>
+    <p>「若伐曹、卫，楚必救之，则齐、宋免矣。」</p>
+    <p>不打楚，打楚的两个新朋友。</p>
+    <div class="dlg"><span class="who">狐偃</span><span class="say">「若伐曹、卫，楚必救之，则齐、宋免矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>五字，把战场从宋搬到曹卫。</div>
+  <div class="src"><b>史源</b>狐偃曰：楚始得曹而新昏于卫，若伐曹、卫，楚必救之，则齐、宋免矣。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>蒐于被庐，作三军，谋元帅</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「于是乎蒐于被庐，作三军，谋元帅。」</p>
+    <p>「作三军」三字，一国军制之变。</p>
+    <p>「谋元帅」三字，全书最重要的一次人事。</p>
+  </div>
+  <div class="effect"><b>后果</b>先定标准，再排座次。</div>
+  <div class="src"><b>史源</b>于是乎蒐于被庐，作三军，谋元帅。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>说礼乐而敦诗书：荐人不荐人，荐标准</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「郤縠可。臣亟闻其言矣，说礼乐而敦诗书。」</p>
+    <p>「诗书，义之府也；礼乐，德之则也；德义，利之本也。」</p>
+    <p>「《夏书》曰：赋纳以言，明试以功，车服以庸。君盍试之？」</p>
+    <div class="dlg"><span class="who">赵衰</span><span class="say">「诗书，义之府也；礼乐，德之则也；德义，利之本也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>义不是利的反面，是利的本钱。</div>
+  <div class="src"><b>史源</b>赵衰曰：郤縠可。臣亟闻其言矣，说礼乐而敦诗书。诗书，义之府也；礼乐，德之则也；德义，利之本也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">11</span><h2>郤縠将中军：晋第一任元帅</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「使郤縠将中军，郤溱佐之。」</p>
+    <p>晋国的第一任元帅，是一个爱读书的人。</p>
+    <p>选人不看能不能打，看有没有「本」。</p>
+  </div>
+  <div class="effect"><b>后果</b>德义为利之本，人选即证。</div>
+  <div class="src"><b>史源</b>及使郤縠将中军，郤溱佐之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>让：一个要打仗的国家，先让位</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「使狐偃将上军，让于狐毛，而佐之。」——让的是兄长。</p>
+    <p>「命赵衰为卿，让于栾枝、先轸。」——让了两次。</p>
+    <p>「使栾枝将下军，先轸佐之。」让出来的位置，正好补上。</p>
+  </div>
+  <div class="effect"><b>后果</b>一环不脱。</div>
+  <div class="src"><b>史源</b>使狐偃将上军，让于狐毛，而佐之；命赵衰为卿，让于栾枝、先轸。使栾枝将下军，先轸佐之。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>杞用夷礼，贬称子</span></div><div class="tl-item"><em>是年</em><span>子文治兵不戮一人；子玉鞭七贯三；蒍贾不贺</span></div><div class="tl-item"><em>秋</em><span>入杞，责无礼</span></div><div class="tl-item"><em>冬</em><span>楚合诸侯围宋；公孙固告急；先轸定策、狐偃画谋</span></div><div class="tl-item"><em>冬</em><span>蒐于被庐，作三军，谋元帅；郤縠将中军；诸卿相让</span></div></div></div>
+<div class="after"><b>余波</b><p>同一年，楚国在治兵，晋国在选帅。楚国选的是「谁练得快、罚得狠」；晋国选的是「谁说礼乐、敦诗书」。楚国满座道贺，一个少年不贺；晋国三军排定，三个人各让一次。四年后的城濮，就是这两套选的账。</p></div>
+<div class="howto"><b>读法</b><ol><li>记七字：「说礼乐而敦诗书。」</li><li>记六字：「德义，利之本也。」</li><li>记十字：「过三百乘，其不能以入矣。」</li></ol></div>
+  <div class="foot">本书按：义不是利的反面，是利的本钱；让不是弱，是把位置放对。　润泽说 道可道之左传 · ZZ090</div>
+</div>
+</body>
+</html>
