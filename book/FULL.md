@@ -26175,7 +26175,7 @@
 **图一 · 故事图**：故事图 · 拜赐之师　[单独打开（raw HTML）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz098a.html)
 **图二 · 义理图**：义理图 · 勇与顺　[原图 SVG（raw）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz098b-ju-er-zeng-de.svg)
 
-## ZZ099　文公·文公3年
+## ZZ099　文公·文公三年
 
 ### 一　章旨
 

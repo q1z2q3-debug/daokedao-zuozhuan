@@ -6,7 +6,7 @@
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 1664716,
+ "full_bytes": 1664718,
  "section_total": 1386,
  "sections": [
   "章旨",
@@ -10721,7 +10721,7 @@
    "pian": "文公",
    "pian_no": 6,
    "zhang_no": "文公3年",
-   "title": "文公·文公3年",
+   "title": "文公·文公三年",
    "section_count": 14,
    "题目": "举人之周，与人之壹：烧掉船，回去收自己人的骨头。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ099.md",
@@ -10736,91 +10736,91 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 1642464,
-   "full_end": 1664716,
+   "full_end": 1664718,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1642495,
-     "end": 1643827
+     "start": 1642497,
+     "end": 1643829
     },
     {
      "no": "二",
      "title": "经传",
-     "start": 1643827,
-     "end": 1645450
+     "start": 1643829,
+     "end": 1645452
     },
     {
      "no": "三",
      "title": "传文",
-     "start": 1645450,
-     "end": 1650962
+     "start": 1645452,
+     "end": 1650964
     },
     {
      "no": "四",
      "title": "校勘",
-     "start": 1650962,
-     "end": 1652236
+     "start": 1650964,
+     "end": 1652238
     },
     {
      "no": "五",
      "title": "字义与句读",
-     "start": 1652236,
-     "end": 1653559
+     "start": 1652238,
+     "end": 1653561
     },
     {
      "no": "六",
      "title": "今译",
-     "start": 1653559,
-     "end": 1655104
+     "start": 1653561,
+     "end": 1655106
     },
     {
      "no": "七",
      "title": "史要",
-     "start": 1655104,
-     "end": 1657013
+     "start": 1655106,
+     "end": 1657015
     },
     {
      "no": "八",
      "title": "三传异同",
-     "start": 1657013,
-     "end": 1657833
+     "start": 1657015,
+     "end": 1657835
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 1657833,
-     "end": 1659564
+     "start": 1657835,
+     "end": 1659566
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 1659564,
-     "end": 1660193
+     "start": 1659566,
+     "end": 1660195
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 1660193,
-     "end": 1661607
+     "start": 1660195,
+     "end": 1661609
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 1661607,
-     "end": 1662831
+     "start": 1661609,
+     "end": 1662833
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 1662831,
-     "end": 1663245
+     "start": 1662833,
+     "end": 1663247
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 1663245,
-     "end": 1664716
+     "start": 1663247,
+     "end": 1664718
     }
    ]
   }
