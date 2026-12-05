@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 恃与恐</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>恃与恐</h1>
+    <div class="sub">鲁僖公二十六年　·　《左传·僖公二十六年》　·　没有牌的时候，怎么跟有牌的人谈</div>
+  </div>
+<div class="meta"><div><b>时</b><span>僖公二十六年</span></div><div><b>地</b><span>向、酅；鲁北鄙；夔；缗；谷</span></div><div><b>人</b><span>鲁僖公、齐孝公、展喜、展禽（柳下惠）、莒兹㔻公、宁庄子、东门襄仲、臧文仲、子玉、子西、夔子、齐公子雍、易牙、申公叔侯</span></div><div><b>事</b><span>向之盟寻洮盟；齐侵西鄙，公追至酅弗及；夏齐孝公伐北鄙，展喜犒师，受命于展禽，「小人恐矣，君子则否」「恃先王之命」，历数周公太公夹辅成王、成王赐盟「世世子孙无相害」、载在盟府大师职之、桓公昭旧职，「其若先君何」，齐侯乃还；襄仲臧文仲如楚乞师，臧孙道子玉伐齐宋；夔子不祀祝融鬻熊，「吾是以失楚，又何祀焉」，楚灭夔以夔子归；宋叛楚即晋，楚围缗；公以楚师伐齐取谷，置桓公子雍，易牙奉之，楚申公叔侯戍之</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>何恃而不恐：全篇的一问</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「室如县罄，野无青草，何恃而不恐？」</p>
+    <p>八字写尽鲁之穷，还是齐侯替他说出来的。</p>
+    <p>于是有了下面五字。</p>
+    <div class="dlg"><span class="who">齐孝公</span><span class="say">「室如县罄，野无青草，何恃而不恐？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>最凶的一问，只有一种答法。</div>
+  <div class="src"><b>史源</b>齐侯曰：室如县罄，野无青草，何恃而不恐？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>小人恐矣，君子则否</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>齐侯未入竟，展喜从之：「寡君闻君亲举玉趾，将辱于敝邑。」</p>
+    <p>「齐侯曰：鲁人恐乎？」</p>
+    <p>「小人恐矣，君子则否。」</p>
+    <div class="dlg"><span class="who">展喜</span><span class="say">「小人恐矣，君子则否。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先认一半，再立一半。</div>
+  <div class="src"><b>史源</b>对曰：小人恐矣，君子则否。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>恃先王之命：五字顶住</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「恃先王之命。」</p>
+    <p>不是恃兵、恃险、恃援。</p>
+    <p>兵会输，险会失，援会叛。</p>
+    <div class="dlg"><span class="who">展喜</span><span class="say">「恃先王之命。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>只有「先王之命」对方不敢公开否认。</div>
+  <div class="src"><b>史源</b>对曰：恃先王之命。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>成王赐盟：世世子孙，无相害也</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「昔周公、大公股肱周室，夹辅成王。」</p>
+    <p>「成王劳之而赐之盟，曰：世世子孙，无相害也。」</p>
+    <p>「载在盟府，大师职之。」</p>
+  </div>
+  <div class="effect"><b>后果</b>盟是天子赐的，且有档案、有保管人。</div>
+  <div class="src"><b>史源</b>成王劳之而赐之盟，曰：世世子孙，无相害也。载在盟府，大师职之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>桓公昭旧职：把你父亲请出来</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「桓公是以纠合诸侯而谋其不协。」</p>
+    <p>「弥缝其阙而匡救其灾，昭旧职也。」</p>
+    <p>「及君即位，诸侯之望曰：其率桓之功。」</p>
+  </div>
+  <div class="effect"><b>后果</b>把齐桓一生定性为「守盟」。</div>
+  <div class="src"><b>史源</b>桓公是以纠合诸侯而谋其不协，弥缝其阙而匡救其灾，昭旧职也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>其若先君何：最狠的一问</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「我敝邑用是不敢保聚。」</p>
+    <p>「岂其嗣世九年而弃命废职，其若先君何？君必不然。」</p>
+    <p>盟书可以赖，父亲赖不掉。</p>
+    <div class="dlg"><span class="who">展喜</span><span class="say">「岂其嗣世九年而弃命废职，其若先君何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是问对不对得起盟书，是问对不对得起父亲。</div>
+  <div class="src"><b>史源</b>曰：岂其嗣世九年而弃命废职，其若先君何？君必不然。恃此以不恐。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>齐侯乃还：四个字的价钱</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「齐侯乃还。」</p>
+    <p>没有一战，没有一币。</p>
+    <p>一言当一军。</p>
+  </div>
+  <div class="effect"><b>后果</b>他没有被打败，是被一句「你父亲」问住的。</div>
+  <div class="src"><b>史源</b>齐侯乃还。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>夔子：一句讲得通的话，保不住国</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「夔子不祀祝融与鬻熊，楚人让之。」</p>
+    <p>「我先王熊挚有疾，鬼神弗赦，而自窜于夔，吾是以失楚，又何祀焉？」</p>
+    <p>「楚成得臣、斗宜申帅师灭夔，以夔子归。」</p>
+    <div class="dlg"><span class="who">夔子</span><span class="say">「吾是以失楚，又何祀焉？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>恃一段家事，与恃一卷竹简，天壤之别。</div>
+  <div class="src"><b>史源</b>对曰：我先王熊挚有疾，鬼神弗赦，而自窜于夔，吾是以失楚，又何祀焉？</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>乞师与道之：一边说退，一边借兵</h2><span class="when">夏秋</span></div>
+  <div class="scene">
+    <p>「东门襄仲、臧文仲如楚乞师。」</p>
+    <p>「臧孙见于玉而道之伐齐、宋，以其不臣也。」</p>
+    <p>一句话，把楚兵引向东北。</p>
+  </div>
+  <div class="effect"><b>后果</b>辞令退一路兵，辞令也引来一路兵。</div>
+  <div class="src"><b>史源</b>臧孙见于玉而道之伐齐、宋，以其不臣也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>以师取谷：能左右之曰以</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「公以楚师伐齐，取谷。」</p>
+    <p>「凡师能左右之曰『以』。」</p>
+    <p>《左传》顺手一条书法定义。</p>
+  </div>
+  <div class="effect"><b>后果</b>借来的兵，打下的城。</div>
+  <div class="src"><b>史源</b>公以楚师伐齐，取谷。凡师能左右之曰以。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">11</span><h2>易牙奉雍：二十二年的一环</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「置桓公子雍于谷，易牙奉之以为鲁援。」</p>
+    <p>二十二年前，他与寺人貂杀群吏、饿死桓公。</p>
+    <p>「桓公之子七人，为七大夫于楚。」</p>
+  </div>
+  <div class="effect"><b>后果</b>齐的一半，在楚；齐的旧人，在鲁。</div>
+  <div class="src"><b>史源</b>置桓公子雍于谷，易牙奉之以为鲁援。楚申公叔侯戍之。桓公之子七人，为七大夫于楚。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>围缗：一叛即伐</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「宋以其善于晋侯也，叛楚即晋。」</p>
+    <p>「楚令尹子玉、司马子西帅师伐宋，围缗。」</p>
+    <p>小国在两强之间，一步一险。</p>
+  </div>
+  <div class="effect"><b>后果</b>叛的代价，来得比想象快。</div>
+  <div class="src"><b>史源</b>宋以其善于晋侯也，叛楚即晋。冬，楚令尹子玉、司马子西帅师伐宋，围缗。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春正月</em><span>向之盟，寻洮盟；齐侵西鄙，公追至酅弗及</span></div><div class="tl-item"><em>夏</em><span>齐孝公伐北鄙；展喜犒师，恃先王之命，齐侯乃还</span></div><div class="tl-item"><em>夏</em><span>襄仲、臧文仲如楚乞师；臧孙道子玉伐齐宋</span></div><div class="tl-item"><em>秋</em><span>楚成得臣、斗宜申灭夔，以夔子归</span></div><div class="tl-item"><em>冬</em><span>楚围缗；公以楚师伐齐取谷；置公子雍，易牙奉之</span></div></div></div>
+<div class="after"><b>余波</b><p>同一年，鲁国用了两种办法对付同一个敌人：先用一篇辞令把齐兵说回去，再用楚国的兵打进齐国。前一件事靠「共同的过去」，后一件事靠「别人的力量」。前者体面而无后患，后者得地而留祸——韩非后来正抓住这一点。</p></div>
+<div class="howto"><b>读法</b><ol><li>记五字：「恃先王之命。」</li><li>记八字：「小人恐矣，君子则否。」</li><li>记七字：「其若先君何？」</li></ol></div>
+  <div class="foot">本书按：没有牌就用共同的历史当牌，而共同的历史必须有一个共同承认的保管人。　润泽说 道可道之左传 · ZZ089</div>
+</div>
+</body>
+</html>
