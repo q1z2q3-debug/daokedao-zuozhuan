@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md … ZZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-zuozhuan/book.html
-- 版本：v0.6.5；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.6.6；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -185,10 +185,11 @@
 - ZZ131 宣公·宣公十七年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ131.md
 - ZZ132 宣公·宣公十八年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ132.md
 
-### 成公（5 章）
+### 成公（6 章）
 
 - ZZ133 成公·成公元年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ133.md
 - ZZ134 成公·成公二年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ134.md
 - ZZ135 成公·成公三年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ135.md
 - ZZ136 成公·成公四年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ136.md
-- ZZ137 成公·成公5年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ137.md
+- ZZ137 成公·成公五年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ137.md
+- ZZ138 成公·成公6年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ138.md
