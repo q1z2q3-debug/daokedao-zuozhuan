@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">有诅有祝</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">襄十七年：一年之内，四种「说话的人」——民、士、役人、家老。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 重丘</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">闭门而诟，一句骂值一座城</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 防</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">三百甲宵犯，送人而不恋战</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 华氏</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">杀于屋后，疯狗逐卿</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四论</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">重丘之诟：揭罪、连坐、反诘，把事说成德性，故伐随之。</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">臧坚之死：君赐不终、刑臣礼士，不受半赐，以杙抉伤。</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">向戌短策：不逐不同列，快走而已；不处理，事自寻出口。</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">子罕抶讴：不要人夸己，亦不要人骂人，惧其「分」也。</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">君赐不终</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">半给之恩，比不给更辱</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">臧坚 · 以杙抉伤</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">唯卿为大夫</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">自愿降格，是礼的另一面</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">晏婴 · 粗缞斩</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">注：宋国区区，而诅祝并起，非民之罪，乃政之分也。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">宋国区区，而有诅有祝，祸之本也</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">ZZ167 · 襄公十七年</text>
+</svg>
