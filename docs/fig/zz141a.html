@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 南冠与坏城</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>南冠与坏城</h1>
+    <div class="sub">鲁成公九年　·　《左传·成公九年》　·　一个俘虏的四句话，与一座城的两面墙</div>
+  </div>
+<div class="meta"><div><b>时</b><span>成公九年（前582）</span></div><div><b>地</b><span>蒲、邓、铜鞮、军府、渠丘、莒、郓、中城</span></div><div><b>人</b><span>杞桓公、季文子、范文子、穆姜、伯姬、晋景公、郑成公、公子成、伯蠲、栾书、钟仪、楚子重、渠丘公、公孙申、公子辰</span></div><div><b>事</b><span>春杞伯逆叔姬之丧（请之也）；为归汶阳之田故诸侯贰于晋，会于蒲寻马陵之盟，季文子问「德则不竞，寻盟何为」，范文子答「德之次也」，吴人不至；伯姬归宋，季文子如宋致女，赋《韩奕》五章，穆姜出房再拜赋《绿衣》卒章；晋人来媵；楚以重赂求郑，郑伯会楚公子成于邓；秋郑伯如晋被执于铜鞮；栾书伐郑而晋杀行成之伯蠲（非礼，兵交使在其间）；楚子重侵陈救郑；晋侯观军府见钟仪，税而吊之，问族、使琴、问君，范文子论四德而劝归之使合晋楚之成；楚子重伐莒，渠丘城恶众溃，莒杀楚公子平，莒城亦恶，浃辰之间楚克三都，君子叹「恃陋而不备，罪之大者也」；秦白狄伐晋；郑围许以救君；鲁城中城；楚公子辰如晋报聘</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>逆丧：五年一段婚事的终章</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「杞伯来逆叔姬之丧以归。」</p>
+    <p>成四「归叔姬故也」→成五「来归」→成八「卒」→本年「逆丧」。</p>
+    <p>「请之也」——是鲁国开口的。</p>
+  </div>
+  <div class="effect"><b>后果</b>一个女人被出、归国、死去，最后靠娘家人说一句话。</div>
+  <div class="src"><b>史源</b>九年春，杞桓公来逆叔姬之丧，请之也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>诸侯贰于晋</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「为归汶阳之田故，诸侯贰于晋。」</p>
+    <p>一与一夺之后，第二年就开始收账。</p>
+    <p>「晋人惧」——霸主开始怕了。</p>
+  </div>
+  <div class="effect"><b>后果</b>信用的账，是滞后的。</div>
+  <div class="src"><b>史源</b>为归汶阳之田故，诸侯贰于晋。晋人惧，会于蒲……</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>德则不竞，寻盟何为</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「会于蒲，以寻马陵之盟。」</p>
+    <p>季文子问范文子这一句。</p>
+    <p>盟是德的凭据，不是德的替代。</p>
+    <div class="dlg"><span class="who">季文子</span><span class="say">「德则不竞，寻盟何为？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把会盟的虚饰一语揭掉。</div>
+  <div class="src"><b>史源</b>季文子谓范文子曰：德则不竞，寻盟何为？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>德之次也</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「勤以抚之，宽以待之，坚彊以御之。」</p>
+    <p>「明神以要之，柔服而伐贰。」</p>
+    <p>五条全是手段，没有一条是德本身。</p>
+    <div class="dlg"><span class="who">范文子</span><span class="say">「德之次也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>知道自己在做次等的事，比假装在做头等的事要好。</div>
+  <div class="src"><b>史源</b>范文子曰：勤以抚之……德之次也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>吴人不至</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「是行也，将始会吴。」</p>
+    <p>「吴人不至。」</p>
+    <p>上年刚被教强的吴，本年已不买账。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸主开会，最重要的新客人缺席。</div>
+  <div class="src"><b>史源</b>是行也，将始会吴，吴人不至。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>致女：享礼里的三个人</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「伯姬归于宋。」「季文子如宋致女。」</p>
+    <p>复命，公享之，赋《韩奕》之五章。</p>
+    <p>以大国嫁女之盛，喻鲁宋之好。</p>
+  </div>
+  <div class="effect"><b>后果</b>一次外交，用一首诗说完。</div>
+  <div class="src"><b>史源</b>夏，季文子如宋致女，复命，公享之。赋《韩奕》之五章……</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>穆姜出房</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「穆姜出于房，再拜。」</p>
+    <p>「大夫勤辱，不忘先君以及嗣君，施及未亡人。」</p>
+    <p>「又赋《绿衣》之卒章而入。」</p>
+    <div class="dlg"><span class="who">穆姜</span><span class="say">「先君犹有望也！敢拜大夫之重勤。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个寡母，为嫁出去的女儿，赋了一首悼亡的诗。</div>
+  <div class="src"><b>史源</b>穆姜出于房，再拜……又赋《绿衣》之卒章而入。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">08</span><h2>执诸铜鞮</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「楚人以重赂求郑，郑伯会楚公子成于邓。」</p>
+    <p>「郑伯如晋。晋人讨其贰于楚也，执诸铜鞮。」</p>
+    <p>以会为阱。</p>
+  </div>
+  <div class="effect"><b>后果</b>「贰」的证据，正是他自己来朝。</div>
+  <div class="src"><b>史源</b>秋，郑伯如晋。晋人讨其贰于楚也，执诸铜鞮。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>兵交，使在其间</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「郑人使伯蠲行成，晋人杀之，非礼也。」</p>
+    <p>「兵交，使在其间可也。」</p>
+    <p>使者不可杀——不是因为仁慈。</p>
+  </div>
+  <div class="effect"><b>后果</b>杀了使者，战争就没有出口。</div>
+  <div class="src"><b>史源</b>栾书伐郑，郑人使伯蠲行成，晋人杀之，非礼也……</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>南冠而絷者</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「晋侯观于军府，见钟仪。」</p>
+    <p>「南冠而絷者，谁也？」</p>
+    <p>「郑人所献楚囚也。」</p>
+  </div>
+  <div class="effect"><b>后果</b>七年前的一件战利品，本年开口。</div>
+  <div class="src"><b>史源</b>晋侯观于军府，见钟仪。问之曰：南冠而絷者，谁也？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>泠人也：四问四答</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「使税之，召而吊之。」</p>
+    <p>问其族，曰：「泠人也。」能乐乎？「先人之职官也，敢有二事？」</p>
+    <p>与琴，「操南音」；问君，「非小人之所得知也」。</p>
+    <div class="dlg"><span class="who">钟仪</span><span class="say">「先人之职官也，敢有二事？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>被捆了七年，帽子还戴得正。</div>
+  <div class="src"><b>史源</b>使税之，召而吊之。再拜稽首。问其族，对曰：泠人也……</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>以朝于婴齐而夕于侧</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「固问之。」</p>
+    <p>「其为大子也，师保奉之，以朝于婴齐而夕于侧也。」</p>
+    <p>「不知其他。」</p>
+    <div class="dlg"><span class="who">钟仪</span><span class="say">「不知其他。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不夸君，不贬君，只说他怎么受教。</div>
+  <div class="src"><b>史源</b>固问之，对曰：其为大子也……不知其他。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>四德：楚囚，君子也</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「言称先职，不背本也；乐操土风，不忘旧也。」</p>
+    <p>「称大子，抑无私也；名其二卿，尊君也。」</p>
+    <p>「不背本，仁也；不忘旧，信也；无私，忠也；尊君，敏也。」</p>
+    <div class="dlg"><span class="who">范文子</span><span class="say">「事虽大，必济。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>由一个人的教养，判断一个国家的底子。</div>
+  <div class="src"><b>史源</b>公语范文子，文子曰：楚囚，君子也……</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">14</span><h2>归之，使合晋楚之成</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「君盍归之，使合晋、楚之成。」</p>
+    <p>「公从之，重为之礼，使归求成。」</p>
+    <p>「十二月，楚子使公子辰如晋，报钟仪之使。」</p>
+  </div>
+  <div class="effect"><b>后果</b>一个俘虏，成了两国之间第一个可信的通道。</div>
+  <div class="src"><b>史源</b>公从之，重为之礼，使归求成。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">15</span><h2>渠丘城恶</h2><span class="when">冬十一月</span></div>
+  <div class="scene">
+    <p>上年巫臣说「城已恶」，渠丘公说「其孰以我为虞」。</p>
+    <p>本年：「楚子重自陈伐莒，围渠丘。」</p>
+    <p>「渠丘城恶，众溃，奔莒。戊申，楚入渠丘。」</p>
+  </div>
+  <div class="effect"><b>后果</b>一句忠告，隔一年应验。</div>
+  <div class="src"><b>史源</b>冬十一月，楚子重自陈伐莒，围渠丘。渠丘城恶，众溃，奔莒。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">16</span><h2>勿杀，吾归而俘</h2><span class="when">冬十一月</span></div>
+  <div class="scene">
+    <p>「莒人囚楚公子平。」</p>
+    <p>「楚人曰：勿杀！吾归而俘。」</p>
+    <p>「莒人杀之。」</p>
+  </div>
+  <div class="effect"><b>后果</b>手里有一个可以换停战的筹码，他们杀掉了他。</div>
+  <div class="src"><b>史源</b>莒人囚楚公子平，楚人曰：勿杀！吾归而俘。莒人杀之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">17</span><h2>浃辰之间，楚克三都</h2><span class="when">冬十一月</span></div>
+  <div class="scene">
+    <p>「楚师围莒。莒城亦恶，庚申，莒溃。」</p>
+    <p>「楚遂入郓，莒无备故也。」</p>
+    <p>自戊申至庚申，十二日。</p>
+  </div>
+  <div class="effect"><b>后果</b>恃陋而不备，与恃怒而不计，是同一种病。</div>
+  <div class="src"><b>史源</b>楚师围莒。莒城亦恶，庚申，莒溃。楚遂入郓，莒无备故也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>备豫不虞</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「恃陋而不备，罪之大者也。」</p>
+    <p>「备豫不虞，善之大者也。」</p>
+    <p>「虽有丝麻，无弃菅蒯。」</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「言备之不可以已也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>善之大者，往往是最不显眼的那一件。</div>
+  <div class="src"><b>史源</b>君子曰：恃陋而不备，罪之大者也……言备之不可以已也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>郑围许：救君之计</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「郑人围许，示晋不急君也。」</p>
+    <p>「我出师以围许，为将改立君者，而纾晋使。」</p>
+    <p>「晋必归君。」</p>
+    <div class="dlg"><span class="who">公孙申</span><span class="say">「晋必归君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>让敌人觉得「扣着这个人已经没用了」。</div>
+  <div class="src"><b>史源</b>是则公孙申谋之，曰：我出师以围许……晋必归君。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">20</span><h2>城中城：与莒相反的一笔</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「城中城，书，时也。」</p>
+    <p>鲁修内城，合于时令。</p>
+    <p>一个修，一个不修；一个书「时」，一个记「溃」。</p>
+  </div>
+  <div class="effect"><b>后果</b>《春秋》的褒贬，常常成对出现，却不在同一行里。</div>
+  <div class="src"><b>史源</b>城中城，书，时也。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>杞伯逆叔姬之丧；九国同盟于蒲；吴人不至</span></div><div class="tl-item"><em>二月</em><span>伯姬归于宋</span></div><div class="tl-item"><em>夏</em><span>季文子如宋致女；穆姜赋《绿衣》；晋人来媵</span></div><div class="tl-item"><em>夏</em><span>楚以重赂求郑，郑伯会楚公子成于邓</span></div><div class="tl-item"><em>秋七月</em><span>齐顷公卒</span></div><div class="tl-item"><em>秋</em><span>郑伯如晋，执诸铜鞮；栾书伐郑，杀伯蠲</span></div><div class="tl-item"><em>秋</em><span>楚子重侵陈救郑</span></div><div class="tl-item"><em>秋</em><span>晋侯观军府，见钟仪；范文子论四德</span></div><div class="tl-item"><em>冬十一月</em><span>楚子重伐莒，入渠丘；莒杀楚公子平</span></div><div class="tl-item"><em>冬十一月</em><span>庚申莒溃，楚入郓</span></div><div class="tl-item"><em>冬</em><span>秦人白狄伐晋；郑围许；鲁城中城</span></div><div class="tl-item"><em>十二月</em><span>楚公子辰如晋报聘</span></div></div></div>
+<div class="after"><b>余波</b><p>一句「城已恶」，隔一年在十二天里兑现；一个俘虏，替两国搭了第一级台阶。</p></div>
+<div class="howto"><b>读法</b><ol><li>记七字：「德则不竞，寻盟何为。」</li><li>记八字：「恃陋而不备，罪之大者也。」</li><li>记七字：「兵交，使在其间。」战争也要留一个出口。</li></ol></div>
+  <div class="foot">本书按：善之大者，常是最不显眼的那一件——修墙、留使、放俘。　润泽说 道可道之左传 · ZZ141</div>
+</div>
+</body>
+</html>
