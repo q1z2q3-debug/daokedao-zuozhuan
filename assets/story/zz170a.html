@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 策</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>策</h1>
+    <div class="sub">鲁襄公二十年　·　《左传·襄公二十年》　·　向之盟、澶渊齐服、蔡燮之死、公子黄之呼、四诗与「臣不堪也」、宁殖「名藏在诸侯之策」</div>
+  </div>
+<div class="meta"><div><b>时</b><span>襄公二十年（前554）</span></div><div><b>地</b><span>向、澶渊、践土（追述）、宋都</span></div><div><b>人</b><span>鲁襄公、孟庄子（仲孙速）、季武子（季孙宿）、叔老（齐子）、晋平公、齐庄公（光）、蔡公子燮、蔡公子履、蔡文侯、楚康王、陈哀公、公子黄、庆虎、庆寅、宋平公、向戌、褚师段、卫宁殖（宁惠子）、宁喜（悼子）、孙林父、邾人、莒人</span></div><div><b>事</b><span>春及莒平，孟庄子盟于向（督扬之盟故）；夏盟澶渊（齐成故）；邾骤至而不能报，秋孟庄子伐邾；蔡公子燮欲以蔡事晋，蔡人杀之（书「杀其大夫」，言不与民同欲），弟履奔楚；陈庆虎庆寅诬公子黄「与蔡司马同谋」，黄奔楚自理（书「陈侯之弟」，言非其罪），将奔呼于国「五年不灭，是无天也」；叔老初聘于齐；冬季武子如宋报聘，赋《常棣》七章以卒，宋人重贿；归复命赋《鱼丽》卒章，公赋《南山有台》，武子去所「臣不堪也」；日食；卫宁殖疾，嘱宁喜「名藏在诸侯之策」「君入则掩之」，悼子许诺而卒</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>及莒平</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「二十年春，及莒平。」</p>
+    <p>上年莒从齐、邾伐鲁南鄙。</p>
+    <p>盟于向。</p>
+  </div>
+  <div class="effect"><b>后果</b>霸主一句盟辞，先在小国之间兑现。</div>
+  <div class="src"><b>史源</b>二十年春，及莒平。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>盟于向</h2><span class="when">正月辛亥</span></div>
+  <div class="scene">
+    <p>「孟庄子会莒人，盟于向。」</p>
+    <p>「督扬之盟故也。」</p>
+    <p>孟庄子，仲孙速。</p>
+  </div>
+  <div class="effect"><b>后果</b>「故也」二字，是因果笔：因上年那一句「大毋侵小」。</div>
+  <div class="src"><b>史源</b>孟庄子会莒人，盟于向，督扬之盟故也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>澶渊之盟</h2><span class="when">夏六月庚申</span></div>
+  <div class="scene">
+    <p>「公会晋侯、齐侯、宋公、卫侯、郑伯、曹伯、莒子、邾子、滕子、薛伯、杞伯、小邾子，盟于澶渊。」</p>
+    <p>「齐成故也。」</p>
+    <p>齐庄公亲来。</p>
+  </div>
+  <div class="effect"><b>后果</b>上年十国围齐，今年齐服——一场大战收于一字「成」。</div>
+  <div class="src"><b>史源</b>夏，盟于澶渊，齐成故也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>邾骤至</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「邾人骤至。」</p>
+    <p>「以诸侯之事，弗能报也。」</p>
+    <p>小国之怨，要排队。</p>
+  </div>
+  <div class="effect"><b>后果</b>「弗能报」三字，是霸主秩序的账期。</div>
+  <div class="src"><b>史源</b>邾人骤至，以诸侯之事，弗能报也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>伐邾</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「秋，孟庄子伐邾以报之。」</p>
+    <p>账清了才动手。</p>
+    <p>「报」字，是春秋的「对等」。</p>
+  </div>
+  <div class="effect"><b>后果</b>先办诸侯之事，再办自己的仇。</div>
+  <div class="src"><b>史源</b>秋，孟庄子伐邾以报之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>蔡燮之志</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「蔡公子燮欲以蔡之晋。」</p>
+    <p>「蔡人杀之。」</p>
+    <p>一句政策，一句死罪。</p>
+  </div>
+  <div class="effect"><b>后果</b>他不是错，是早。</div>
+  <div class="src"><b>史源</b>蔡公子燮欲以蔡之晋，蔡人杀之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>履奔楚</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「公子履，其母弟也，故出奔楚。」</p>
+    <p>同母弟，故连坐。</p>
+    <p>一人死，一人奔。</p>
+  </div>
+  <div class="effect"><b>后果</b>「故」字，是连坐的实情。</div>
+  <div class="src"><b>史源</b>公子履，其母弟也，故出奔楚。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>文侯之志</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「蔡文侯欲事晋，曰：先君与于践土之盟。」</p>
+    <p>「晋不可弃，且兄弟也。」</p>
+    <p>「畏楚，不能行而卒」。</p>
+    <div class="dlg"><span class="who">蔡文侯</span><span class="say">「先君与于践土之盟，晋不可弃，且兄弟也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「义」与「势」二字，困了他一生。</div>
+  <div class="src"><b>史源</b>先君与于践土之盟，晋不可弃，且兄弟也。畏楚，不能行而卒。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>楚使蔡无常</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「楚人使蔡无常。」</p>
+    <p>不是重赋，是「没有规矩」。</p>
+    <p>「公子燮求从先君以利蔡，不能而死」。</p>
+  </div>
+  <div class="effect"><b>后果</b>两句「不能」，是蔡国的全部处境。</div>
+  <div class="src"><b>史源</b>楚人使蔡无常，公子燮求从先君以利蔡，不能而死。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">10</span><h2>不与民同欲</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「书曰：蔡杀其大夫公子燮。」</p>
+    <p>「言不与民同欲也。」</p>
+    <p>书法之严。</p>
+  </div>
+  <div class="effect"><b>后果</b>不是「暴君杀贤」，是「民欲」与「政策」相左。</div>
+  <div class="src"><b>史源</b>书曰：蔡杀其大夫公子燮，言不与民同欲也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>庆氏之愬</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「陈庆虎、庆寅畏公子黄之偪。」</p>
+    <p>「愬诸楚曰：与蔡司马同谋。」</p>
+    <p>一条诬告，借大国之手。</p>
+    <div class="dlg"><span class="who">庆虎、庆寅</span><span class="say">「与蔡司马同谋。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把两个人名连在一起，罪名就成了。</div>
+  <div class="src"><b>史源</b>愬诸楚曰：与蔡司马同谋。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>奔楚自理</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「楚人以为讨，公子黄出奔楚。」</p>
+    <p>奔楚，是「自理」——自辩。</p>
+    <p>向裁判申辩裁判的偏心。</p>
+  </div>
+  <div class="effect"><b>后果</b>春秋最荒诞的一招：求「审自己的人」审自己。</div>
+  <div class="src"><b>史源</b>楚人以为讨，公子黄出奔楚。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">13</span><h2>称弟</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「陈侯之弟黄出奔楚。」</p>
+    <p>「言非其罪也。」</p>
+    <p>一个「弟」字，就是判决书。</p>
+  </div>
+  <div class="effect"><b>后果</b>《春秋》以称谓辩诬。</div>
+  <div class="src"><b>史源</b>陈侯之弟黄出奔楚，言非其罪也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>呼于国</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「公子黄将出奔，呼于国曰。」</p>
+    <p>「庆氏无道，求专陈国，暴蔑其君，而去其亲。」</p>
+    <p>「五年不灭，是无天也」。</p>
+    <div class="dlg"><span class="who">公子黄</span><span class="say">「庆氏无道，求专陈国，暴蔑其君，而去其亲，五年不灭，是无天也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把冤押在「天」上——弱者的最後一庭。</div>
+  <div class="src"><b>史源</b>公子黄将出奔，呼于国曰：庆氏无道……五年不灭，是无天也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">15</span><h2>初聘于齐</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「齐子初聘于齐，礼也。」</p>
+    <p>齐子，叔老。</p>
+    <p>齐庄公新即位。</p>
+  </div>
+  <div class="effect"><b>后果</b>新君立，诸侯先遣使。</div>
+  <div class="src"><b>史源</b>齐子初聘于齐，礼也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">16</span><h2>如宋报聘</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「季武子如宋，报向戌之聘也。」</p>
+    <p>上年向戌聘鲁。</p>
+    <p>「褚师段逆之以受享」。</p>
+  </div>
+  <div class="effect"><b>后果</b>一聘一报，礼尚往来。</div>
+  <div class="src"><b>史源</b>冬，季武子如宋，报向戌之聘也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">17</span><h2>赋常棣</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「赋《常棣》之七章以卒。」</p>
+    <p>「妻子好合，如鼓瑟琴。兄弟既翕，和乐且湛。」</p>
+    <p>鲁宋世婚，故言兄弟。</p>
+  </div>
+  <div class="effect"><b>后果</b>以「兄弟」结两国之好。</div>
+  <div class="src"><b>史源</b>赋《常棣》之七章以卒。宋人重贿之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">18</span><h2>赋鱼丽</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「归，复命，公享之，赋《鱼丽》之卒章。」</p>
+    <p>「物其有矣，维其时矣。」</p>
+    <p>美君之遣使得时。</p>
+  </div>
+  <div class="effect"><b>后果</b>四首诗，没有一句原创，却句句是当下。</div>
+  <div class="src"><b>史源</b>公享之，赋《鱼丽》之卒章。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">19</span><h2>南山有台</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「公赋《南山有台》。」</p>
+    <p>「乐只君子，邦家之基。」</p>
+    <p>君以「基」许臣。</p>
+  </div>
+  <div class="effect"><b>后果</b>一句诗，就是一句评语。</div>
+  <div class="src"><b>史源</b>公赋《南山有台》。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>臣不堪也</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「武子去所，曰：臣不堪也。」</p>
+    <p>去所，离席避让。</p>
+    <p>受其意，辞其名。</p>
+    <div class="dlg"><span class="who">季武子</span><span class="say">「臣不堪也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「辞」的最高形态：不说「不敢受」，只说「担不起」。</div>
+  <div class="src"><b>史源</b>武子去所，曰：臣不堪也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">21</span><h2>日食</h2><span class="when">十月丙辰朔</span></div>
+  <div class="scene">
+    <p>「冬十月丙辰朔，日有食之。」</p>
+    <p>《经》书，《传》无说。</p>
+    <p>天象入经，人事入传。</p>
+  </div>
+  <div class="effect"><b>后果</b>经传的分工，在这条上最清楚。</div>
+  <div class="src"><b>史源</b>冬十月丙辰朔，日有食之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>宁殖之疾</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「卫宁惠子疾，召悼子曰。」</p>
+    <p>「吾得罪于君，悔而无及也。」</p>
+    <p>悼子，宁喜。</p>
+    <div class="dlg"><span class="who">宁殖</span><span class="say">「吾得罪于君，悔而无及也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是悔改，是「悔之已晚」。</div>
+  <div class="src"><b>史源</b>卫宁惠子疾，召悼子曰：吾得罪于君，悔而无及也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>名在策</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「名藏在诸侯之策。」</p>
+    <p>「曰：孙林父、宁殖出其君。」</p>
+    <p>那一行字，不在自家谱上，在别人的档案里。</p>
+    <div class="dlg"><span class="who">宁殖</span><span class="say">「名藏在诸侯之策，曰：孙林父、宁殖出其君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他不怕死，怕「那一行字」。</div>
+  <div class="src"><b>史源</b>名藏在诸侯之策，曰：孙林父、宁殖出其君。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>君入则掩</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「君入则掩之。」</p>
+    <p>「若能掩之，则吾子也。」</p>
+    <p>唯一的解，是「改事实」。</p>
+    <div class="dlg"><span class="who">宁殖</span><span class="say">「君入则掩之。若能掩之，则吾子也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是辩白，不是求谥，是让那件事不再成立。</div>
+  <div class="src"><b>史源</b>君入则掩之。若能掩之，则吾子也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>不来食矣</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「若不能，犹有鬼神，吾有馁而已，不来食矣。」</p>
+    <p>鬼靠子孙之祭而「食」。</p>
+    <p>以「自绝于祭」为胁。</p>
+    <div class="dlg"><span class="who">宁殖</span><span class="say">「若不能，犹有鬼神，吾有馁而已，不来食矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把鬼神变成契约：祭不是形式，是交易。</div>
+  <div class="src"><b>史源</b>犹有鬼神，吾有馁而已，不来食矣。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">26</span><h2>许诺遂卒</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「悼子许诺，惠子遂卒。」</p>
+    <p>两个字，一诺。</p>
+    <p>八年后宁喜弑剽纳献公。</p>
+  </div>
+  <div class="effect"><b>后果</b>「遂卒」是安心而死；而这一诺，是孝的开始，也是死的开始。</div>
+  <div class="src"><b>史源</b>悼子许诺，惠子遂卒。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>及莒平，孟庄子盟于向（督扬之盟故）；蔡燮欲事晋被杀，履奔楚；陈庆氏诬公子黄，黄奔楚，呼于国</span></div><div class="tl-item"><em>夏六月庚申</em><span>盟于澶渊，齐成故也；叔老初聘于齐</span></div><div class="tl-item"><em>秋</em><span>孟庄子伐邾以报之</span></div><div class="tl-item"><em>冬</em><span>季武子如宋报聘，赋《常棣》；归复命赋《鱼丽》，公赋《南山有台》，「臣不堪也」；十月丙辰朔日食</span></div><div class="tl-item"><em>冬</em><span>卫宁殖疾，嘱宁喜「名藏在诸侯之策」，许诺而卒</span></div></div></div>
+<div class="after"><b>余波</b><p>宁喜于襄二十六年弑卫侯剽、纳献公，是「掩名」之诺的兑现；而献公既入，宁喜为献公所杀（襄二十七年），宁氏遂亡——「掩名」之法，终以「再出其君」为代价。陈庆虎、庆寅于襄二十三年为陈人所杀，公子黄之「五年」验矣。蔡自本年杀燮，至昭十一年楚灵王灭蔡，蔡之「从晋」终不能行。齐庄公自澶渊之盟始与晋平，而襄二十五年为崔杼所弑。季武子历襄、昭两世，为鲁之专政者；昭五年「四分公室」，季氏取其二。孟庄子（仲孙速）于本年八月卒，《经》书「仲孙蔑卒」为孟献子（上年），「仲孙速」卒在今年八月，鲁之三桓，自此皆入「孙」辈。</p></div>
+<div class="howto"><b>读法</b><ol><li>记六字：「名藏在诸侯之策」——人真正怕的，是那一行字。</li><li>再记五字：「不与民同欲」——正确的政策，也要等「时」。</li><li>再记四字：「臣不堪也」——辞的最高形态，是说自己不配。</li><li>最后记一句：「五年不灭，是无天也」——弱者最後的法庭，是天。</li></ol></div>
+  <div class="foot">本书按：策上的字改不了，只能改事；而改事之难，有时要再犯一次同样的罪。　润泽说 道可道之左传 · ZZ170</div>
+</div>
+</body>
+</html>
