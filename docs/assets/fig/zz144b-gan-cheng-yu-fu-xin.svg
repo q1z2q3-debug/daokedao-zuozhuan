@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">干城与腹心</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">享以训共俭，宴以示慈惠。政以礼成，民是以息。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一·盟</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">无相加戎</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二·享</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">地室县乐</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三·言</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">一矢相加</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">成公十二年：一场礼，三层判</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">宋西门：誓词七句，留「讨不庭」</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">交贽往来：道路无壅，四年真通</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">狄乘盟：不设备，败于交刚</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">文子曰：无礼必食言，吾死无日</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">礼之所用</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">不在排场／而在程序</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">政以礼成</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">武夫之职</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">不在爪牙／而在干城</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">制其腹心</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：失序总是先用多了，不是先用少了；多出来的那一分，就是刻度松动处。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">天下有道，则公侯为民干城</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">成公十二年·ZZ144</text>
+</svg>
