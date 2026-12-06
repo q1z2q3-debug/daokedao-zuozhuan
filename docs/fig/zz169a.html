@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 不瞑</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>不瞑</h1>
+    <div class="sub">鲁襄公十九年　·　《左传·襄公十九年》　·　督扬之盟、荀偃之死、林钟之铭、齐之废立、子孔之诛、醢夙沙卫</div>
+  </div>
+<div class="meta"><div><b>时</b><span>襄公十九年（前554）</span></div><div><b>地</b><span>督扬（祝柯）、泗上、漷水、蒲圃、著雍、穀、句渎之丘、洒蓝、高唐、大隧、柯、西郛、武城</span></div><div><b>人</b><span>鲁襄公、季武子（季孙宿）、臧武仲（臧纥）、仲孙蔑、叔孙豹（穆叔）、晋平公、荀偃（中行献子）、荀吴、士匄（范宣子）、栾盈（怀子）、栾鲂、叔向、齐灵公（环）、颜懿姬、鬷声姬、仲子、戎子、太子光（庄公）、公子牙、崔杼、高厚、夙沙卫、庆封、殖绰、工偻会、郑简公、子孔（公子嘉）、子展、子西、子产、子革、子良、公孙虿（子蟜）、石买（石共子）、石恶、孔成子、邾悼公、曹成公</span></div><div><b>事</b><span>督扬盟「大毋侵小」，执邾悼公，取邾田自漷水；享晋六卿，贿荀偃以吴寿梦之鼎；荀偃瘅疽目出，卒而不瞑、不可含，士匄两抚（事吴／嗣事于齐），乃瞑受含，「吾浅之为丈夫也」；季武子拜师赋《黍苗》《六月》，铸林钟铭鲁功，臧武仲谏三等之铭与「亡之道」；齐灵公「在我而已」废光立牙，崔杼微逆光，光杀戎子尸诸朝，灵公卒，执牙，夙沙卫奔高唐叛；士匄侵齐闻丧而还；王追赐公孙虿大路；崔杼杀高厚兼其室；郑子展子西杀子孔分其室，「三室如一」，子革子良奔楚，立子产为卿；齐围高唐，夙沙卫「揖之乃登」，殖绰工偻会夜缒纳师，醢卫于军；城西郛、城武城；穆叔赋《载驰》，「齐犹未也」；石恶不哀，孔成子「蹷其本」</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>督扬之盟</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「诸侯还自沂上，盟于督扬。」</p>
+    <p>盟辞四字：「大毋侵小。」</p>
+    <p>上年十国围齐，今年先给「强」定界。</p>
+    <div class="dlg"><span class="who">诸侯</span><span class="say">「大毋侵小。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>最简的盟辞，也最空：它只说「不该」，不说「怎么办」。</div>
+  <div class="src"><b>史源</b>盟于督扬，曰：大毋侵小。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>执邾子</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「执邾悼公，以其伐我故。」</p>
+    <p>上年邾伐鲁南鄙，为齐故。</p>
+    <p>盟辞刚说「大毋侵小」。</p>
+  </div>
+  <div class="effect"><b>后果</b>盟在台上，执在台下。</div>
+  <div class="src"><b>史源</b>执邾悼公，以其伐我故。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>疆田</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「遂次于泗上，疆我田。」</p>
+    <p>「取邾田，自漷水归之于我。」</p>
+    <p>以兵定界。</p>
+  </div>
+  <div class="effect"><b>后果</b>「疆」字，是「以军画界」。</div>
+  <div class="src"><b>史源</b>遂次于泗上，疆我田。取邾田，自漷水归之于我。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">04</span><h2>享六卿</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「公享晋六卿于蒲圃，赐之三命之服。」</p>
+    <p>「军尉、司马、司空、舆尉、候奄，皆受一命之服。」</p>
+    <p>赏自上及下，各有等。</p>
+  </div>
+  <div class="effect"><b>后果</b>一场胜仗的账，先记在「服」上。</div>
+  <div class="src"><b>史源</b>公享晋六卿于蒲圃，赐之三命之服。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>贿荀偃</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「贿荀偃束锦，加璧，乘马。」</p>
+    <p>「先吴寿梦之鼎。」</p>
+    <p>先送重器。</p>
+  </div>
+  <div class="effect"><b>后果</b>贿到「宝」的层级，因为仗是他主张的。</div>
+  <div class="src"><b>史源</b>贿荀偃束锦，加璧，乘马，先吴寿梦之鼎。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">06</span><h2>瘅疽</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「荀偃瘅疽，生疡于头。」</p>
+    <p>恶疮生于头。</p>
+    <p>「济河，及著雍，病，目出」。</p>
+  </div>
+  <div class="effect"><b>后果</b>上年誓「无敢复济」，今年济河即病。</div>
+  <div class="src"><b>史源</b>荀偃瘅疽，生疡于头。济河，及著雍，病，目出。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">07</span><h2>弗内</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「大夫先归者皆反。」</p>
+    <p>「士匄请见，弗内。」</p>
+    <p>不让人看见自己「目出」。</p>
+  </div>
+  <div class="effect"><b>后果</b>最后一次拒，是拒「被看见」。</div>
+  <div class="src"><b>史源</b>士匄请见，弗内。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>请后</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「请后，曰：郑甥可。」</p>
+    <p>郑甥，荀吴，其母为郑女。</p>
+    <p>家事，一句交代完。</p>
+    <div class="dlg"><span class="who">荀偃</span><span class="say">「郑甥可。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他把「家」安排得极简，因为心里还有「国」。</div>
+  <div class="src"><b>史源</b>请后，曰：郑甥可。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>不可含</h2><span class="when">二月甲寅</span></div>
+  <div class="scene">
+    <p>「二月甲寅，卒，而视，不可含。」</p>
+    <p>视，目睁；含，纳珠玉于口。</p>
+    <p>礼被卡住。</p>
+  </div>
+  <div class="effect"><b>后果</b>死不瞑目，不只是情，是「丧礼不成」。</div>
+  <div class="src"><b>史源</b>二月甲寅，卒，而视，不可含。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>抚以事吴</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>「宣子盥而抚之。」</p>
+    <p>「事吴，敢不如事主！」</p>
+    <p>「犹视」。</p>
+    <div class="dlg"><span class="who">士匄</span><span class="say">「事吴，敢不如事主！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先洗手才敢抚尸——敬；而所说的是「家事」。</div>
+  <div class="src"><b>史源</b>宣子盥而抚之，曰：事吴，敢不如事主！犹视。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>栾盈之问</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>「栾怀子曰：其为未卒事于齐故也乎？」</p>
+    <p>怀子，栾盈。</p>
+    <p>他猜到了。</p>
+    <div class="dlg"><span class="who">栾盈</span><span class="say">「其为未卒事于齐故也乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>同僚之中，只有他听懂了「未竟之事」。</div>
+  <div class="src"><b>史源</b>栾怀子曰：其为未卒事于齐故也乎？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>有如河</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>「乃复抚之曰：主苟终，所不嗣事于齐者，有如河！」</p>
+    <p>以河为誓。</p>
+    <p>「乃瞑，受含」。</p>
+    <div class="dlg"><span class="who">士匄</span><span class="say">「主苟终，所不嗣事于齐者，有如河！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>第一抚说家，不应；第二抚说国，乃瞑。</div>
+  <div class="src"><b>史源</b>乃复抚之曰：主苟终，所不嗣事于齐者，有如河！乃瞑，受含。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>吾浅</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>「宣子出，曰：吾浅之为丈夫也。」</p>
+    <p>浅，看轻。</p>
+    <p>他以为人所念是儿子。</p>
+    <div class="dlg"><span class="who">士匄</span><span class="say">「吾浅之为丈夫也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>自省六字，抵得一篇传。</div>
+  <div class="src"><b>史源</b>宣子出，曰：吾浅之为丈夫也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">14</span><h2>栾鲂伐齐</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「晋栾鲂帅师从卫孙文子伐齐。」</p>
+    <p>荀偃之诺，先由栾鲂行之。</p>
+    <p>卫亦出兵。</p>
+  </div>
+  <div class="effect"><b>后果</b>死者的誓，生者接着做。</div>
+  <div class="src"><b>史源</b>晋栾鲂帅师从卫孙文子伐齐。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">15</span><h2>拜师赋诗</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「季武子如晋拜师，晋侯享之。」</p>
+    <p>「范宣子为政，赋《黍苗》。」</p>
+    <p>「赋《六月》」。</p>
+  </div>
+  <div class="effect"><b>后果</b>两首诗，一来一往：晋以「劳来」自处，鲁以「北伐」许晋。</div>
+  <div class="src"><b>史源</b>季武子如晋拜师，晋侯享之。范宣子为政，赋《黍苗》。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>仰膏雨</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「小国之仰大国也，如百谷之仰膏雨焉！」</p>
+    <p>「若常膏之，其天下辑睦，岂唯敝邑？」</p>
+    <p>把「依附」说成「盼雨」。</p>
+    <div class="dlg"><span class="who">季武子</span><span class="say">「小国之仰大国也，如百谷之仰膏雨焉！若常膏之，其天下辑睦，岂唯敝邑？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>春秋辞令之名句：求助说得像抒情。</div>
+  <div class="src"><b>史源</b>小国之仰大国也，如百谷之仰膏雨焉！</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">17</span><h2>铸林钟</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「季武子以所得于齐之兵，作林钟而铭鲁功焉。」</p>
+    <p>以兵器铸钟。</p>
+    <p>以钟铭功。</p>
+  </div>
+  <div class="effect"><b>后果</b>把「杀人之器」化成「礼乐之器」，也化成「招牌」。</div>
+  <div class="src"><b>史源</b>季武子以所得于齐之兵，作林钟而铭鲁功焉。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>铭之三等</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「臧武仲谓季孙曰：非礼也。」</p>
+    <p>「天子令德，诸侯言时计功，大夫称伐。」</p>
+    <p>三等之铭。</p>
+    <div class="dlg"><span class="who">臧武仲</span><span class="say">「夫铭，天子令德，诸侯言时计功，大夫称伐。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先立标准，再判「非礼」。</div>
+  <div class="src"><b>史源</b>夫铭，天子令德，诸侯言时计功，大夫称伐。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>三句堵死</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「今称伐则下等也。」</p>
+    <p>「计功则借人也，言时则妨民多矣。」</p>
+    <p>「何以为铭？」</p>
+    <div class="dlg"><span class="who">臧武仲</span><span class="say">「今称伐则下等也，计功则借人也，言时则妨民多矣，何以为铭？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三个角度，一条路也不留。</div>
+  <div class="src"><b>史源</b>今称伐则下等也，计功则借人也，言时则妨民多矣，何以为铭？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>亡之道</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>「今将借人之力以救其死，若之何铭之？」</p>
+    <p>「小国幸于大国，而昭所获焉以怒之，亡之道也。」</p>
+    <p>把「铭」解构为「挑衅」。</p>
+    <div class="dlg"><span class="who">臧武仲</span><span class="say">「小国幸于大国，而昭所获焉以怒之，亡之道也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>炫耀战利，等于给下一场战争下定金。</div>
+  <div class="src"><b>史源</b>小国幸于大国，而昭所获焉以怒之，亡之道也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">21</span><h2>立光</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「齐侯娶于鲁，曰颜懿姬，无子。」</p>
+    <p>「其侄鬷声姬，生光，以为大子。」</p>
+    <p>光之立，已列于诸侯。</p>
+  </div>
+  <div class="effect"><b>后果</b>嫡嗣早定，本无争议。</div>
+  <div class="src"><b>史源</b>其侄鬷声姬，生光，以为大子。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">22</span><h2>戎子请立牙</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「诸子仲子、戎子，戎子嬖。」</p>
+    <p>「仲子生牙，属诸戎子。」</p>
+    <p>「戎子请以为大子，许之」。</p>
+  </div>
+  <div class="effect"><b>后果</b>一句话，动一国之本。</div>
+  <div class="src"><b>史源</b>戎子请以为大子，许之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>仲子三谏</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「废常，不祥；间诸侯，难。」</p>
+    <p>「光之立也，列于诸侯矣。」</p>
+    <p>「君必悔之」。</p>
+    <div class="dlg"><span class="who">仲子</span><span class="say">「不可。废常，不祥；间诸侯，难。光之立也，列于诸侯矣……君必悔之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三条理由，条条是「后果」，不是「道德」。</div>
+  <div class="src"><b>史源</b>仲子曰：不可。废常，不祥；间诸侯，难。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>在我而已</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「公曰：在我而已。」</p>
+    <p>四字，把常、诸侯、祥一并归到「我」。</p>
+    <p>与上年「在其君之德也」正对。</p>
+    <div class="dlg"><span class="who">齐灵公</span><span class="say">「在我而已。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四个字，后面是六条命。</div>
+  <div class="src"><b>史源</b>公曰：在我而已。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">25</span><h2>东光傅牙</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>「遂东大子光。」</p>
+    <p>「使高厚傅牙以为大子，夙沙卫为少傅。」</p>
+    <p>「东」是迁，名义未废，实已废。</p>
+  </div>
+  <div class="effect"><b>后果</b>不废之名，行废之实——名不正，则后必乱。</div>
+  <div class="src"><b>史源</b>遂东大子光，使高厚傅牙以为大子，夙沙卫为少傅。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">26</span><h2>微逆光</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「齐侯疾，崔杼微逆光。」</p>
+    <p>微，秘密。</p>
+    <p>「疾病，而立之」。</p>
+  </div>
+  <div class="effect"><b>后果</b>不声张、不请命，只做——权臣的手法。</div>
+  <div class="src"><b>史源</b>齐侯疾，崔杼微逆光。疾病，而立之。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">27</span><h2>尸诸朝</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>「光杀戎子，尸诸朝，非礼也。」</p>
+    <p>「妇人无刑；虽有刑，不在朝市。」</p>
+    <p>《左传》为失败者争体面。</p>
+  </div>
+  <div class="effect"><b>后果</b>她得宠、她请立子——但不该陈尸于朝。</div>
+  <div class="src"><b>史源</b>光杀戎子，尸诸朝，非礼也。妇人无刑。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">28</span><h2>灵公卒</h2><span class="when">五月壬辰晦</span></div>
+  <div class="scene">
+    <p>「夏五月壬辰晦，齐灵公卒。庄公即位。」</p>
+    <p>「执公子牙于句渎之丘。」</p>
+    <p>兄弟相残，始于一句「在我」。</p>
+  </div>
+  <div class="effect"><b>后果</b>父死之日，子执子。</div>
+  <div class="src"><b>史源</b>夏五月壬辰晦，齐灵公卒。庄公即位，执公子牙于句渎之丘。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">29</span><h2>卫奔高唐</h2><span class="when">五月</span></div>
+  <div class="scene">
+    <p>「以夙沙卫易己，卫奔高唐以叛。」</p>
+    <p>「易己」，换了我的位。</p>
+    <p>责任全推给一个少傅。</p>
+  </div>
+  <div class="effect"><b>后果</b>君把「废立」的账，记在臣头上。</div>
+  <div class="src"><b>史源</b>以夙沙卫易己，卫奔高唐以叛。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">30</span><h2>闻丧而还</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「晋士匄侵齐及穀，闻丧而还，礼也。」</p>
+    <p>上年他在平阴造疑兵。</p>
+    <p>本年他守「不伐丧」。</p>
+  </div>
+  <div class="effect"><b>后果</b>同一个人，两套规矩并用。</div>
+  <div class="src"><b>史源</b>晋士匄侵齐及穀，闻丧而还，礼也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">31</span><h2>追赐大路</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>「郑公孙虿卒，赴于晋大夫。」</p>
+    <p>「以其善于伐秦也」，「王追赐之大路」。</p>
+    <p>「使以行，礼也」。</p>
+  </div>
+  <div class="effect"><b>后果</b>人不在了，礼补上。</div>
+  <div class="src"><b>史源</b>王追赐之大路，使以行，礼也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">32</span><h2>崔杼杀高厚</h2><span class="when">秋八月</span></div>
+  <div class="scene">
+    <p>「崔杼杀高厚于洒蓝而兼其室。」</p>
+    <p>「书曰：齐杀其大夫。」</p>
+    <p>「从君于昏也」。</p>
+  </div>
+  <div class="effect"><b>后果</b>杀人不算完，还要「兼其室」。</div>
+  <div class="src"><b>史源</b>崔杼杀高厚于洒蓝而兼其室。书曰：齐杀其大夫。从君于昏也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">33</span><h2>讨子孔</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「郑子孔之为政也专，国人患之。」</p>
+    <p>「乃讨西宫之难与纯门之师。」</p>
+    <p>两件旧案一并算。</p>
+  </div>
+  <div class="effect"><b>后果</b>一内乱、一召外，都记在他账上。</div>
+  <div class="src"><b>史源</b>郑子孔之为政也专，国人患之，乃讨西宫之难与纯门之师。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">34</span><h2>杀子孔</h2><span class="when">甲辰</span></div>
+  <div class="scene">
+    <p>「子孔当罪，以其甲及子革、子良氏之甲守。」</p>
+    <p>「子展、子西率国人伐之，杀子孔而分其室。」</p>
+    <p>「书曰：郑杀其大夫。专也」。</p>
+  </div>
+  <div class="effect"><b>后果</b>杀他的是「国人」，不是两个人——因为他「专」到没有朋友。</div>
+  <div class="src"><b>史源</b>子展、子西率国人伐之，杀子孔而分其室。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">35</span><h2>三室如一</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「圭妫之班，亚宋子而相亲也。」</p>
+    <p>「二子孔亦相亲也。」</p>
+    <p>「三室如一，故及于难」。</p>
+  </div>
+  <div class="effect"><b>后果</b>专者必结党，党盛则同亡。</div>
+  <div class="src"><b>史源</b>三室如一，故及于难。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">36</span><h2>立子产</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>「子革、子良出奔楚，子革为右尹。」</p>
+    <p>「郑人使子展当国，子西听政。」</p>
+    <p>「立子产为卿」。</p>
+  </div>
+  <div class="effect"><b>后果</b>一乱之后，郑得一个能者——这是史眼。</div>
+  <div class="src"><b>史源</b>郑人使子展当国，子西听政，立子产为卿。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">37</span><h2>围高唐</h2><span class="when">冬十一月</span></div>
+  <div class="scene">
+    <p>「齐庆封围高唐，弗克。」</p>
+    <p>「齐侯围之，见卫在城上，号之，乃下。」</p>
+    <p>「问守备焉，以无备告」。</p>
+  </div>
+  <div class="effect"><b>后果</b>叛臣告君以「无备」：不欺，也不惧。</div>
+  <div class="src"><b>史源</b>齐侯围之，见卫在城上，号之，乃下。问守备焉，以无备告。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">38</span><h2>揖之乃登</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「揖之，乃登。」</p>
+    <p>君揖叛臣，叛臣还礼。</p>
+    <p>礼数未失，杀机已定。</p>
+  </div>
+  <div class="effect"><b>后果</b>最冷的一笔：一揖之间，生死已分。</div>
+  <div class="src"><b>史源</b>揖之，乃登。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">39</span><h2>醢卫</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「闻师将傅，食高唐人。」</p>
+    <p>「殖绰、工偻会夜缒纳师。」</p>
+    <p>「醢卫于军」。</p>
+  </div>
+  <div class="effect"><b>后果</b>殖绰报两仇：被俘之辱、代殿之耻。</div>
+  <div class="src"><b>史源</b>殖绰、工偻会夜缒纳师，醢卫于军。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">40</span><h2>城西郛</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「城西郛，惧齐也。」</p>
+    <p>齐未服，鲁先备。</p>
+    <p>一条极短的记。</p>
+  </div>
+  <div class="effect"><b>后果</b>「惧」字，是本年鲁国的底色。</div>
+  <div class="src"><b>史源</b>城西郛，惧齐也。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">41</span><h2>盟于大隧</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「齐及晋平，盟于大隧。」</p>
+    <p>「故穆叔会范宣子于柯。」</p>
+    <p>「穆叔见叔向，赋《载驰》之四章」。</p>
+  </div>
+  <div class="effect"><b>后果</b>盟了，鲁仍不放心。</div>
+  <div class="src"><b>史源</b>齐及晋平，盟于大隧。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">42</span><h2>赋载驰</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「叔向曰：肸敢不承命。」</p>
+    <p>《载驰》四章：「控于大邦，谁因谁极」。</p>
+    <p>以「小国受难」求援。</p>
+    <div class="dlg"><span class="who">叔向</span><span class="say">「肸敢不承命。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一首诗，抵一份国书。</div>
+  <div class="src"><b>史源</b>穆叔见叔向，赋《载驰》之四章。叔向曰：肸敢不承命。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">43</span><h2>齐犹未也</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「穆叔归曰：齐犹未也，不可以不惧。」</p>
+    <p>「乃城武城」。</p>
+    <div class="dlg"><span class="who">穆叔</span><span class="say">「齐犹未也，不可以不惧。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>盟了不等于安了——本年最清醒的一句。</div>
+  <div class="src"><b>史源</b>穆叔归曰：齐犹未也，不可以不惧。乃城武城。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">44</span><h2>石恶不哀</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>「卫石共子卒，悼子不哀。」</p>
+    <p>「孔成子曰：是谓蹷其本，必不有其宗。」</p>
+    <p>蹷，拔；本，根。</p>
+    <div class="dlg"><span class="who">孔成子</span><span class="say">「是谓蹷其本，必不有其宗。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>全篇以此收：一个生而忘亲。</div>
+  <div class="src"><b>史源</b>卫石共子卒，悼子不哀。孔成子曰：是谓蹷其本，必不有其宗。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>督扬盟「大毋侵小」，执邾悼公，取邾田自漷水；享晋六卿，贿荀偃吴寿梦之鼎</span></div><div class="tl-item"><em>二月甲寅</em><span>荀偃卒，视不可含；两抚（事吴／嗣事于齐），乃瞑受含</span></div><div class="tl-item"><em>春</em><span>季武子拜师赋诗；铸林钟铭功，臧武仲谏「亡之道」</span></div><div class="tl-item"><em>夏</em><span>齐灵公「在我而已」废光立牙；崔杼微逆光，立之；光杀戎子，尸诸朝</span></div><div class="tl-item"><em>五月壬辰晦</em><span>齐灵公卒，庄公即位，执公子牙；夙沙卫奔高唐叛</span></div><div class="tl-item"><em>秋</em><span>士匄侵齐闻丧而还；王追赐公孙虿大路；崔杼杀高厚兼其室；郑杀子孔，立子产为卿</span></div><div class="tl-item"><em>冬十一月</em><span>齐围高唐，夙沙卫「揖之乃登」；殖绰缒师，醢卫于军</span></div><div class="tl-item"><em>冬</em><span>城西郛；齐晋盟大隧，穆叔赋《载驰》；城武城；石恶不哀</span></div></div></div>
+<div class="after"><b>余波</b><p>晋之伐齐终成：襄二十年澶渊之盟，齐始服晋。栾盈于襄二十一年出奔楚，二十三年入绛为乱，败死曲沃，栾氏族灭——其本年「未卒事于齐」之问，正见栾氏与范氏之隙已深。荀吴（郑甥）后为中行穆子，平狄、灭肥、伐鲜虞，为晋之名将，荀偃之「郑甥可」不虚。臧武仲于襄二十三年奔邾，后奔齐，孔子称其「知」而不许其「仁」。季武子之「林钟」，后无闻；鲁之「城西郛」「城武城」，皆为备齐。齐庄公（光）于襄二十五年为崔杼所弑，「微逆」之报也。夙沙卫既醢，齐之内乱未已：庆封、崔杼相攻，终至「崔氏之灭」（襄二十七年）。郑子产自本年立为卿，历简、定、献、声四世，为郑之柱石；「三室如一」之祸既过，郑始有「子产之政」。石恶后为卫之乱臣，襄二十六年「孙氏之乱」与焉，孔成子之言验。</p></div>
+<div class="howto"><b>读法</b><ol><li>记六字：「吾浅之为丈夫也」——人死念国，非念家。</li><li>再记四字：「在我而已」——凡「我说了算」处，都埋着「不在我」的祸。</li><li>再记六字：「昭所获焉以怒之」——炫耀战利，是给下一战下定金。</li><li>最后记五个字：「立子产为卿」——乱的值与不值，看乱后立的是谁。</li></ol></div>
+  <div class="foot">本书按：死不瞑目者，债未偿；生而不哀者，根已断。　润泽说 道可道之左传 · ZZ169</div>
+</div>
+</body>
+</html>
