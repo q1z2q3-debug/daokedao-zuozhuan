@@ -4,7 +4,7 @@
 
 ## 怎么取（先读这四条再动手）
 
-1. 通读：读 `FULL.md`（约 3.4 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
+1. 通读：读 `FULL.md`（约 3.5 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
 2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。
 
 3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；回链分两种：机读取文本走 raw（`md_raw`/`page_raw_html`/`fig_raw_svg`，纯文本、跨环境稳）；人要看图必须走 Pages（`story`/`fig`）——raw 的 html/svg 以 text/plain 返回，打开是源码不是画面。
@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md … ZZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-zuozhuan/book.html
-- 版本：v0.7.9；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.7.10；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -206,7 +206,7 @@
 - ZZ149 成公·成公十七年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ149.md
 - ZZ150 成公·成公十八年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ150.md
 
-### 襄公（10 章）
+### 襄公（11 章）
 
 - ZZ151 襄公·襄公元年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ151.md
 - ZZ152 襄公·襄公二年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ152.md
@@ -217,4 +217,5 @@
 - ZZ157 襄公·襄公七年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ157.md
 - ZZ158 襄公·襄公八年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ158.md
 - ZZ159 襄公·襄公九年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ159.md
-- ZZ160 襄公·襄公10年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ160.md
+- ZZ160 襄公·襄公十年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ160.md
+- ZZ161 襄公·襄公11年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ161.md
