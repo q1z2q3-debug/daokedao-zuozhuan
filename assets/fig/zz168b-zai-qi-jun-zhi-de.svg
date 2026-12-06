@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">君德</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">襄十八年：十国围齐，胜负不在沟，在「君固无勇」四字。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 誓</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">沉玉自质，无敢复济</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 望</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">疏陈曳柴，齐侯脱归</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 听</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">鸟声马声城乌，三报其遁</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四论</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">梦讼：断首犹戴，自知有罪而自判其死。</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">沉玉：「神主」即民，把生还押在必胜上。</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">疑兵：疏陈、左实右伪、曳柴——众是造出来的。</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">三报：只报迹象、不下断语，是情报的诚实。</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">在其君之德也</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">术可听，数可推，断在德</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">叔向 · 六字收全篇</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">轻则失众</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">社稷之主不可以轻</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">太子光 · 抽剑断鞅</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">注：齐有险而不守，晋无众而示众；故沟浅不足恃，君怯则国危。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">在其君之德也</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">ZZ168 · 襄公十八年</text>
+</svg>
