@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">众怒专欲</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">众怒难犯，专欲难成。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一·偪阳</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">胜之不武</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二·西宫</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">先守后出</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三·仓门</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">焚书安众</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">襄公十年：一人执手，一卷焚书</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">荀罃：城小而固，弗胜为笑</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">子产：为门者，完守备，成列而后出</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">子孔：为书以定国，众怒而焚之</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">子产：专欲无成，犯众兴祸</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">两难相合</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">众怒难犯／专欲难成</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">合之为危道</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">先后之辨</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">子西先出／子产先守</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">序在事前</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本书按：乱时最缺的不是勇气，是次序。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">众怒难犯，专欲难成，合二难以安国，危之道也。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">襄公十年·ZZ160</text>
+</svg>
