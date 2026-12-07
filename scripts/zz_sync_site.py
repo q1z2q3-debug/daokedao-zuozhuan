@@ -52,6 +52,9 @@ def main():
     new = '"%s 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + %s）"' % (a.chars_num, a.tail)
     s, n2 = re.subn(pat, new, s, count=1)
     assert n2 == 1, "chars 未替换"
+    # 兜底：若替换后仍残留「） 万字（…）」重复尾，收紧为一处
+    while re.search(r"（[^（）]*定 \d+ 年[^（）]*） 万字（隐 11[^（）]*）", s):
+        s = re.sub(r"（([^（）]*定 \d+ 年[^（）]*）) 万字（隐 11[^（）]*）", r"（\1", s, count=1)
 
     # 3 extra 末条（襄公卷）
     pat3 = r'\("(?:襄|昭|定|哀)公[^"]*ZZ\d+[^"]*", "https://q1z2q3-debug\.github\.io/daokedao-zuozhuan/ch/zz\d+\.html"\)'
