@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 小事大，大字小</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>小事大，大字小</h1>
+    <div class="sub">游吉论礼·楚封二公子·吴灭徐·伍员三师肄楚</div>
+  </div>
+<div class="meta"><div><b>时</b><span>昭公三十年（前512）</span></div><div><b>地</b><span>鲁·晋·郑·楚·吴·徐</span></div><div><b>要</b><span>礼是两向·肄楚三师</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>公在乾侯</h2><span class="when">春王正月</span></div>
+  <div class="scene">
+    <p>《经》：公在乾侯。</p>
+    <p>《传》：不先书郓与乾侯。</p>
+    <p>「非公，且征过也」。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「三十年春，王正月，公在乾侯。不先书郓与乾侯，非公，且征过也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一在字，是责而非记。</div>
+  <div class="src"><b>史源</b>三十年春，王正月，公在乾侯。不先书郓与乾侯，非公，且征过也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>晋顷公卒</h2><span class="when">夏六月</span></div>
+  <div class="scene">
+    <p>晋侯去疾卒。</p>
+    <p>秋八月，葬。</p>
+    <p>郑游吉吊，且送葬。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「夏六月，晋顷公卒。秋八月，葬。郑游吉吊，且送葬。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一吊一送，本为二事。</div>
+  <div class="src"><b>史源</b>夏六月，晋顷公卒。秋八月，葬。郑游吉吊，且送葬。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>今吾子无贰</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>魏献子使士景伯诘之。</p>
+    <p>悼公之丧，子西吊，子蟜送葬。</p>
+    <p>「今吾子无贰，何故？」</p>
+    <div class="dlg"><span class="who">士景伯</span><span class="say">「悼公之丧，子西吊，子蟜送葬。今吾子无贰，何故？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一诘字，见礼数之较。</div>
+  <div class="src"><b>史源</b>魏献子使士景伯诘之，曰：「悼公之丧，子西吊，子蟜送葬。今吾子无贰，何故？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>小事大，大字小</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>游吉答：礼也者，小事大，大字小之谓。</p>
+    <p>事大在共其时命。</p>
+    <p>字小在恤其所无。</p>
+    <div class="dlg"><span class="who">游吉</span><span class="say">「诸侯所以归晋君，礼也。礼也者，小事大，大字小之谓。事大在共其时命，字小在恤其所无。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>礼是两向，不是单向之贡。</div>
+  <div class="src"><b>史源</b>对曰：「诸侯所以归晋君，礼也。礼也者，小事大，大字小之谓。事大在共其时命，字小在恤其所无。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>先王之制</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>诸侯之丧，士吊，大夫送葬。</p>
+    <p>唯嘉好、聘享、三军之事，使卿。</p>
+    <p>「虽士大夫有所不获数矣」。</p>
+    <div class="dlg"><span class="who">游吉</span><span class="say">「先王之制，诸侯之丧，士吊，大夫送葬。唯嘉好、聘享、三军之事，于是乎使卿。晋之丧事，敝邑之间，先君有所助执绋矣。若其不间，虽士大夫有所不获数矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>士、大夫、卿，各有其分。</div>
+  <div class="src"><b>史源</b>对曰：「先王之制，诸侯之丧，士吊，大夫送葬。唯嘉好、聘享、三军之事，于是乎使卿。晋之丧事，敝邑之间，先君有所助执绋矣。若其不间，虽士大夫有所不获数矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>庆加讨乏</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>大国之惠，庆其加，不讨其乏。</p>
+    <p>「明厎其情，取备而已」。</p>
+    <p>灵王之丧，印段实往，王吏不讨。</p>
+    <div class="dlg"><span class="who">游吉</span><span class="say">「大国之惠，亦庆其加，而不讨其乏，明厎其情，取备而已，以为礼也。灵王之丧，我先君简公在楚，我先大夫印段实往，敝邑之少卿也。王吏不讨，恤所无也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>礼之量在备，不在极。</div>
+  <div class="src"><b>史源</b>对曰：「大国之惠，亦庆其加，而不讨其乏，明厎其情，取备而已，以为礼也。灵王之丧，我先君简公在楚，我先大夫印段实往，敝邑之少卿也。王吏不讨，恤所无也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>旧有丰有省</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>「女盍从旧」。</p>
+    <p>旧有丰有省，不知所从。</p>
+    <p>「从其省，则吉在此矣」。</p>
+    <div class="dlg"><span class="who">游吉</span><span class="say">「今大夫曰，女盍从旧。旧有丰有省，不知所从。从其丰，则寡君幼弱，是以不共；从其省，则吉在此矣。唯大夫图之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一旧字，被两解破之。</div>
+  <div class="src"><b>史源</b>对曰：「今大夫曰，女盍从旧。旧有丰有省，不知所从。从其丰，则寡君幼弱，是以不共；从其省，则吉在此矣。唯大夫图之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>不能诘</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>晋人不能诘。</p>
+    <p>一诘之起。</p>
+    <p>终以不能诘之服。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「晋人不能诘。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>辞之守，胜于辩之锋。</div>
+  <div class="src"><b>史源</b>晋人不能诘。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>二公子奔楚</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>吴子使徐人执掩余，使钟吾人执烛庸。</p>
+    <p>二公子奔楚。</p>
+    <p>小国难处两大之间。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「吴子使徐人执掩余，使钟吾人执烛庸。二公子奔楚，楚子大封，而定其徙。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一奔一执，见小国之势。</div>
+  <div class="src"><b>史源</b>吴子使徐人执掩余，使钟吾人执烛庸。二公子奔楚，楚子大封，而定其徙。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>将以害吴</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>使居养，莠尹然、沈尹戌城之。</p>
+    <p>取城父与胡田以与之。</p>
+    <p>「将以害吴也」。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「使监马尹大心逆吴公子，使居养。莠尹然、左司马沈尹戌城之，取于城父与胡田以与之，将以害吴也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一城一田，皆为害之具。</div>
+  <div class="src"><b>史源</b>使监马尹大心逆吴公子，使居养。莠尹然、左司马沈尹戌城之，取于城父与胡田以与之，将以害吴也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>子西之谏</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>吴光新得国，而亲其民。</p>
+    <p>「视民如子，辛苦同之，将用之也」。</p>
+    <p>「强其仇以重怒之，无乃不可乎」。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「吴光新得国，而亲其民。视民如子，辛苦同之，将用之也。若好吴边疆，使柔服焉，犹惧其至。吾又强其仇以重怒之，无乃不可乎！」</span></div>
+    <div class="dlg"><span class="who">子西</span><span class="say">「吴，周之胄裔也，而弃在海滨，不与姬通。今而始大，比于诸华。光又甚文，将自同于先王。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>谋之害，常在自己加其怒。</div>
+  <div class="src"><b>史源</b>子西谏曰：「吴光新得国，而亲其民。视民如子，辛苦同之，将用之也。若好吴边疆，使柔服焉，犹惧其至。吾又强其仇以重怒之，无乃不可乎！吴，周之胄裔也，而弃在海滨，不与姬通。今而始大，比于诸华。光又甚文，将自同于先王。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>以待其归</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>不知天将为虐乎，其抑亦将祚吴乎。</p>
+    <p>「其终不远矣」。</p>
+    <p>「姑亿吾鬼神，而宁吾族姓」。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「不知天将以为虐乎，使翦丧吴国而封大异姓乎，其抑亦将卒以祚吴乎？其终不远矣。我盍姑亿吾鬼神，而宁吾族姓，以待其归，将焉用自播扬焉？」</span></div>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「王弗听。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>能待者，方能承其终。</div>
+  <div class="src"><b>史源</b>子西曰：「不知天将以为虐乎，使翦丧吴国而封大异姓乎，其抑亦将卒以祚吴乎？其终不远矣。我盍姑亿吾鬼神，而宁吾族姓，以待其归，将焉用自播扬焉？」王弗听。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>防山以水之</h2><span class="when">冬十二月</span></div>
+  <div class="scene">
+    <p>吴子怒，执钟吾子。</p>
+    <p>遂伐徐，防山以水之。</p>
+    <p>己卯，灭徐。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「吴子怒，冬十二月，吴子执钟吾子，遂伐徐，防山以水之。己卯，灭徐。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>水可为兵，山可为堤。</div>
+  <div class="src"><b>史源</b>吴子怒，冬十二月，吴子执钟吾子，遂伐徐，防山以水之。己卯，灭徐。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>断其发</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>徐子章禹断其发，携其夫人。</p>
+    <p>以逆吴子。</p>
+    <p>吴子唁而送之。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「徐子章禹断其发，携其夫人，以逆吴子。吴子唁而送之，使其迩臣从之，遂奔楚。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一断字，见君自去其饰。</div>
+  <div class="src"><b>史源</b>徐子章禹断其发，携其夫人，以逆吴子。吴子唁而送之，使其迩臣从之，遂奔楚。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>城夷处徐子</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>沈尹戌帅师救徐，弗及。</p>
+    <p>遂城夷。</p>
+    <p>使徐子处之。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「楚沈尹戌帅师救徐，弗及，遂城夷，使徐子处之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一弗及，见救之迟。</div>
+  <div class="src"><b>史源</b>楚沈尹戌帅师救徐，弗及，遂城夷，使徐子处之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>伐楚何如</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>吴子问于伍员。</p>
+    <p>「今余将自有之矣」。</p>
+    <p>「伐楚何如」。</p>
+    <div class="dlg"><span class="who">吴王阖闾</span><span class="say">「初而言伐楚，余知其可也，而恐其使余往也，又恶人之有余之功也。今余将自有之矣，伐楚何如？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一段问，把私与功并陈。</div>
+  <div class="src"><b>史源</b>吴子问于伍员曰：「初而言伐楚，余知其可也，而恐其使余往也，又恶人之有余之功也。今余将自有之矣，伐楚何如？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>众而乖</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>楚执政众而乖。</p>
+    <p>「莫适任患」。</p>
+    <p>一乖字，是疲之本。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「楚执政众而乖，莫适任患。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>楚之病在乖，不在兵弱。</div>
+  <div class="src"><b>史源</b>对曰：「楚执政众而乖，莫适任患。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>三师以肄</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>为三师以肄，一师至，彼必皆出。</p>
+    <p>「彼出则归，彼归则出」。</p>
+    <p>「楚必道敝」。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「若为三师以肄焉，一师至，彼必皆出。彼出则归，彼归则出，楚必道敝。亟肄以罢之，多方以误之，既罢而后以三军继之，必大克之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>胜不必一战，可累其力。</div>
+  <div class="src"><b>史源</b>对曰：「若为三师以肄焉，一师至，彼必皆出。彼出则归，彼归则出，楚必道敝。亟肄以罢之，多方以误之，既罢而后以三军继之，必大克之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>楚始病</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>阖闾从之。</p>
+    <p>「楚于是乎始病」。</p>
+    <p>一病字，为入郢之远因。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「阖闾从之。楚于是乎始病。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>势之转，常在不觉之年。</div>
+  <div class="src"><b>史源</b>阖闾从之。楚于是乎始病。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春王正月</em><span>公在乾侯；《传》「非公，且征过也」</span></div><div class="tl-item"><em>夏六月</em><span>晋顷公去疾卒；秋八月葬</span></div><div class="tl-item"><em></em><span>郑游吉吊且送葬；士景伯诘「无贰」</span></div><div class="tl-item"><em></em><span>游吉「礼也者，小事大，大字小之谓」</span></div><div class="tl-item"><em></em><span>「庆其加，不讨其乏」；「旧有丰有省」</span></div><div class="tl-item"><em></em><span>晋人不能诘</span></div><div class="tl-item"><em></em><span>吴使徐、钟吾执掩余、烛庸；二公子奔楚</span></div><div class="tl-item"><em></em><span>楚大封，居养，城之，与城父胡田</span></div><div class="tl-item"><em></em><span>子西谏「强其仇以重怒之」；王弗听</span></div><div class="tl-item"><em>冬十二月</em><span>吴执钟吾子，伐徐，防山以水之</span></div><div class="tl-item"><em>己卯</em><span>灭徐；徐子章禹断其发以降</span></div><div class="tl-item"><em></em><span>吴子唁而送之，遂奔楚</span></div><div class="tl-item"><em></em><span>沈尹戌救徐弗及，城夷处徐子</span></div><div class="tl-item"><em></em><span>阖闾问伐楚；伍员「众而乖」</span></div><div class="tl-item"><em></em><span>「三师以肄」；「彼出则归，彼归则出」</span></div><div class="tl-item"><em></em><span>阖闾从之；楚于是乎始病</span></div></div></div>
+<div class="after"><b>余波</b><p>['「楚始病」之后五年，定四年「柏举之战」「五战及郢」，楚昭王出奔，伍员「鞭平王尸」；本年一「肄」，为其「本」。', '二公子居养，定四年「吴入郢」时「掩余、烛庸」之后「在楚」，为吴之「内」患；子西之谏，终不能「弭」。', '徐既灭，其族「奔楚」；「章禹」后「处夷」，定四年「夷」为吴所「取」。', '晋顷公之后，「定公」立，「六卿」益强；游吉「礼」之论，为战国「邦交」之「礼」之「范」。', '昭公「在乾侯」，三十一年「又在外」，三十二年「薨」；「非公」之「书」，终其「身」不改。', '「防山以水之」之「术」，后「智伯」灌「晋阳」，「水」之「为」兵，其「源」可「溯」于此。']</p></div>
+<div class="howto"><b>读法</b><ol><li>本年宜「对读」两段辞：游吉之「礼」与子西之「谏」——一「守」一「虑」，皆以「度」为「衡」。</li><li>「礼也者，小事大，大字小之谓」十字，宜与《论语》「礼之用，和为贵」并看：一「两向」，一「和」，皆非「单向」之「卑」。</li><li>「庆其加，而不讨其乏」八字，是「邦交」之「尺」；读时注意「取备而已」四字——一「备」字，见「礼」之「止」。</li><li>「旧有丰有省，不知所从」一段，是「以子之矛攻子之盾」之「范」：一「旧」字，被「两」解「破」。</li><li>子西之谏，机在「强其仇以重怒之」：一「重」字，见「术」之「自」伤；与《孙子》「致人而不致于人」对读。</li><li>伍员「三师以肄」，须与《孙子·虚实》「形人而我无形」并看：一「出」一「归」，正「致人」之「实」。</li><li>「楚于是乎始病」六字，宜与定四年「入郢」对读：一「始」一「入」，见史之「伏笔」在「最平」之「句」。</li></ol></div>
+  <div class="foot">本格为《左传》昭公三十年，昭卷第三十五格（ZZ211），母本 38KB，故事图 18 幕。断语取游吉「礼也者，小事大，大字小之谓」。本年一「辞」一「谋」并见：游吉以礼拒诘，伍员以肄疲楚；至「楚始病」，为入郢之远因。</div>
+</div>
+</body>
+</html>
