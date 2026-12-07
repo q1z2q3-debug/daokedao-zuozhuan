@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 学在四夷</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>学在四夷</h1>
+    <div class="sub">小邾赋诗·救日之礼·郯子论官·晋灭陆浑·星孛大辰·长岸夺舟</div>
+  </div>
+<div class="meta"><div><b>时</b><span>昭公十七年（前525）</span></div><div><b>地</b><span>鲁·郯·晋·周·楚·吴</span></div><div><b>要</b><span>官失其守·礼有月限·学存于野</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>不有以国</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>小邾穆公来朝，公与之燕。</p>
+    <p>季平子赋《采菽》。</p>
+    <p>穆公赋《菁菁者莪》。</p>
+    <div class="dlg"><span class="who">昭子</span><span class="say">「不有以国，其能久乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句「许」，是评小邾。</div>
+  <div class="src"><b>史源</b>十七年春，小邾穆公来朝，公与之燕。季平子赋《采叔》，穆公赋《菁菁者莪》。昭子曰：「不有以国，其能久乎？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>请所用币</h2><span class="when">夏六月甲戌朔</span></div>
+  <div class="scene">
+    <p>日有食之。</p>
+    <p>祝史请所用币。</p>
+    <p>昭子陈救日之礼。</p>
+    <div class="dlg"><span class="who">昭子</span><span class="say">「日有食之，天子不举，伐鼓于社；诸侯用币于社，伐鼓于朝，礼也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>救日之礼，先有「分」。</div>
+  <div class="src"><b>史源</b>夏六月甲戌朔，日有食之。祝史请所用币。昭子曰：「日有食之，天子不举，伐鼓于社；诸侯用币于社，伐鼓于朝，礼也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>止也</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>平子拦阻。</p>
+    <p>唯正月朔，慝未作。</p>
+    <p>其余则否。</p>
+    <div class="dlg"><span class="who">季平子</span><span class="say">「止也。唯正月朔，慝未作，日有食之，于是乎有伐鼓用币，礼也。其余则否。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把礼缩到「一月」，是择礼。</div>
+  <div class="src"><b>史源</b>平子御之，曰：「止也。唯正月朔，慝未作，日有食之，于是乎有伐鼓用币，礼也。其余则否。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>辰不集于房</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>大史说：在此月也。</p>
+    <p>日过分而未至，三辰有灾。</p>
+    <p>引《夏书》为证。</p>
+    <div class="dlg"><span class="who">大史</span><span class="say">「在此月也。日过分而未至，三辰有灾。于是乎百官降物，君不举，辟移时，乐奏鼓，祝用币，史用辞。故《夏书》曰：『辰不集于房，瞽奏鼓，啬夫驰，庶人走。』此月朔之谓也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「书」为据，把月定死。</div>
+  <div class="src"><b>史源</b>大史曰：「在此月也。日过分而未至，三辰有灾。于是乎百官降物，君不举，辟移时，乐奏鼓，祝用币，史用辞。故《夏书》曰：『辰不集于房，瞽奏鼓，啬夫驰，庶人走。』此月朔之谓也。当夏四月，是谓孟夏。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>不君君矣</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>平子弗从。</p>
+    <p>昭子退。</p>
+    <p>夫子将有异志。</p>
+    <div class="dlg"><span class="who">昭子</span><span class="say">「夫子将有异志，不君君矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>从礼之争，看出志之争。</div>
+  <div class="src"><b>史源</b>平子弗从。昭子退曰：「夫子将有异志，不君君矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>五纪</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>郯子来朝，公与之宴。</p>
+    <p>昭子问鸟名官之故。</p>
+    <p>黄帝云、炎帝火、共工水、大皞龙。</p>
+    <div class="dlg"><span class="who">郯子</span><span class="say">「吾祖也，我知之。昔者黄帝氏以云纪，故为云师而云名。炎帝氏以火纪，故为火师而火名。共工氏以水纪，故为水师而水名。大皞氏以龙纪，故为龙师而龙名。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四代四瑞，四名。</div>
+  <div class="src"><b>史源</b>秋，郯子来朝，公与之宴。昭子问焉，曰：「少皞氏鸟名官，何故也？」郯子曰：「吾祖也，我知之。昔者黄帝氏以云纪，故为云师而云名。炎帝氏以火纪，故为火师而火名。共工氏以水纪，故为水师而水名。大皞氏以龙纪，故为龙师而龙名。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>凤鸟适至</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>少皞挚即位。</p>
+    <p>凤鸟适至。</p>
+    <p>故纪于鸟，为鸟师而鸟名。</p>
+    <div class="dlg"><span class="who">郯子</span><span class="say">「我高祖少皞挚之立也，凤鸟适至，故纪于鸟，为鸟师而鸟名。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「适至」，是瑞，也是命。</div>
+  <div class="src"><b>史源</b>我高祖少皞挚之立也，凤鸟适至，故纪于鸟，为鸟师而鸟名。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>五鸟司天时</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>凤鸟氏，历正也。</p>
+    <p>玄鸟司分，伯赵司至。</p>
+    <p>青鸟司启，丹鸟司闭。</p>
+    <div class="dlg"><span class="who">郯子</span><span class="say">「凤鸟氏，历正也。玄鸟氏，司分者也。伯赵氏，司至者也。青鸟氏，司启者也。丹鸟氏，司闭者也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以鸟之来去，定气之先后。</div>
+  <div class="src"><b>史源</b>凤鸟氏，历正也。玄鸟氏，司分者也。伯赵氏，司至者也。青鸟氏，司启者也。丹鸟氏，司闭者也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>五鸠</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>祝鸠氏，司徒也。</p>
+    <p>瞗鸠、鸤鸠、爽鸠、鹘鸠。</p>
+    <p>五鸠，鸠民者也。</p>
+    <div class="dlg"><span class="who">郯子</span><span class="say">「祝鸠氏，司徒也。瞗鸠氏，司马也。鸤鸠氏，司空也。爽鸠氏，司寇也。鹘鸠氏，司事也。五鸠，鸠民者也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>五鸠，是聚民之官。</div>
+  <div class="src"><b>史源</b>祝鸠氏，司徒也。瞗鸠氏，司马也。鸤鸠氏，司空也。爽鸠氏，司寇也。鹘鸠氏，司事也。五鸠，鸠民者也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>五雉九扈</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>五雉，为五工正。</p>
+    <p>利器用，正度量，夷民。</p>
+    <p>九扈，为九农正。</p>
+    <div class="dlg"><span class="who">郯子</span><span class="say">「五雉，为五工正，利器用，正度量，夷民者也。九扈，为九农正，扈民无淫者也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>官分民、工、农三系。</div>
+  <div class="src"><b>史源</b>五雉，为五工正，利器用，正度量，夷民者也。九扈，为九农正，扈民无淫者也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>不能纪远</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>自颛顼以来。</p>
+    <p>不能纪远，乃纪于近。</p>
+    <p>以民事命官，则不能故也。</p>
+    <div class="dlg"><span class="who">郯子</span><span class="say">「自颛顼以来，不能纪远，乃纪于近，为民师而命以民事，则不能故也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>官名从天瑞落到民事，是近的开始。</div>
+  <div class="src"><b>史源</b>自颛顼以来，不能纪远，乃纪于近，为民师而命以民事，则不能故也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>学在四夷</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>仲尼闻之。</p>
+    <p>见于郯子而学之。</p>
+    <p>「天子失官，学在四夷，犹信。」</p>
+    <div class="dlg"><span class="who">仲尼</span><span class="say">「吾闻之，天子失官，学在四夷，犹信。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>本年断语：守坠，学存于野。</div>
+  <div class="src"><b>史源</b>仲尼闻之，见于郯子而学之。既而告人曰：「吾闻之，天子失官，学在四夷，犹信。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>客容猛</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>晋侯使屠蒯如周。</p>
+    <p>请有事于洛与三涂。</p>
+    <p>苌弘观容，知其伐戎。</p>
+    <div class="dlg"><span class="who">苌弘</span><span class="say">「客容猛，非祭也，其伐戎乎？陆浑氏甚睦于楚，必是故也。君其备之！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「猛」字，泄了祭的伪。</div>
+  <div class="src"><b>史源</b>晋侯使屠蒯如周，请有事于洛与三涂。苌弘谓刘子曰：「客容猛，非祭也，其伐戎乎？陆浑氏甚睦于楚，必是故也。君其备之！」乃警戎备。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>遂灭陆浑</h2><span class="when">九月</span></div>
+  <div class="scene">
+    <p>荀吴涉自棘津。</p>
+    <p>先牲于洛，以祭为掩。</p>
+    <p>陆浑人弗知，庚午灭之。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「九月丁卯，晋荀吴帅师涉自棘津，使祭史先用牲于洛。陆浑人弗知，师从之。庚午，遂灭陆浑，数之以其贰于楚也。陆浑子奔楚，其众奔甘鹿。周大获。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先祭后兵，是最诈的一手。</div>
+  <div class="src"><b>史源</b>九月丁卯，晋荀吴帅师涉自棘津，使祭史先用牲于洛。陆浑人弗知，师从之。庚午，遂灭陆浑，数之以其贰于楚也。陆浑子奔楚，其众奔甘鹿。周大获。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>献俘文宫</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>宣子梦文公。</p>
+    <p>携荀吴而授之陆浑。</p>
+    <p>故使穆子帅师。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「宣子梦文公携荀吴而授之陆浑，故使穆子帅师，献俘于文宫。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一梦定一将。</div>
+  <div class="src"><b>史源</b>宣子梦文公携荀吴而授之陆浑，故使穆子帅师，献俘于文宫。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>除旧布新</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>有星孛于大辰，西及汉。</p>
+    <p>申须：彗所以除旧布新。</p>
+    <p>诸侯其有火灾乎？</p>
+    <div class="dlg"><span class="who">申须</span><span class="say">「彗所以除旧布新也。天事恒象，今除于火，火出必布焉。诸侯其有火灾乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>彗形如帚，故曰除。</div>
+  <div class="src"><b>史源</b>冬，有星孛于大辰，西及汉。申须曰：「彗所以除旧布新也。天事恒象，今除于火，火出必布焉。诸侯其有火灾乎？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>四国当之</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>梓慎推四国。</p>
+    <p>宋、卫、陈、郑皆火房。</p>
+    <p>其以丙子若壬午作乎？</p>
+    <div class="dlg"><span class="who">梓慎</span><span class="say">「若火作，其四国当之，在宋、卫、陈、郑乎？宋，大辰之虚也；陈，大皞之虚也；郑，祝融之虚也，皆火房也。……其以丙子若壬午作乎？水火所以合也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四国四虚，一水配一火。</div>
+  <div class="src"><b>史源</b>梓慎曰：「……若火作，其四国当之，在宋、卫、陈、郑乎？宋，大辰之虚也；陈，大皞之虚也；郑，祝融之虚也，皆火房也。星孛及汉，汉，水祥也。卫，颛顼之虚也，故为帝丘，其星为大水，水，火之牡也。其以丙子若壬午作乎？水火所以合也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>子产弗与</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>裨灶请以瓘斝玉瓒禳火。</p>
+    <p>「郑必不火」。</p>
+    <p>子产不给。</p>
+    <div class="dlg"><span class="who">裨灶</span><span class="say">「宋、卫、陈、郑将同日火，若我用瓘斝玉瓒，郑必不火。」</span></div>
+    <div class="dlg"><span class="who">子产</span><span class="say">「弗与。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>知灾而不禳，是守的另一种。</div>
+  <div class="src"><b>史源</b>郑裨灶言于子产曰：「宋、卫、陈、郑将同日火，若我用瓘斝玉瓒，郑必不火。」子产弗与。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>请改卜</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>吴伐楚，阳匄卜战不吉。</p>
+    <p>司马子鱼：我得上流。</p>
+    <p>楚故，司马令龟，请改卜。</p>
+    <div class="dlg"><span class="who">子鱼</span><span class="say">「我得上流，何故不吉？且楚故，司马令龟，我请改卜。令曰：『鲂也，以其属死之，楚师继之，尚大克之。』」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以例翻卜，是勇也是法。</div>
+  <div class="src"><b>史源</b>吴伐楚。阳匄为令尹，卜战，不吉。司马子鱼曰：「我得上流，何故不吉？且楚故，司马令龟，我请改卜。」令曰：「鲂也，以其属死之，楚师继之，尚大克之。」吉。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>获馀皇</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>战于长岸，子鱼先死。</p>
+    <p>楚师大败吴师。</p>
+    <p>获其乘舟馀皇，环堑盈炭。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「战于长岸。子鱼先死，楚师继之，大败吴师，获其乘舟馀皇，使随人与后至者守之，环而堑之，及泉，盈其隧炭，陈以待命。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>守一船，三重工事。</div>
+  <div class="src"><b>史源</b>战于长岸。子鱼先死，楚师继之，大败吴师，获其乘舟馀皇，使随人与后至者守之，环而堑之，及泉，盈其隧炭，陈以待命。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>三呼迭对</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>公子光请藉众力取舟。</p>
+    <p>三长鬣者伏舟侧。</p>
+    <p>三呼，皆迭对，楚师乱。</p>
+    <div class="dlg"><span class="who">公子光</span><span class="say">「丧先王之乘舟，岂唯光之罪，众亦有焉。请藉取之，以救死。」</span></div>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「使长鬣者三人，潜伏于舟侧，曰：『我呼馀皇，则对。』师夜从之。三呼，皆迭对。楚人从而杀之，楚师乱，吴人大败之，取馀皇以归。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>共罪聚力，三声夺一船。</div>
+  <div class="src"><b>史源</b>吴公子光请于其众，曰：「丧先王之乘舟，岂唯光之罪，众亦有焉。请藉取之，以救死。」众许之。使长鬣者三人，潜伏于舟侧，曰：「我呼馀皇，则对。」师夜从之。三呼，皆迭对。楚人从而杀之，楚师乱，吴人大败之，取馀皇以归。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>小邾穆公来朝，宴而赋诗；昭子「不有以国」</span></div><div class="tl-item"><em>六月甲戌朔</em><span>日食，祝史请币；昭子陈礼，平子「止也」</span></div><div class="tl-item"><em></em><span>大史引《夏书》证「在此月」；平子弗从，昭子「不君君矣」</span></div><div class="tl-item"><em>秋</em><span>郯子来朝，论五纪、五鸟、五鸠、五雉、九扈</span></div><div class="tl-item"><em></em><span>「不能纪远，乃纪于近」；仲尼学之，「学在四夷」</span></div><div class="tl-item"><em></em><span>屠蒯如周请祭洛与三涂；苌弘「客容猛」，警戎备</span></div><div class="tl-item"><em>九月丁卯</em><span>荀吴涉棘津，先牲于洛；庚午灭陆浑</span></div><div class="tl-item"><em></em><span>陆浑子奔楚，周大获；梦授陆浑，献俘文宫</span></div><div class="tl-item"><em>冬</em><span>星孛于大辰；申须「除旧布新」，梓慎推四国火</span></div><div class="tl-item"><em></em><span>裨灶请瓘斝玉瓒，子产弗与</span></div><div class="tl-item"><em></em><span>吴伐楚，子鱼改卜，战于长岸，获馀皇</span></div><div class="tl-item"><em></em><span>公子光三呼迭对，取馀皇以归</span></div></div></div>
+<div class="after"><b>余波</b><p>['「学在四夷」一线，昭二十二年「王子朝之乱」典籍散，哀元年「仲尼适楚」，学问流转之势已成。', '「不君君矣」之断，昭二十五年「季氏逐君」，昭公奔乾侯，其言验。', '陆浑既灭，昭十九年「楚迁阴于下阴」、哀四年「楚人灭蛮氏」，中原戎狄渐尽，晋楚之争转为「无戎可役」。', '梓慎四国之占，昭十八年「宋、卫、陈、郑火」，四国同日，其言验；子产「授兵登陴」而不禳，郑独安。', '长岸之役，昭二十三年「吴败楚于鸡父」，昭二十四年「楚子为舟师以略吴疆」，吴势日张，终至定四年入郢。', '郯子官谱一线，哀十七年「郯子」犹见于经，小国守古，至春秋末而存。']</p></div>
+<div class="howto"><b>读法</b><ol><li>本年读「一谱一争」：郯子之官谱是「纪」，平子之「止也」是「不纪」。</li><li>「五鸟司天时」要读出「物候定历」：玄鸟（燕）来去定二分，伯赵（伯劳）鸣止定二至。</li><li>救日之礼读「月限」：正月朔为正阳之月，其余则否——礼的范围就是权的边界。</li><li>「客容猛」三字，是读《左传》兵事的法门：以「祭」行「兵」，破在「色」。</li><li>长岸之战读「共罪」：公子光把「我的罪」说成「我们的罪」，众才出力。</li></ol></div>
+  <div class="foot">本格为《左传》昭公十七年，昭卷第二十二格（ZZ198），母本 49KB，故事图 23 幕。断语取仲尼「天子失官，学在四夷」。上与上年「数典而忘其祖」相接：一「忘其祖」，一「学于夷」——记与不记，都是「守」的事。</div>
+</div>
+</body>
+</html>
