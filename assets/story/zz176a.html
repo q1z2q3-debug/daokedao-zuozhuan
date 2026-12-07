@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 楚材晋用</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>楚材晋用</h1>
+    <div class="sub">宁喜弑剽·卫侯复归·声子论用人之失</div>
+  </div>
+<div class="meta"><div><b>时</b><span>襄公二十六年（前547）</span></div><div><b>地</b><span>卫·楚·郑·晋·宋</span></div><div><b>要</b><span>政由宁氏·上下其手·虽楚有材晋实用之</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>朱也当御</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>春，秦伯之弟鍼如晋讲和。</p>
+    <p>叔向命召行人子员接待。</p>
+    <p>行人子朱说：该我当班。</p>
+    <div class="dlg"><span class="who">子朱</span><span class="say">「朱也当御。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一场外交，先起于「谁值班」。</div>
+  <div class="src"><b>史源</b>二十六年春，秦伯之弟鍼如晋修成，叔向命召行人子员。行人子朱曰：「朱也当御。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>三云不应</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>子朱说了三次。</p>
+    <p>叔向不应。</p>
+    <p>子朱怒。</p>
+    <div class="dlg"><span class="who">子朱</span><span class="say">「班爵同，何以黜朱于朝？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「三云」两字，把「忍」写到极处，也把「怒」逼到极处。</div>
+  <div class="src"><b>史源</b>三云，叔向不应。子朱怒，曰：「班爵同，何以黜朱于朝？」抚剑从之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>拂衣从之</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>叔向说：秦晋不和久矣。</p>
+    <p>今日之事成，晋国赖之；不成，三军暴骨。</p>
+    <p>子员传两国之言不存私心，你常改易原意。</p>
+    <div class="dlg"><span class="who">叔向</span><span class="say">「子员道二国之言无私，子常易之。奸以事君者，吾所能御也。」</span></div>
+    <div class="dlg"><span class="who">叔向</span><span class="say">「（拂衣从之）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>两个人拔剑相向，为的是一个「谁传达」。</div>
+  <div class="src"><b>史源</b>叔向曰：「秦、晋不和久矣！今日之事，幸而集，晋国赖之。不集，三军暴骨。子员道二国之言无私，子常易之。奸以事君者，吾所能御也。」拂衣从之。人救之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>所争者大</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>众人劝开。</p>
+    <p>晋平公说：晋国大概要大治了。</p>
+    <p>我的臣子所争的，是「大」事。</p>
+    <div class="dlg"><span class="who">晋平公</span><span class="say">「晋其庶乎！吾臣之所争者大。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君看见「争」，就以为「公」。</div>
+  <div class="src"><b>史源</b>平公曰：「晋其庶乎！吾臣之所争者大。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>不心竞而力争</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>师旷却说：公室怕的是「卑」。</p>
+    <p>臣子不心竞而力争，不务德而争善。</p>
+    <p>私欲已侈，能不卑吗？</p>
+    <div class="dlg"><span class="who">师旷</span><span class="say">「公室惧卑，臣不心竞而力争，不务德而争善，私欲已侈，能无卑乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>拔剑争「班位」，争的是私，不是国。</div>
+  <div class="src"><b>史源</b>师旷曰：「公室惧卑，臣不心竞而力争，不务德而争善，私欲已侈，能无卑乎？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>君无信</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>卫献公使子鲜办复国之事。</p>
+    <p>子鲜辞。</p>
+    <p>敬姒强命之。</p>
+    <div class="dlg"><span class="who">子鲜</span><span class="say">「君无信，臣惧不免。」</span></div>
+    <div class="dlg"><span class="who">敬姒</span><span class="say">「虽然，以吾故也。」</span></div>
+    <div class="dlg"><span class="who">子鲜</span><span class="say">「（许诺）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他比谁都清楚兄长无信，却还是答应：为母亲。</div>
+  <div class="src"><b>史源</b>卫献公使子鲜为复，辞。敬姒强命之。对曰：「君无信，臣惧不免。」敬姒曰：「虽然，以吾故也。」许诺。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>必子鲜在</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>起初献公使人跟宁喜谈。</p>
+    <p>宁喜说：必须子鲜在。</p>
+    <p>不然必败。</p>
+    <div class="dlg"><span class="who">宁喜</span><span class="say">「必子鲜在，不然必败。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个「必」字，把一国之事押在一个人身上。</div>
+  <div class="src"><b>史源</b>初，献公使与宁喜言，宁喜曰：「必子鲜在，不然必败。」故公使子鲜。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>政由宁氏</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>子鲜以公命对宁喜说：</p>
+    <p>若能回国，政由宁氏。</p>
+    <p>祭则寡人。</p>
+    <div class="dlg"><span class="who">子鲜</span><span class="say">「苟反，政由宁氏，祭则寡人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>这不是复位，是「换主」：君只剩祭，政全归卿。</div>
+  <div class="src"><b>史源</b>子鲜不获命于敬姒，以公命与宁喜言曰：「苟反，政由宁氏，祭则寡人。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>敢闻其入</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>宁喜告蘧伯玉。</p>
+    <p>伯玉说：我没听到君出去。</p>
+    <p>怎么敢听到他进来？</p>
+    <div class="dlg"><span class="who">蘧伯玉</span><span class="say">「瑗不得闻君之出，敢闻其入？」</span></div>
+    <div class="dlg"><span class="who">蘧伯玉</span><span class="say">「（遂行，从近关出）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不参与，连「知道」都不肯。</div>
+  <div class="src"><b>史源</b>宁喜告蘧伯玉，伯玉曰：「瑗不得闻君之出，敢闻其入？」遂行，从近关出。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>获罪于两君</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>宁喜告右宰穀。</p>
+    <p>穀说：不可。</p>
+    <p>得罪两个君，天下谁收容你？</p>
+    <div class="dlg"><span class="who">右宰穀</span><span class="say">「不可。获罪于两君，天下谁畜之？」</span></div>
+    <div class="dlg"><span class="who">宁喜</span><span class="say">「吾受命于先人，不可以贰。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个说「不可」，一个说「不可贰」；两人都对。</div>
+  <div class="src"><b>史源</b>告右宰穀，右宰穀曰：「不可。获罪于两君，天下谁畜之？」悼子曰：「吾受命于先人，不可以贰。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>犹夫人也</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>穀说：我去看看。</p>
+    <p>见公于夷仪，回来说：</p>
+    <p>君在外十二年，无忧色，无宽言。</p>
+    <div class="dlg"><span class="who">右宰穀</span><span class="say">「君淹恤在外十二年矣，而无忧色，亦无宽言，犹夫人也。若不已，死无日矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>十二年不改其人：位不能改性。</div>
+  <div class="src"><b>史源</b>穀曰：「我请使焉而观之。」遂见公于夷仪。反曰：「君淹恤在外十二年矣，而无忧色，亦无宽言，犹夫人也。若不已，死无日矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>不可以已</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>宁喜说：有子鲜在。</p>
+    <p>穀说：子鲜在有什么益？至多能逃。</p>
+    <p>宁喜说：虽然，不能停。</p>
+    <div class="dlg"><span class="who">右宰穀</span><span class="say">「子鲜在，何益？多而能亡，于我何为？」</span></div>
+    <div class="dlg"><span class="who">宁喜</span><span class="say">「虽然，不可以已。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「不可以已」四字，是「受命于先人」的代价。</div>
+  <div class="src"><b>史源</b>悼子曰：「子鲜在。」右宰穀曰：「子鲜在，何益？多而能亡，于我何为？」悼子曰：「虽然，不可以已。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>伐孙氏</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>二月庚寅，宁喜、右宰穀伐孙氏。</p>
+    <p>不克，孙襄伤。</p>
+    <p>宁喜退舍于郊。</p>
+    <div class="dlg"><span class="who">宁喜</span><span class="say">「（伐孙氏，不克）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>第一战败了；败了不散，才有第二战。</div>
+  <div class="src"><b>史源</b>二月庚寅，宁喜、右宰穀伐孙氏，不克。伯国伤。宁子出舍于郊。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>孙氏夜哭</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>孙襄死。</p>
+    <p>孙氏夜里哭。</p>
+    <p>国人召宁喜。</p>
+    <div class="dlg"><span class="who">孙氏</span><span class="say">「（夜哭）」</span></div>
+    <div class="dlg"><span class="who">国人</span><span class="say">「（召宁子）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>哭声一出，全城皆知「孙襄死了」。</div>
+  <div class="src"><b>史源</b>伯国死，孙氏夜哭。国人召宁子，宁子复攻孙氏，克之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>弑其君剽</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>辛卯，杀殇公及太子角。</p>
+    <p>《春秋》书：宁喜弑其君剽。</p>
+    <p>罪在宁氏。</p>
+    <div class="dlg"><span class="who">大史</span><span class="say">「宁喜弑其君剽。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>书「弑」，不书「杀」：一字定「君臣」。</div>
+  <div class="src"><b>史源</b>辛卯，杀子叔及大子角。书曰：「宁喜弑其君剽。」言罪之在宁氏也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>入于戚以叛</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>孙林父带着戚邑投晋。</p>
+    <p>《春秋》书：入于戚以叛。</p>
+    <p>罪在孙氏。</p>
+    <div class="dlg"><span class="who">孙林父</span><span class="say">「（以戚如晋）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>带邑投敌，书「叛」不书「奔」。</div>
+  <div class="src"><b>史源</b>孙林父以戚如晋。书曰：「入于戚以叛。」罪孙氏也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>专禄以周旋</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>「臣之禄，君实有之。」</p>
+    <p>合义则进，不合则全身而退。</p>
+    <p>把禄当私有、以之周旋——是「戮」。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「臣之禄，君实有之。义则进，否则奉身而退，专禄以周旋，戮也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>禄不是「我的」，是「位的」；带禄而叛，等于盗位。</div>
+  <div class="src"><b>史源</b>臣之禄，君实有之。义则进，否则奉身而退，专禄以周旋，戮也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>三等之逆</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>甲午，卫侯入。</p>
+    <p>书「复归」：国人纳之。</p>
+    <p>迎于边境的执手，迎于路上的揖，迎于门口的颔。</p>
+    <div class="dlg"><span class="who">卫侯</span><span class="say">「（执其手／揖之／颔之）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>迎得越远越亲；这不是礼，是分。</div>
+  <div class="src"><b>史源</b>甲午，卫侯入。书曰：「复归。」国纳之也。大夫逆于竟者，执其手而与之言。道逆者，自车揖之。逆于门者，颔之而已。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>非所怨勿怨</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>公至，使人责备大叔文子。</p>
+    <p>说：诸大夫都让我听到卫国之言。</p>
+    <p>只有你不问候我。</p>
+    <div class="dlg"><span class="who">卫献公</span><span class="say">「寡人淹恤在外，二三子皆使寡人朝夕闻卫国之言，吾子独不在寡人。古人有言曰『非所怨勿怨』。寡人怨矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>复位第一件事，不是收政，是「责人」。</div>
+  <div class="src"><b>史源</b>公至，使让大叔文子曰：「寡人淹恤在外，二三子皆使寡人朝夕闻卫国之言，吾子独不在寡人。古人有言曰『非所怨勿怨』。寡人怨矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>臣之二罪</h2><span class="when">二月</span></div>
+  <div class="scene">
+    <p>大叔文子答：臣知罪。</p>
+    <p>不能随君奔走，是第一罪。</p>
+    <p>有出者有居者，臣不能贰、通内外之言，是第二罪。</p>
+    <div class="dlg"><span class="who">大叔文子</span><span class="say">「臣不佞，不能负羁绁，以从扞牧圉，臣之罪一也。有出者，有居者，臣不能贰，通外内之言以事君，臣之罪二也。」</span></div>
+    <div class="dlg"><span class="who">大叔文子</span><span class="say">「有二罪，敢忘其死？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>两条「罪」，其实是「不站边」的代价。</div>
+  <div class="src"><b>史源</b>对曰：「臣知罪矣！臣不佞，不能负羁绁，以从扞牧圉，臣之罪一也。有出者，有居者，臣不能贰，通外内之言以事君，臣之罪二也。有二罪，敢忘其死？」乃行，从近关出。公使止之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>厉之不如</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>卫人侵戚东鄙。</p>
+    <p>孙氏诉于晋，晋戍茅氏。</p>
+    <p>殖绰伐茅氏，杀晋戍三百。</p>
+    <div class="dlg"><span class="who">殖绰</span><span class="say">「（伐茅氏）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三百条人命，换来一次「诉」。</div>
+  <div class="src"><b>史源</b>卫人侵戚东鄙，孙氏愬于晋，晋戍茅氏。殖绰伐茅氏，杀晋戍三百人。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>不敢击</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>孙蒯追殖绰。</p>
+    <p>不敢击。</p>
+    <p>孙文子骂他。</p>
+    <div class="dlg"><span class="who">孙文子</span><span class="say">「厉之不如！」</span></div>
+    <div class="dlg"><span class="who">孙蒯</span><span class="say">「（遂从卫师，败之圉）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>连厉鬼都不如：鬼还知道报仇。</div>
+  <div class="src"><b>史源</b>孙蒯追之，弗敢击。文子曰：「厉之不如！」遂从卫师，败之圉。雍鉏获殖绰。复愬于晋。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>赏入陈之功</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>郑伯赏「入陈」之功。</p>
+    <p>三月甲寅朔，享子展，赐先路、三命之服，先八邑。</p>
+    <p>赐子产次路、再命之服，先六邑。</p>
+    <div class="dlg"><span class="who">郑伯</span><span class="say">「（享子展，赐先路三命；赐子产次路再命）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>赏有等：先路上、次路下；三命高、再命低。</div>
+  <div class="src"><b>史源</b>郑伯赏入陈之功。三月甲寅朔，享子展，赐之先路、三命之服，先八邑。赐子产次路、再命之服，先六邑。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>降杀以两</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>子产辞邑。</p>
+    <p>说：自上而下，礼数「降杀以两」。</p>
+    <p>臣位在四，且此子展之功。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「自上以下，降杀以两，礼也。臣之位在四，且子展之功也。臣不敢及赏礼，请辞邑。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是谦让，是按级：位在四，礼不该到六邑。</div>
+  <div class="src"><b>史源</b>子产辞邑，曰：「自上以下，降杀以两，礼也。臣之位在四，且子展之功也。臣不敢及赏礼，请辞邑。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>让不失礼</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>公坚持给，才受三邑。</p>
+    <p>公孙挥说：子产怕要执政了。</p>
+    <p>「让不失礼」。</p>
+    <div class="dlg"><span class="who">公孙挥</span><span class="say">「子产其将知政矣！让不失礼。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>让容易，让得正好难；过头是矫，不够是贪。</div>
+  <div class="src"><b>史源</b>公固予之，乃受三邑。公孙挥曰：「子产其将知政矣！让不失礼。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>城麇之败</h2><span class="when">五月</span></div>
+  <div class="scene">
+    <p>楚子、秦人侵吴，至雩娄，闻吴有备而还。</p>
+    <p>顺道侵郑。</p>
+    <p>五月至城麇；郑皇颉出战，败。</p>
+    <div class="dlg"><span class="who">皇颉</span><span class="say">「（出，与楚师战，败）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「顺道」二字，是一国被侵的全部理由。</div>
+  <div class="src"><b>史源</b>楚子、秦人侵吴，及雩娄，闻吴有备而还。遂侵郑，五月，至于城麇。郑皇颉戍之，出，与楚师战，败。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>上其手</h2><span class="when">五月</span></div>
+  <div class="scene">
+    <p>穿封戌囚皇颉，公子围与他争功。</p>
+    <p>请伯州犁判。</p>
+    <p>伯州犁说：问俘虏。</p>
+    <div class="dlg"><span class="who">伯州犁</span><span class="say">「请问于囚。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「问」字一出口，判决已经开始了。</div>
+  <div class="src"><b>史源</b>穿封戌囚皇颉，公子围与之争之，正于伯州犁。伯州犁曰：「请问于囚。」乃立囚。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>下其手</h2><span class="when">五月</span></div>
+  <div class="scene">
+    <p>他举手（指公子围）：这是王子围，寡君贵弟。</p>
+    <p>垂手（指穿封戌）：这是穿封戌，方城外县尹。</p>
+    <p>然后问：谁抓了你？</p>
+    <div class="dlg"><span class="who">伯州犁</span><span class="say">「夫子为王子围，寡君之贵介弟也。此子为穿封戌，方城外之县尹也。谁获子？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句未毕，胜负已定：这不是问，是「教答」。</div>
+  <div class="src"><b>史源</b>上其手，曰：「夫子为王子围，寡君之贵介弟也。」下其手，曰：「此子为穿封戌，方城外之县尹也。谁获子？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>颉遇王子</h2><span class="when">五月</span></div>
+  <div class="scene">
+    <p>俘虏说：我遇到王子，打不过。</p>
+    <p>穿封戌大怒，抽戈追王子围。</p>
+    <p>没追上。</p>
+    <div class="dlg"><span class="who">皇颉</span><span class="say">「颉遇王子，弱焉。」</span></div>
+    <div class="dlg"><span class="who">穿封戌</span><span class="say">「（抽戈逐王子围，弗及）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句话，一场功劳易主；一个人，只能追而不得。</div>
+  <div class="src"><b>史源</b>囚曰：「颉遇王子，弱焉。」戌怒，抽戈逐王子围，弗及。楚人以皇颉归。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>不可谓国</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>印堇父与皇颉同戍城麇，被囚，献于秦。</p>
+    <p>郑人取货于印氏，要去赎。</p>
+    <p>子大叔为令正，替他拟辞。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「不获。受楚之功而取货于郑，不可谓国。秦不其然。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>贿赂之辞，说错了「体」，就换不回人。</div>
+  <div class="src"><b>史源</b>印堇父与皇颉戍城麇，楚人囚之，以献于秦。郑人取货于印氏以请之，子大叔为令正，以为请。子产曰：「不获。受楚之功而取货于郑，不可谓国。秦不其然。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>拜君之勤</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>子产说：若说「拜谢君王为郑勤劳」。</p>
+    <p>「没有君恩，楚师怕还在敝邑城下」。</p>
+    <p>这样说才行。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「若曰：『拜君之勤郑国，微君之惠，楚师其犹在敝邑之城下。』其可。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把「求」说成「谢」，人才回得来。</div>
+  <div class="src"><b>史源</b>「若曰：『拜君之勤郑国，微君之惠，楚师其犹在敝邑之城下。』其可。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">32</span><h2>更币从之</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>不听，去了。</p>
+    <p>秦人不给。</p>
+    <p>再换币礼，照子产的话说，才赎回。</p>
+    <div class="dlg"><span class="who">郑使</span><span class="say">「（更币，从子产而后获之）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>同一件事，一句话换一种说法，人就回来。</div>
+  <div class="src"><b>史源</b>弗从，遂行。秦人不予。更币，从子产而后获之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">33</span><h2>澶渊讨卫</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>六月，公会晋赵武、宋向戌、郑良霄、曹人于澶渊。</p>
+    <p>讨卫，「疆戚田」。</p>
+    <p>取卫西鄙懿氏六十给孙氏。</p>
+    <div class="dlg"><span class="who">诸侯</span><span class="say">「（疆戚田）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>诸侯为「一家之田」开会；这是「盟主」的「正」。</div>
+  <div class="src"><b>史源</b>六月，公会晋赵武、宋向戌、郑良霄、曹人于澶渊以讨卫，疆戚田。取卫西鄙懿氏六十以与孙氏。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">34</span><h2>执宁喜</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>卫侯与会。</p>
+    <p>晋人执宁喜、北宫遗，使女齐先归。</p>
+    <p>卫侯如晋，被囚于士弱家。</p>
+    <div class="dlg"><span class="who">晋人</span><span class="say">「（执宁喜、北宫遗）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>纳君的人，成了被执的人。</div>
+  <div class="src"><b>史源</b>于是卫侯会之。晋人执宁喜、北宫遗，使女齐以先归。卫侯如晋，晋人执而囚之于士弱氏。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">35</span><h2>赋诗三首</h2><span class="when">七月</span></div>
+  <div class="scene">
+    <p>齐侯、郑伯为卫侯如晋。</p>
+    <p>晋侯兼享之。</p>
+    <p>晋赋《嘉乐》，齐赋《蓼萧》，郑赋《缁衣》。</p>
+    <div class="dlg"><span class="who">晋平公</span><span class="say">「（赋《嘉乐》）」</span></div>
+    <div class="dlg"><span class="who">国景子</span><span class="say">「（赋《蓼萧》）」</span></div>
+    <div class="dlg"><span class="who">子展</span><span class="say">「（赋《缁衣》）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一场请托，全靠诗说话；说错一首，事就败。</div>
+  <div class="src"><b>史源</b>秋七月，齐侯、郑伯为卫侯故，如晋，晋侯兼享之。晋侯赋《嘉乐》。国景子相齐侯，赋《蓼萧》。子展相郑伯，赋《缁衣》。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">36</span><h2>为臣执君</h2><span class="when">七月</span></div>
+  <div class="scene">
+    <p>国子使晏平仲私对叔向说：</p>
+    <p>晋君宣明德、恤患补阙、正违治烦，所以为盟主。</p>
+    <p>今为臣执君，怎么办？</p>
+    <div class="dlg"><span class="who">晏平仲</span><span class="say">「晋君宣其明德于诸侯，恤其患而补其阙，正其违而治其烦，所以为盟主也。今为臣执君，若之何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「为臣执君」四字，是本年「盟主」的破口。</div>
+  <div class="src"><b>史源</b>国子使晏平仲私于叔向，曰：「晋君宣其明德于诸侯，恤其患而补其阙，正其违而治其烦，所以为盟主也。今为臣执君，若之何？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">37</span><h2>辔之柔矣</h2><span class="when">七月</span></div>
+  <div class="scene">
+    <p>晋侯数卫侯之罪。</p>
+    <p>国子赋「辔之柔矣」。</p>
+    <p>子展赋「将仲子兮」。</p>
+    <div class="dlg"><span class="who">国景子</span><span class="say">「（赋「辔之柔矣」）」</span></div>
+    <div class="dlg"><span class="who">子展</span><span class="say">「（赋「将仲子兮」）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>马缰要柔，才控得住烈马；对诸侯要宽，才守得住盟。</div>
+  <div class="src"><b>史源</b>国子赋「辔之柔矣」，子展赋「将仲子兮」，晋侯乃许归卫侯。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">38</span><h2>俭而壹</h2><span class="when">七月</span></div>
+  <div class="scene">
+    <p>叔向说：郑七穆，罕氏最后亡。</p>
+    <p>因为子展「俭而壹」。</p>
+    <p>俭是节，壹是专。</p>
+    <div class="dlg"><span class="who">叔向</span><span class="say">「郑七穆，罕氏其后亡者也。子展俭而壹。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个字评一族之命运：俭则不贪，壹则不乱。</div>
+  <div class="src"><b>史源</b>叔向曰：「郑七穆，罕氏其后亡者也。子展俭而壹。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">39</span><h2>赤而毛</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>初，宋芮司徒生女。</p>
+    <p>赤而毛，弃于堤下。</p>
+    <p>共姬之妾抱回，名「弃」。</p>
+    <div class="dlg"><span class="who">芮司徒</span><span class="say">「（弃诸堤下）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个被弃的女婴，后来成了一国之母。</div>
+  <div class="src"><b>史源</b>初，宋芮司徒生女子，赤而毛，弃诸堤下。共姬之妾取以入，名之曰弃。长而美。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">40</span><h2>恶而婉</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>平公见弃，视之「尤」。</p>
+    <p>纳为御，嬖，生佐。</p>
+    <p>佐「恶而婉」，太子痤「美而很」。</p>
+    <div class="dlg"><span class="who">宋平公</span><span class="say">「（见弃而视之，尤）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「恶而婉」与「美而很」，八字定了两个人的命。</div>
+  <div class="src"><b>史源</b>平公入夕，共姬与之食。公见弃也，而视之，尤。姬纳诸御，嬖，生佐，恶而婉。大子痤美而很，合左师畏而恶之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">41</span><h2>恶之不敢远</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>寺人伊戾为太子内师而无宠。</p>
+    <p>楚客过宋，太子请野享。</p>
+    <p>伊戾请从，公说：他不讨厌你吗？</p>
+    <div class="dlg"><span class="who">惠墙伊戾</span><span class="say">「小人之事君子也，恶之不敢远，好之不敢近。敬以待命，敢有贰心乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句「不敢」，把「被讨厌」说成「守分」。</div>
+  <div class="src"><b>史源</b>公曰：「夫不恶女乎？」对曰：「小人之事君子也，恶之不敢远，好之不敢近。敬以待命，敢有贰心乎？纵有共其外，莫共其内。臣请往也。」遣之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">42</span><h2>坎用牲加书</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>到了郊外，他挖坑。</p>
+    <p>杀牲，放盟书，验看。</p>
+    <p>然后飞马告公。</p>
+    <div class="dlg"><span class="who">惠墙伊戾</span><span class="say">「大子将为乱，既与楚客盟矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>伪造的不是「物」，是「程序」；程序对了，人就不疑。</div>
+  <div class="src"><b>史源</b>至，则欿，用牲，加书，征之，而骋告公曰：「大子将为乱，既与楚客盟矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">43</span><h2>欲速</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>公说：他是我的继承人，还求什么？</p>
+    <p>伊戾答：想快。</p>
+    <p>公使人去看，果然有。</p>
+    <div class="dlg"><span class="who">宋平公</span><span class="say">「为我子，又何求？」</span></div>
+    <div class="dlg"><span class="who">惠墙伊戾</span><span class="say">「欲速。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「欲速」二字，是所有「太子之狱」的通用罪名。</div>
+  <div class="src"><b>史源</b>公曰：「为我子，又何求？」对曰：「欲速。」公使视之，则信有焉。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">44</span><h2>聒而与之语</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>太子说：只有佐能免我。</p>
+    <p>召佐使请，说「日中不来，我知死了」。</p>
+    <p>左师听说，就絮絮缠着佐说话。</p>
+    <div class="dlg"><span class="who">大子痤</span><span class="say">「唯佐也能免我。……日中不来，吾知死矣。」</span></div>
+    <div class="dlg"><span class="who">左师</span><span class="say">「（聒而与之语）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不动刀，只是「拖住」一个人，让他来不及。</div>
+  <div class="src"><b>史源</b>大子曰：「唯佐也能免我。」召而使请，曰：「日中不来，吾知死矣。」左师闻之，聒而与之语。过期，乃缢而死。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">45</span><h2>亨伊戾</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>佐为太子。</p>
+    <p>公后来听说太子无罪。</p>
+    <p>把伊戾烹了。</p>
+    <div class="dlg"><span class="who">宋平公</span><span class="say">「（亨伊戾）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>烹了一个人，换不回一个太子。</div>
+  <div class="src"><b>史源</b>佐为大子。公徐闻其无罪也，乃亨伊戾。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">46</span><h2>谁为君夫人</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>左师见夫人的遛马人。</p>
+    <p>问：谁的？答：君夫人氏。</p>
+    <p>左师说：谁是君夫人？我怎么不知道？</p>
+    <div class="dlg"><span class="who">左师</span><span class="say">「谁为君夫人？余胡弗知？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>问的不是「谁」，是「位」。</div>
+  <div class="src"><b>史源</b>左师见夫人之步马者，问之，对曰：「君夫人氏也。」左师曰：「谁为君夫人？余胡弗知？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">47</span><h2>改命</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>夫人送锦与马，先以玉。</p>
+    <p>说：君之妾弃使人来献。</p>
+    <p>左师改称「君夫人」，再拜稽首受之。</p>
+    <div class="dlg"><span class="who">夫人</span><span class="say">「君之妾弃使某献。」</span></div>
+    <div class="dlg"><span class="who">左师</span><span class="say">「君夫人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句「不知」逼出厚礼；「改命」二字，礼与利一次成交。</div>
+  <div class="src"><b>史源</b>夫人使馈之锦与马，先之以玉，曰：「君之妾弃使某献。」左师改命曰：「君夫人。」而后再拜稽首受之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">48</span><h2>谢不敏</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>郑伯自晋归。</p>
+    <p>使子西如晋聘。</p>
+    <p>辞说：寡君来烦执事，使夏「谢不敏」。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「寡君来烦执事，惧不免于戾，使夏谢不敏。」</span></div>
+    <div class="dlg"><span class="who">君子</span><span class="say">「善事大国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「不敏」不是笨，是「不敢当」。</div>
+  <div class="src"><b>史源</b>郑伯归自晋，使子西如晋聘，辞曰：「寡君来烦执事，惧不免于戾，使夏谢不敏。」君子曰：「善事大国。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">49</span><h2>班荆相与食</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>初，楚伍参与蔡太师子朝为友。</p>
+    <p>其子伍举与声子相善。</p>
+    <p>伍举因岳父之亡被疑，奔郑，将奔晋。</p>
+    <div class="dlg"><span class="who">楚人</span><span class="say">「伍举实送之。」</span></div>
+    <div class="dlg"><span class="who">伍举</span><span class="say">「（奔郑，将遂奔晋）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句话的怀疑，逼走一个人。</div>
+  <div class="src"><b>史源</b>初，楚伍参与蔡太师子朝友，其子伍举与声子相善也。伍举娶于王子牟，王子牟为申公而亡，楚人曰：「伍举实送之。」伍举奔郑，将遂奔晋。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">50</span><h2>吾必复子</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>声子将如晋，在郑郊遇见他。</p>
+    <p>铺草同食，谈复国。</p>
+    <p>声子说：你走，我一定让你回去。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「子行也！吾必复子。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>草铺地上，饭分着吃；不谈利害，只说「我必复子」。</div>
+  <div class="src"><b>史源</b>声子将如晋，遇之于郑郊，班荆相与食，而言复故。声子曰：「子行也！吾必复子。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">51</span><h2>晋卿不如楚</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>声子通使于晋，回楚。</p>
+    <p>子木与他谈，问：晋大夫与楚谁贤？</p>
+    <p>答：晋卿不如楚，其大夫则贤，皆卿材。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「晋卿不如楚，其大夫则贤，皆卿材也。如杞、梓、皮革，自楚往也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先贬其卿、后褒其大夫，是为了说「材」。</div>
+  <div class="src"><b>史源</b>还如楚，令尹子木与之语，问晋故焉。且曰：「晋大夫与楚孰贤？」对曰：「晋卿不如楚，其大夫则贤，皆卿材也。如杞、梓、皮革，自楚往也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">52</span><h2>虽楚有材</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>声子补一句：</p>
+    <p>「虽楚有材，晋实用之。」</p>
+    <p>子木问：他们没有族姻吗？</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「虽楚有材，晋实用之。」</span></div>
+    <div class="dlg"><span class="who">子木</span><span class="say">「夫独无族姻乎？」</span></div>
+    <div class="dlg"><span class="who">声子</span><span class="say">「虽有，而用楚材实多。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>材在楚，用在他国；等于无材。</div>
+  <div class="src"><b>史源</b>「虽楚有材，晋实用之。」子木曰：「夫独无族姻乎？」对曰：「虽有，而用楚材实多。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">53</span><h2>赏不僭刑不滥</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>善治国者，赏不过分，刑不滥用。</p>
+    <p>赏过分，怕及坏人；刑滥用，怕及好人。</p>
+    <p>若不幸有过，宁僭无滥。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「善为国者，赏不僭而刑不滥。赏僭，则惧及淫人；刑滥，则惧及善人。若不幸而过，宁僭无滥。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>两害相权，宁取宽：失善的代价，大于利淫。</div>
+  <div class="src"><b>史源</b>「归生闻之：『善为国者，赏不僭而刑不滥。』赏僭，则惧及淫人；刑滥，则惧及善人。若不幸而过，宁僭无滥。与其失善，宁其利淫。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">54</span><h2>无善人则国从之</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>没有好人，国家就跟着完了。</p>
+    <p>引《诗》：人之云亡，邦国殄瘁。</p>
+    <p>引《夏书》：与其杀不辜，宁失不经。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「无善人，则国从之。《诗》曰：『人之云亡，邦国殄瘁。』无善人之谓也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>国不是亡于无兵，是亡于无人。</div>
+  <div class="src"><b>史源</b>「无善人，则国从之。《诗》曰：『人之云亡，邦国殄瘁。』无善人之谓也。故《夏书》曰：『与其杀不辜，宁失不经。』惧失善也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">55</span><h2>有礼无败</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>古之治民者，劝赏畏刑，恤民不倦。</p>
+    <p>赏以春夏，刑以秋冬；将赏加膳，将刑不举彻乐。</p>
+    <p>三者是礼之大节；有礼无败。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「三者，礼之大节也。有礼无败。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>刑赏不是「法」，是「礼」；礼在，则政不败。</div>
+  <div class="src"><b>史源</b>「古之治民者，劝赏而畏刑，恤民不倦。赏以春夏，刑以秋冬。……三者，礼之大节也。有礼无败。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">56</span><h2>楚多淫刑</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>今楚多淫刑。</p>
+    <p>大夫逃死于四方，为别人的谋主。</p>
+    <p>以害楚国，无法救治——这就是「不能」。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「今楚多淫刑，其大夫逃死于四方，而为之谋主，以害楚国，不要救疗，所谓不能也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「不能」不是「无能」，是「不能用」。</div>
+  <div class="src"><b>史源</b>「今楚多淫刑，其大夫逃死于四方，而为之谋主，以害楚国，不要救疗，所谓不能也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">57</span><h2>析公</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>子仪之乱，析公奔晋。</p>
+    <p>晋置诸戎车之殿，以为谋主。</p>
+    <p>绕角之役，晋将遁；析公教「多鼓钧声，以夜军之」。</p>
+    <div class="dlg"><span class="who">析公</span><span class="say">「楚师轻窕，易震荡也。若多鼓钧声，以夜军之，楚师必遁。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个「夜攻」，让楚师宵溃。</div>
+  <div class="src"><b>史源</b>「子仪之乱，析公奔晋。晋人置诸戎车之殿，以为谋主。绕角之役，晋将遁矣，析公曰：『楚师轻窕，易震荡也。若多鼓钧声，以夜军之，楚师必遁。』晋人从之，楚师宵溃。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">58</span><h2>楚失华夏</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>晋遂侵蔡、袭沈，获其君。</p>
+    <p>败申息之师于桑隧，获申丽而还。</p>
+    <p>郑于是不敢南面。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「楚失华夏，则析公之为也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句话，把四场胜仗记在一个人账上。</div>
+  <div class="src"><b>史源</b>「晋遂侵蔡，袭沈，获其君；败申、息之师于桑隧，获申丽而还。郑于是不敢南面。楚失华夏，则析公之为也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">59</span><h2>雍子</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>雍子之父兄谮他；君与大夫「不善是」。</p>
+    <p>雍子奔晋，晋与之鄐。</p>
+    <p>彭城之役，晋将遁；雍子发命「归老幼、反孤疾……师陈焚次」。</p>
+    <div class="dlg"><span class="who">雍子</span><span class="say">「归老幼，反孤疾，二人役，归一人，简兵蒐乘，秣马蓐食，师陈焚次，明日将战。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「焚次」是断退路；断退路，则士气立。</div>
+  <div class="src"><b>史源</b>「雍子之父兄谮雍子，君与大夫不善是也，雍子奔晋。晋人与之鄐，以为谋主。彭城之役……雍子发命于军曰：『归老幼，反孤疾，二人役，归一人，简兵蒐乘，秣马蓐食，师陈焚次，明日将战。』」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">60</span><h2>楚失东夷</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>又「行归者而逸楚囚」。</p>
+    <p>楚师宵溃；晋降彭城而归宋。</p>
+    <p>楚失东夷，子辛死之。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「楚失东夷，子辛死之，则雍子之为也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>放走俘虏，是让「谣言」替自己打仗。</div>
+  <div class="src"><b>史源</b>「行归者而逸楚囚，楚师宵溃。晋降彭城而归诸宋，以鱼石归。楚失东夷，子辛死之，则雍子之为也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">61</span><h2>子灵</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>子反与子灵争夏姬，破坏其事。</p>
+    <p>子灵奔晋，晋与之邢。</p>
+    <p>「通吴于晋，教吴叛楚」。</p>
+    <div class="dlg"><span class="who">子灵</span><span class="say">「（教之乘车、射御、驱侵）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个人的出走，给楚国制造了一个世患。</div>
+  <div class="src"><b>史源</b>「子反与子灵争夏姬，而雍害其事，子灵奔晋。晋人与之邢，以为谋主，扞御北狄，通吴于晋，教吴叛楚，教之乘车、射御、驱侵，使其子狐庸为吴行人焉。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">62</span><h2>罢于奔命</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>吴于是伐巢、取驾、克棘、入州来。</p>
+    <p>楚疲于奔命，至今为患。</p>
+    <p>都是子灵所为。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「楚罢于奔命，至今为患，则子灵之为也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「至今为患」四字，是本年最长的「后账」。</div>
+  <div class="src"><b>史源</b>「吴于是伐巢，取驾；克棘，入州来。楚罢于奔命，至今为患，则子灵之为也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">63</span><h2>苗贲皇</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>若敖之乱，贲皇奔晋，晋与之苗。</p>
+    <p>鄢陵之役，楚晨压晋军而陈；晋将遁。</p>
+    <p>贲皇说：楚师之良，只在中军王族。</p>
+    <div class="dlg"><span class="who">苗贲皇</span><span class="say">「楚师之良，在其中军王族而已。若塞井夷灶，成陈以当之，栾、范易行以诱之，中行、二郤必克二穆，吾乃四萃于其王族，必大败之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个「只在中军」的判断，改了一场大战。</div>
+  <div class="src"><b>史源</b>「若敖之乱，伯贲之子贲皇奔晋。晋人与之苗，以为谋主。鄢陵之役，楚晨压晋军而陈，晋将遁矣，苗贲皇曰：『楚师之良，在其中军王族而已。若塞井夷灶，成陈以当之……必大败之。』」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">64</span><h2>王夷师熸</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>晋从之。</p>
+    <p>楚师大败，王伤，军丧气。</p>
+    <p>子反死；郑叛、吴兴、楚失诸侯。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「郑叛吴兴，楚失诸侯，则苗贲皇之为也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四笔账，一笔比一笔重：最后一笔是「失诸侯」。</div>
+  <div class="src"><b>史源</b>「晋人从之，楚师大败，王夷师熸，子反死之。郑叛吴兴，楚失诸侯，则苗贲皇之为也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">65</span><h2>今又有甚于此</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>子木说：都是这样。</p>
+    <p>声子说：现在还有更厉害的。</p>
+    <p>椒举因岳父之亡被疑，奔郑。</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「今又有甚于此。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四笔旧账之后，才报「当下的账」。</div>
+  <div class="src"><b>史源</b>子木曰：「是皆然矣。」声子曰：「今又有甚于此。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">66</span><h2>引领南望</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>君与大夫对椒举说：你实送他走的。</p>
+    <p>他怕而奔郑，伸着脖子往南看。</p>
+    <p>说：也许能赦我吧。</p>
+    <div class="dlg"><span class="who">椒举</span><span class="say">「庶几赦余！」</span></div>
+    <div class="dlg"><span class="who">声子</span><span class="say">「亦弗图也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他不是叛，是「等赦」；而楚国「不问」。</div>
+  <div class="src"><b>史源</b>「椒举娶于申公子牟，子牟得戾而亡，君大夫谓椒举：『女实遣之！』惧而奔郑，引领南望曰：『庶几赦余！』亦弗图也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">67</span><h2>比叔向</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>如今他在晋国了。</p>
+    <p>晋人要给他县邑，让他与叔向并列。</p>
+    <p>他若谋害楚，岂不为患？</p>
+    <div class="dlg"><span class="who">声子</span><span class="say">「今在晋矣，晋人将与之县，以比叔向。彼若谋害楚国，岂不为患？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「比叔向」三字，是最重的报价。</div>
+  <div class="src"><b>史源</b>「今在晋矣，晋人将与之县，以比叔向。彼若谋害楚国，岂不为患？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">68</span><h2>益禄爵而复之</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>子木怕了。</p>
+    <p>告楚王，加其禄爵，让他回国。</p>
+    <p>声子使椒鸣去接。</p>
+    <div class="dlg"><span class="who">子木</span><span class="say">「（言诸王，益其禄爵而复之）」</span></div>
+    <div class="dlg"><span class="who">声子</span><span class="say">「（使椒鸣逆之）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一篇话，救回一个人，也改了一国的刑。</div>
+  <div class="src"><b>史源</b>子木惧，言诸王，益其禄爵而复之。声子使椒鸣逆之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">69</span><h2>师不兴孤不归</h2><span class="when">八月</span></div>
+  <div class="scene">
+    <p>许灵公如楚，请伐郑。</p>
+    <p>说：兵不发，孤不回去。</p>
+    <p>八月，卒于楚。</p>
+    <div class="dlg"><span class="who">许灵公</span><span class="say">「师不兴，孤不归矣！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个小国之君，用自己的死换一场伐。</div>
+  <div class="src"><b>史源</b>许灵公如楚，请伐郑，曰：「师不兴，孤不归矣！」八月，卒于楚。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">70</span><h2>何以求诸侯</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>楚子说：不伐郑，怎么求诸侯？</p>
+    <p>十月，伐郑。</p>
+    <p>郑人将御之。</p>
+    <div class="dlg"><span class="who">楚康王</span><span class="say">「不伐郑，何以求诸侯？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一场战争的理由，是「求诸侯」。</div>
+  <div class="src"><b>史源</b>楚子曰：「不伐郑，何以求诸侯？」冬十月，楚子伐郑。郑人将御之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">71</span><h2>使逞而归</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>子产说：晋楚将平，诸侯将和。</p>
+    <p>楚王因此冒昧一来。</p>
+    <p>不如让他快意而归，和议易成。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「晋、楚将平，诸侯将和，楚王是故昧于一来。不如使逞而归，乃易成也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不战，不是弱，是算过。</div>
+  <div class="src"><b>史源</b>子产曰：「晋、楚将平，诸侯将和，楚王是故昧于一来。不如使逞而归，乃易成也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">72</span><h2>小人之性</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>小人之性，因勇生衅，贪祸求名。</p>
+    <p>以满足自己、博取名声。</p>
+    <p>于国不利，何必从之？</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「夫小人之性，衅于勇，啬于祸，以足其性而求名焉者，非国家之利也，若何从之？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句「非国家之利」，压住了一场求战。</div>
+  <div class="src"><b>史源</b>「夫小人之性，衅于勇，啬于祸，以足其性而求名焉者，非国家之利也，若何从之？」子展说，不御寇。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">73</span><h2>县门发</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>十二月乙酉，楚入南里，毁其城。</p>
+    <p>从乐氏渡水，攻师之梁门。</p>
+    <p>悬门落下，获九人。</p>
+    <div class="dlg"><span class="who">楚师</span><span class="say">「（门于师之梁）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不御之郑，只丢了九个人；御之郑，可能丢一座城。</div>
+  <div class="src"><b>史源</b>十二月乙酉，入南里，堕其城。涉于乐氏，门于师之梁。县门发，获九人焉。涉于氾而归，而后葬许灵公。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">74</span><h2>归卫姬</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>卫人把卫姬嫁到晋国。</p>
+    <p>晋才释放卫侯。</p>
+    <p>君子因此知「平公之失政」。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「（知平公之失政也）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个国君的自由，用一个女子去换。</div>
+  <div class="src"><b>史源</b>卫人归卫姬于晋，乃释卫侯。君子是以知平公之失政也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">75</span><h2>辞不失旧</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>晋韩宣子聘于周。</p>
+    <p>王使人问来意。</p>
+    <p>答：晋之士起，将来向宰旅献四时之贡。</p>
+    <div class="dlg"><span class="who">韩宣子</span><span class="say">「晋士起将归时事于宰旅，无他事矣。」</span></div>
+    <div class="dlg"><span class="who">周灵王</span><span class="say">「韩氏其昌阜于晋乎！辞不失旧。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句谦辞，用对旧礼，就被断为「族将昌」。</div>
+  <div class="src"><b>史源</b>晋韩宣子聘于周。王使请事，对曰：「晋士起将归时事于宰旅，无他事矣。」王闻之曰：「韩氏其昌阜于晋乎！辞不失旧。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">76</span><h2>自其窦入</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>齐乌馀以廪丘奔晋。</p>
+    <p>袭卫羊角，取之；又袭鲁高鱼。</p>
+    <p>下大雨，从水穴入城，取兵器于库，登城。</p>
+    <div class="dlg"><span class="who">乌馀</span><span class="say">「（自其窦入，介于其库）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>城门守得住，水洞守不住。</div>
+  <div class="src"><b>史源</b>齐乌馀以廪丘奔晋，袭卫羊角，取之。遂袭我高鱼，有大雨，自其窦入，介于其库，以登其城，克而取之。又取邑于宋。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">77</span><h2>无以为盟主</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>范宣子已卒，诸侯不能治。</p>
+    <p>赵文子为政，才治之。</p>
+    <p>他说：盟主当「讨而使归其地」。</p>
+    <div class="dlg"><span class="who">赵文子</span><span class="say">「今乌馀之邑，皆讨类也，而贪之，是无以为盟主也。请归之！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>盟主不是「得地」，是「还地」；一贪，则盟失其名。</div>
+  <div class="src"><b>史源</b>文子言于晋侯曰：「晋为盟主，诸侯或相侵也，则讨而使归其地。今乌馀之邑，皆讨类也，而贪之，是无以为盟主也。请归之！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">78</span><h2>能无用师</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>公说：诺。谁可使？</p>
+    <p>赵文子答：胥梁带。</p>
+    <p>他能「不用兵」办成。</p>
+    <div class="dlg"><span class="who">赵文子</span><span class="say">「胥梁带能无用师。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「不用师」三字，是本年的「盟主之术」。</div>
+  <div class="src"><b>史源</b>公曰：「诺。孰可使也？」对曰：「胥梁带能无用师。」晋侯使往。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>叔向与子朱争「当御」，师旷评「不心竞而力争」；子鲜许诺复国，「政由宁氏，祭则寡人」；蘧伯玉「不得闻出，敢闻入」；右宰穀「犹夫人也」；宁喜、右宰穀伐孙氏，辛卯弑殇公剽；孙林父以戚奔晋；卫侯入，三等逆礼；大叔文子答「二罪」；殖绰伐茅氏杀晋戍三百；孙蒯「厉之不如」</span></div><div class="tl-item"><em>夏</em><span>郑伯赏入陈之功，子产辞邑受三邑，公孙挥「让不失礼」；楚、秦侵吴至雩娄而还，遂侵郑，城麇之败；伯州犁「上下其手」判皇颉；子产改辞赎印堇父</span></div><div class="tl-item"><em>秋</em><span>澶渊之会讨卫、疆戚田；晋执宁喜；齐郑如晋请卫侯，赋诗四首；宋太子痤之死（伊戾坎用牲加书、左师聒而与之语）；弃与左师「谁为君夫人」；子西聘晋「谢不敏」；声子论「楚材晋用」，四事与椒举</span></div><div class="tl-item"><em>冬</em><span>许灵公卒于楚，楚伐郑；子产「不如使逞而归」；卫归卫姬于晋乃释卫侯；韩宣子聘周「辞不失旧」；乌馀之乱，赵文子「请归之」，胥梁带「能无用师」</span></div></div></div>
+<div class="after"><b>余波</b><p>宁喜本年纳献公，旋为献公与公孙免余所杀，宁氏灭；大叔文子之「二罪」、蘧伯玉之「避」，后世皆以为「乱世自处之法」。孙林父终老于晋，戚邑后为晋所取。子产「让不失礼」，公孙挥之断一年即验：襄三十年子产为郑执政，铸刑书。伯州犁「上下其手」，本年成语；伯州犁后为楚灵王所杀（昭元年）。声子一篇，伍举得复，后为楚之重臣，楚灵王时会盟诸侯，伍举实佐之；「楚材晋用」四字遂为千古论人才之祖，李斯《谏逐客书》「士不产于秦，而愿忠者众」，即此意之放大。宋太子痤之死，佐立为太子，即宋元公；伊戾虽烹，而左师向戌之「聒而与之语」，实为杀太子之主谋——向戌次年主弭兵之会，名高而心冷。楚伐郑不战，襄二十七年弭兵之会果成；「不如使逞而归」之算，一年即验。赵文子「请归乌馀之邑」，次年胥梁带执乌馀、尽归其地。「虽楚有材，晋实用之」，后为《三国志》《晋书》论人才者屡引。</p></div>
+<div class="howto"><b>读法</b><ol><li>记八字：「虽楚有材，晋实用之。」——有人才而不用，等于没有。</li><li>记六字：「无善人，则国从之。」——国不是亡于无兵，是亡于无人。</li><li>记六字：「宁僭无滥。」——宁可宽一点，不可滥一分。</li><li>记六字：「让不失礼。」——让容易，让得正好难。</li><li>记四字：「上下其手。」——先定后问，就是「示」不是「问」。</li><li>记八字：「政由宁氏，祭则寡人。」——复位的代价，是把政分出去。</li></ol></div>
+  <div class="foot">本书按：本年写「人」：一「疑」逼走伍举，一「辞」救回印堇父，一「让」预告子产执政，一「问」定皇颉之功。国之兴亡，全在「用不用」三字。　润泽说 道可道之左传 · ZZ176</div>
+</div>
+</body>
+</html>
