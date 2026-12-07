@@ -1,0 +1,73 @@
+# -*- coding: utf-8 -*-
+"""总站同步一格：ver / chars / extra 末条，三处正则精确替换，避并发写冲突。
+
+用法：
+    python3 scripts/zz_sync_site.py --ver v0.7.23 \
+        --chars-num 126.9 --xiang 24 \
+        --entry "襄公卷 ZZ174 二十四年（三不朽）" --cid zz174
+"""
+import argparse
+import os
+import re
+import subprocess
+import sys
+
+SITE = "/home/user/Doubao/chats/38450693190946306/runze-daokedao"
+os.chdir(SITE)
+
+
+def run(cmd, allow_fail=False):
+    print("$ " + cmd)
+    r = subprocess.run(cmd, shell=True, text=True)
+    if r.returncode != 0 and not allow_fail:
+        sys.exit("失败：%s" % cmd)
+    return r
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--ver", required=True)
+    ap.add_argument("--chars-num", required=True, help="如 126.9")
+    ap.add_argument("--xiang", required=True, help="本年所属公之第几年，如 24")
+    ap.add_argument("--entry", required=True, help="extra 末条标题")
+    ap.add_argument("--cid", required=True)
+    ap.add_argument("--no-push", action="store_true")
+    a = ap.parse_args()
+
+    # 并发安全：先清锁、同步远端、软重置
+    run("rm -f .git/index.lock", allow_fail=True)
+    run("git fetch -q origin main")
+    run("git reset -q --soft origin/main")
+
+    p = "build.py"
+    s = open(p, encoding="utf-8").read()
+
+    # 1 ver
+    s, n1 = re.subn(r'ver="v0\.7\.\d+"', 'ver="%s"' % a.ver, s, count=1)
+    assert n1 == 1, "ver 未替换"
+
+    # 2 chars（连同括号内分卷说明一起换）
+    pat = r'"\d+\.\d 万字（隐 11 \+ 桓 18 \+ 庄 32 \+ 闵 2 \+ 僖 33 \+ 文 18 \+ 宣 18 \+ 成 18 全卷 \+ 襄 \d+ 年，附七卷末小结）"'
+    new = '"%s 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + 襄 %s 年，附七卷末小结）"' % (a.chars_num, a.xiang)
+    s, n2 = re.subn(pat, new, s, count=1)
+    assert n2 == 1, "chars 未替换"
+
+    # 3 extra 末条（襄公卷）
+    pat3 = r'\("襄公卷 ZZ\d+ [^"]*", "https://q1z2q3-debug\.github\.io/daokedao-zuozhuan/ch/zz\d+\.html"\)'
+    new3 = '("%s", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/%s.html")' % (a.entry, a.cid)
+    s, n3 = re.subn(pat3, new3, s, count=1)
+    assert n3 == 1, "extra 末条未替换"
+
+    open(p, "w", encoding="utf-8").write(s)
+    print("替换：ver=%s chars=%s 万字 襄 %s 年 末条=%s" % (a.ver, a.chars_num, a.xiang, a.cid))
+
+    run("python3 build.py")
+    run("git add -A")
+    run('git commit -q -m "%s 左传 ZZ%s %s"' % (a.ver, a.cid[2:], a.entry.split("（")[0]), allow_fail=True)
+    if not a.no_push:
+        run("git push -q origin main")
+    run("git log --oneline -1")
+
+
+if __name__ == "__main__":
+    main()
