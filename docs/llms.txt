@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md … ZZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-zuozhuan/book.html
-- 版本：v0.7.49；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.7.50；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -240,7 +240,7 @@
 - ZZ180 襄公·襄公三十年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ180.md
 - ZZ181 襄公·襄公三十一年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ181.md
 
-### 昭公（18 章）
+### 昭公（19 章）
 
 - ZZ182 昭公·昭公元年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ182.md
 - ZZ183 昭公·昭公二年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ183.md
@@ -260,3 +260,4 @@
 - ZZ197 昭公·昭公十六年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ197.md
 - ZZ198 昭公·昭公十七年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ198.md
 - ZZ199 昭公·昭公十八年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ199.md
+- ZZ200 昭公·昭公19年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ200.md

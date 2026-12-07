@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">吾无求于龙</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">不求则不祷，不受求则不惧</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">自完</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">楚不在诸侯，仅自完也</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">两谗</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">夺其妻，远其身</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">无求</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">我无求于龙，龙无求于我</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">——本年五事</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">许止进药：名严心原，舍药物可也</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">纪鄣之缒：纺绳量城，六十人破之</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">驷乞之立：弗许亦弗止，族内之界</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">州来之城：未抚而挑，必败之由</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">何国之为</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">内政不容外断，拒问不拒交</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">晋人舍之</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">抚民节用</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">节用于内，树德于外</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">劳罢死转</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本年以「自完」起，以「归蹶由」收：一缩一放，都是节。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">吾无求于龙。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">昭十九</text>
+</svg>
