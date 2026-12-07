@@ -31,6 +31,7 @@ def main():
     ap.add_argument("--xiang", required=True, help="本年所属公之第几年，如 24")
     ap.add_argument("--entry", required=True, help="extra 末条标题")
     ap.add_argument("--cid", required=True)
+    ap.add_argument("--tail", default="襄 31 + 昭 32 年，附九卷末小结", help="chars 括号内分卷说明")
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args()
 
@@ -47,8 +48,8 @@ def main():
     assert n1 == 1, "ver 未替换"
 
     # 2 chars（连同括号内分卷说明一起换）
-    pat = r'"\d+\.\d 万字（隐 11[^"]*，附[七八九十]卷末小结）"'
-    new = '"%s 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + 襄 31 + 昭 %s 年，附八卷末小结）"' % (a.chars_num, a.xiang)
+    pat = r'"\d+\.\d 万字（隐 11[^"]*）"'
+    new = '"%s 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + %s）"' % (a.chars_num, a.tail)
     s, n2 = re.subn(pat, new, s, count=1)
     assert n2 == 1, "chars 未替换"
 
