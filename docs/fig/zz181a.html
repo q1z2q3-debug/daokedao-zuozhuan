@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 其所善者，吾则行之</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>其所善者，吾则行之</h1>
+    <div class="sub">子产坏馆垣·择能而使·乡校不毁·学而后入政</div>
+  </div>
+<div class="meta"><div><b>时</b><span>襄公三十一年（前542）</span></div><div><b>地</b><span>鲁·郑·晋·齐·莒·吴</span></div><div><b>要</b><span>辞之不可以已·是吾师也·学而后入政·威仪可象</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>其语偷</h2><span class="when">春正月</span></div>
+  <div class="scene">
+    <p>穆叔从澶渊之会回国。</p>
+    <p>去见孟孝伯。</p>
+    <p>开口就说：赵孟快死了。</p>
+    <div class="dlg"><span class="who">叔孙豹</span><span class="say">「赵孟将死矣。其语偷，不似民主。且年未盈五十，而谆谆焉如八九十者，弗能久矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个人的死期，可以先写在语气里。</div>
+  <div class="src"><b>史源</b>三十一年春，王正月，穆叔至自会，见孟孝伯，语之曰：「赵孟将死矣。其语偷，不似民主。且年未盈五十，而谆谆焉如八九十者，弗能久矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>可以树善</h2><span class="when">春正月</span></div>
+  <div class="scene">
+    <p>若赵孟死，执政的是韩起。</p>
+    <p>韩起是个君子。</p>
+    <p>趁他没当权，先跟他结好。</p>
+    <div class="dlg"><span class="who">叔孙豹</span><span class="say">「若赵孟死，为政者其韩子乎！吾子盍与季孙言之，可以树善，君子也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「树善」是种树，不是买菜；种下去，要等它长。</div>
+  <div class="src"><b>史源</b>「若赵孟死，为政者其韩子乎！吾子盍与季孙言之，可以树善，君子也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>朝不及夕</h2><span class="when">春正月</span></div>
+  <div class="scene">
+    <p>孟孝伯不听。</p>
+    <p>他说：人活多久？谁能不苟且？</p>
+    <p>早晨活着，晚上也许就死了。</p>
+    <div class="dlg"><span class="who">孟孝伯</span><span class="say">「人生几何？谁能无偷？朝不及夕，将安用树？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「朝不及夕」四字，是一个不打算有明天的人说的话。</div>
+  <div class="src"><b>史源</b>孝伯曰：「人生几何？谁能无偷？朝不及夕，将安用树？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>而又甚焉</h2><span class="when">春正月</span></div>
+  <div class="scene">
+    <p>穆叔出门，就对别人说。</p>
+    <p>我跟他讲赵孟苟且。</p>
+    <p>他比赵孟还苟且。</p>
+    <div class="dlg"><span class="who">叔孙豹</span><span class="say">「孟孙将死矣。吾语诸赵孟之偷也，而又甚焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>本年春，一句话断两个人；到九月，两个都死了。</div>
+  <div class="src"><b>史源</b>穆叔出而告人曰：「孟孙将死矣。吾语诸赵孟之偷也，而又甚焉。」</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">05</span><h2>政在侈家</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>赵文子卒。</p>
+    <p>晋公室卑，政权落在奢侈的大夫家。</p>
+    <p>韩宣子执政，不能图诸侯。</p>
+  </div>
+  <div class="effect"><b>后果</b>一个霸主的下坡，只用三句：公室卑、政在侈家、不能图诸侯。</div>
+  <div class="src"><b>史源</b>及赵文子卒，晋公室卑，政在侈家。韩宣子为政，不能图诸侯。鲁不堪晋求，谗慝弘多，是以有平丘之会。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>杀以说师</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>齐子尾以闾丘婴为患，想杀他。</p>
+    <p>先派他领兵攻阳州。</p>
+    <p>鲁国起兵问罪。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「夏五月，子尾杀闾丘婴以说于我师。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个「说」字：一条命，用来向邻军交代。</div>
+  <div class="src"><b>史源</b>齐子尾害闾丘婴，欲杀之，使帅师以伐阳州。我问师故。夏五月，子尾杀闾丘婴以说于我师。工偻洒、渻灶、孔虺、贾寅出奔莒。出群公子。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>公作楚宫</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>襄公去了一趟楚国。</p>
+    <p>喜欢楚国的宫室，回来就造了一座。</p>
+    <p>穆叔说：君王是心向楚国吧。</p>
+    <div class="dlg"><span class="who">叔孙豹</span><span class="say">「《大誓》云：民之所欲，天必从之。君欲楚也夫，故作其宫。若不复适楚，必死是宫也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「天从民欲」，不是「天从君欲」；民不欲楚，则天所从者，是死。</div>
+  <div class="src"><b>史源</b>公作楚宫。穆叔曰：「《大誓》云：『民之所欲，天必从之。』君欲楚也夫，故作其宫。若不复适楚，必死是宫也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>薨于楚宫</h2><span class="when">六月辛巳</span></div>
+  <div class="scene">
+    <p>六月辛巳。</p>
+    <p>襄公死在楚宫。</p>
+    <p>近臣叔仲带先偷了公的大璧。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「叔仲带窃其拱璧，以与御人，纳诸其怀而从取之，由是得罪。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>国君刚死，璧先出宫；偷法还很拙：塞在车夫怀里，出门再掏回来。</div>
+  <div class="src"><b>史源</b>六月辛巳，公薨于楚宫。叔仲带窃其拱璧，以与御人，纳诸其怀而从取之，由是得罪。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>卒，毁也</h2><span class="when">秋九月</span></div>
+  <div class="scene">
+    <p>立胡女敬归之子子野。</p>
+    <p>寄住在季氏家。</p>
+    <p>九月癸巳，子野卒。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「卒，毁也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>两个字：不是病死，是哭死的。孝过了头。</div>
+  <div class="src"><b>史源</b>立胡女敬归之子子野，次于季氏。秋九月癸巳，卒，毁也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>立嗣四层</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>再立敬归之妹齐归之子公子裯。</p>
+    <p>穆叔不肯，说了一篇立嗣的道理。</p>
+    <p>太子死，有同母弟就立；没有就立年长的。</p>
+    <div class="dlg"><span class="who">叔孙豹</span><span class="say">「大子死，有母弟则立之，无则立长。年钧择贤，义钧则卜，古之道也。非适嗣，何必娣之子？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四层：母弟、立长、择贤、占卜。这是「礼」的算法。</div>
+  <div class="src"><b>史源</b>立敬归之娣齐归之子公子裯，穆叔不欲，曰：「大子死，有母弟则立之，无则立长。年钧择贤，义钧则卜，古之道也。非适嗣，何必娣之子？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>是谓不度</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>穆叔再说这个人。</p>
+    <p>居丧不哀，在忧戚里有喜色。</p>
+    <p>这叫「不度」。</p>
+    <div class="dlg"><span class="who">叔孙豹</span><span class="say">「且是人也，居丧而不哀，在慼而有嘉容，是谓不度。不度之人，鲜不为患。若果立之，必为季氏忧。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「不度」不是「坏」，是「尺子不对」：哀乐都不在分量上。</div>
+  <div class="src"><b>史源</b>「且是人也，居丧而不哀，在慼而有嘉容，是谓不度。不度之人，鲜不为患。若果立之，必为季氏忧。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>三易衰</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>季武子不听，终于立了他。</p>
+    <p>到安葬时，三次给他换孝服。</p>
+    <p>衣襟还是脏得像原来那件。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「比及葬，三易衰，衰衽如故衰。于是昭公十九年矣，犹有童心，君子是以知其不能终也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>十九岁，有童心；《左传》断人，只用一件小事。</div>
+  <div class="src"><b>史源</b>武子不听，卒立之。比及葬，三易衰，衰衽如故衰。于是昭公十九年矣，犹有童心，君子是以知其不能终也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>惰而多涕</h2><span class="when">冬十月</span></div>
+  <div class="scene">
+    <p>滕成公来会葬。</p>
+    <p>态度怠慢，眼泪却很多。</p>
+    <p>子服惠伯说：滕君要死了。</p>
+    <div class="dlg"><span class="who">子服惠伯</span><span class="say">「滕君将死矣！怠于其位，而哀已甚，兆于死所矣。能无从乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>怠是欠，哀已甚是过；身与情不一致，就是兆。</div>
+  <div class="src"><b>史源</b>冬十月，滕成公来会葬，惰而多涕。子服惠伯曰：「滕君将死矣！怠于其位，而哀已甚，兆于死所矣。能无从乎？」</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">14</span><h2>未之见也</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>襄公死的那月，子产相郑伯如晋。</p>
+    <p>晋侯借口鲁丧，不见。</p>
+    <p>礼物无处可纳。</p>
+  </div>
+  <div class="effect"><b>后果</b>不见，就是不给「荐陈」的机会；币不入庭，礼就断了。</div>
+  <div class="src"><b>史源</b>公薨之月，子产相郑伯以如晋，晋侯以我丧故，未之见也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>尽坏其垣</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>子产下令。</p>
+    <p>把客馆的围墙全部拆掉。</p>
+    <p>车马直接赶进去。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「子产使尽坏其馆之垣而纳车马焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「坏」不是「毁」：墙可修，馆不可毁。分寸早在用字里。</div>
+  <div class="src"><b>史源</b>子产使尽坏其馆之垣而纳车马焉。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>其若异客何</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>士文伯来责问。</p>
+    <p>话说得客气，理却很硬。</p>
+    <p>你拆了，别国的客人怎么办？</p>
+    <div class="dlg"><span class="who">士文伯</span><span class="say">「今吾子坏之，虽从者能戒，其若异客何？以敝邑之为盟主，缮完葺墙，以待宾客，若皆毁之，其何以共命？寡君使匄请命。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他问的是「礼」，子产答的也是「礼」——换一把尺子量他。</div>
+  <div class="src"><b>史源</b>士文伯让之，曰：「……今吾子坏之，虽从者能戒，其若异客何？以敝邑之为盟主，缮完葺墙，以待宾客，若皆毁之，其何以共命？寡君使匄请命。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>不敢输币</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>子产答第一层：敝邑狭小，夹在大国之间。</p>
+    <p>责求贡赋没有定时，所以不敢安居。</p>
+    <p>献，不合礼；不献，怕坏。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「其输之，则君之府实也，非荐陈之，不敢输也；其暴露之，则恐燥湿之不时而朽蠹，以重敝邑之罪。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把自己逼到「无礼可守」，才拆墙；这是「辞」的起手。</div>
+  <div class="src"><b>史源</b>对曰：「……不敢输币，亦不敢暴露。其输之，则君之府实也，非荐陈之，不敢输也；其暴露之，则恐燥湿之不时而朽蠹，以重敝邑之罪。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>馆如公寝</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>第二层：说文公做盟主的时候。</p>
+    <p>自己的宫室又矮又小，没有台榭。</p>
+    <p>给诸侯的客馆，却造得像国君的寝宫。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「侨闻文公之为盟主也，宫室卑庳，无观台榭，以崇大诸侯之馆，馆如公寝。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句「馆如公寝」，把「客」抬到「君」的位置；晋侯就无话可说了。</div>
+  <div class="src"><b>史源</b>「侨闻文公之为盟主也，宫室卑庳，无观台榭，以崇大诸侯之馆，馆如公寝。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>宾至如归</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>第三层：数文公待客的细事。</p>
+    <p>庭中点大烛，仆人巡宫，车马有处，随从有代。</p>
+    <p>公不留宾；宾至如归。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「甸设庭燎，仆人巡宫，车马有所，宾从有代，巾车脂辖，隶人牧圉，各瞻其事，百官之属，各展其物。公不留宾，而亦无废事……宾至如归，无宁灾患，不畏寇盗，而亦不患燥湿。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>二十六件细事，一件件排下来，是用「礼的细密」压人。</div>
+  <div class="src"><b>史源</b>「诸侯宾至，甸设庭燎，仆人巡宫，车马有所，宾从有代，巾车脂辖，隶人牧圉，各瞻其事，百官之属，各展其物。公不留宾，而亦无废事，忧乐同之，事则巡之，教其不知，而恤其不足。宾至如归，无宁灾患，不畏寇盗，而亦不患燥湿。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>诸侯舍于隶人</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>第四层：说「今」。</p>
+    <p>铜鞮之宫方圆数里。</p>
+    <p>诸侯却住在奴仆的屋子里。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「今铜鞮之宫数里，而诸侯舍于隶人。门不容车，而不可逾越。盗贼公行，而天疠不戒。宾见无时，命不可知。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君宫数里，客舍如奴；门小得进不去车，墙高得翻不过去。</div>
+  <div class="src"><b>史源</b>「今铜鞮之宫数里，而诸侯舍于隶人。门不容车，而不可逾越。盗贼公行，而天疠不戒。宾见无时，命不可知。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>修垣而行</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>子产收尾。</p>
+    <p>让我献上礼物，我把墙修好再走。</p>
+    <p>这是君的恩惠，我哪敢怕辛苦。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「若获荐币，修垣而行，君之惠也，敢惮勤劳？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>拆得理直，修得干净：这才是「辞」——不亢不卑，全在收处。</div>
+  <div class="src"><b>史源</b>「若获荐币，修垣而行，君之惠也，敢惮勤劳？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>我实不德</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>士文伯复命。</p>
+    <p>赵文子只说一个字：信。</p>
+    <p>用奴仆的墙接待诸侯，是我的罪。</p>
+    <div class="dlg"><span class="who">赵文子</span><span class="say">「信！我实不德，而以隶人之垣以赢诸侯，是吾罪也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「赢」不用「待」，是自贬：把「接待」说成「容纳」。</div>
+  <div class="src"><b>史源</b>文伯复命，赵文子曰：「信！我实不德，而以隶人之垣以赢诸侯，是吾罪也。」使士文伯谢不敏焉。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>乃筑诸侯之馆</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>晋侯接见郑伯，礼节加厚。</p>
+    <p>宴好丰厚，送他回去。</p>
+    <p>晋国于是筑诸侯之馆。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「晋侯见郑伯，有加礼，厚其宴好而归之。乃筑诸侯之馆。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一篇辞，换来一座客馆。</div>
+  <div class="src"><b>史源</b>晋侯见郑伯，有加礼，厚其宴好而归之。乃筑诸侯之馆。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>辞之不可以已</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>叔向在旁边看完了。</p>
+    <p>他说：辞令不可废，就是这样啊。</p>
+    <p>子产有辞，诸侯赖之。</p>
+    <div class="dlg"><span class="who">叔向</span><span class="say">「辞之不可以已也如是夫！子产有辞，诸侯赖之，若之何其释辞也？《诗》曰：辞之辑矣，民之协矣。辞之绎矣，民之莫矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「赖」字最重：诸侯不是「服」郑，是「赖」郑。</div>
+  <div class="src"><b>史源</b>叔向曰：「辞之不可以已也如是夫！子产有辞，诸侯赖之，若之何其释辞也？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>以适晋告</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>郑子皮派印段如楚。</p>
+    <p>去楚国，为的是报告郑国去了晋国。</p>
+    <p>这叫合礼。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「郑子皮使印段如楚，以适晋告，礼也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一边事晋，一边告楚；小国的活法，就是两边都不断线。</div>
+  <div class="src"><b>史源</b>郑子皮使印段如楚，以适晋告，礼也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>罪之在也</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>莒犁比公已立展舆为嗣，又废了他。</p>
+    <p>犁比公暴虐，国人以之为患。</p>
+    <p>十一月，展舆依靠国人攻莒君，弑之，自立。</p>
+    <div class="dlg"><span class="who">《春秋》</span><span class="say">「莒人弑其君买朱鉏。」</span></div>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「言罪之在也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不书「展舆弑」，书「莒人弑」：罪在君，不在臣。</div>
+  <div class="src"><b>史源</b>莒犁比公生去疾及展舆，既立展舆，又废之。犁比公虐，国人患之。十一月，展舆因国人以攻莒子，弑之，乃立。……书曰：「莒人弑其君买朱鉏。」言罪之在也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>非启季子</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>吴子派屈狐庸聘晋。</p>
+    <p>赵文子问：季札到底立了没有？</p>
+    <p>两位吴王接连横死，天像在给他让路。</p>
+    <div class="dlg"><span class="who">屈狐庸</span><span class="say">「不立。是二王之命也，非启季子也。若天所启，其在今嗣君乎！甚德而度……其天所启也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>门不是给他开的，是给「德而度」的人开的。</div>
+  <div class="src"><b>史源</b>赵文子问焉，曰：「延州来季子其果立乎？巢陨诸樊，阍戕戴吴，天似启之，何如？」对曰：「不立。是二王之命也，非启季子也……甚德而度，德不失民，度不失事，民亲而事有序，其天所启也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>守节者也</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>屈狐庸又说。</p>
+    <p>有吴国的，一定是这位嗣君的子孙。</p>
+    <p>季子，是守节的人。</p>
+    <div class="dlg"><span class="who">屈狐庸</span><span class="say">「季子，守节者也。虽有国，不立。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>六个字，写定一生：守节的人，把国给他，他也不接。</div>
+  <div class="src"><b>史源</b>「有吴国者，必此君之子孙实终之。季子，守节者也。虽有国，不立。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>郑有礼</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>北宫文子相卫襄公如楚，过郑。</p>
+    <p>印段前往棐林慰劳，用聘礼而行郊劳之辞。</p>
+    <p>事毕，北宫文子对卫侯说：郑有礼。</p>
+    <div class="dlg"><span class="who">北宫文子</span><span class="say">「郑有礼，其数世之福也，其无大国之讨乎！《诗》云：谁能执热，逝不以濯。礼之于政，如热之有濯也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>热了要洗；政乱了，要靠礼洗。这个比喻，比任何定义都好。</div>
+  <div class="src"><b>史源</b>十二月，北宫文子相卫襄公以如楚，宋之盟故也。过郑，印段迋劳于棐林，如聘礼而以劳辞。……言于卫侯曰：「郑有礼，其数世之福也……礼之于政，如热之有濯也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>择能而使之</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子产从政。</p>
+    <p>他不自己干所有的活。</p>
+    <p>他选有才能的人，一个一个用。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「子产之从政也，择能而使之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>七字提纲；下面四个人，各有其「能」。</div>
+  <div class="src"><b>史源</b>子产之从政也，择能而使之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>四人之能</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>冯简子能断大事。</p>
+    <p>子大叔美秀而有文采。</p>
+    <p>子羽知四国之为，善为辞令；裨谌能谋。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「裨谌能谋，谋于野则获，谋于邑则否。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>断、文、知、谋：四种能，对应四道工序。</div>
+  <div class="src"><b>史源</b>冯简子能断大事。子大叔美秀而文。公孙挥能知四国之为，而辨于其大夫之族姓、班位、贵贱、能否，而又善为辞令。裨谌能谋，谋于野则获，谋于邑则否。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">32</span><h2>四道工序</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>郑国将有诸侯之事。</p>
+    <p>先问子羽「四国之为」，并让他多备辞令。</p>
+    <p>再与裨谌乘车到野外谋；再让冯简子断；再交子大叔行。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「事成，乃授子大叔使行之，以应对宾客。是以鲜有败事。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>知者不谋，谋者不断，断者不行：四步不越位。</div>
+  <div class="src"><b>史源</b>郑国将有诸侯之事，子产乃问四国之为于子羽，且使多为辞令。与裨谌乘以适野，使谋可否。而告冯简子，使断之。事成，乃授子大叔使行之，以应对宾客。是以鲜有败事。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">33</span><h2>毁乡校何如</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>郑人到乡校聚游。</p>
+    <p>议论执政的好坏。</p>
+    <p>然明来问：把乡校拆了怎么样？</p>
+    <div class="dlg"><span class="who">然明</span><span class="say">「毁乡校，何如？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个「毁」字，问出了本年最重的一答。</div>
+  <div class="src"><b>史源</b>郑人游于乡校，以论执政，然明谓子产曰：「毁乡校，何如？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">34</span><h2>是吾师也</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子产反问：为什么？</p>
+    <p>人们早晚聚在那里，议论政令的好坏。</p>
+    <p>说好的，我就做；说坏的，我就改。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「其所善者，吾则行之；其所恶者，吾则改之。是吾师也，若之何毁之？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「师」字一立，政的性质就变了：不是教民，是学于民。</div>
+  <div class="src"><b>史源</b>子产曰：「何为？夫人朝夕退而游焉，以议执政之善否。其所善者，吾则行之；其所恶者，吾则改之。是吾师也，若之何毁之？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">35</span><h2>防川</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子产又说。</p>
+    <p>用威，能马上把嘴堵上。</p>
+    <p>可这像拦河：大堤一决，伤人必多。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「我闻忠善以损怨，不闻作威以防怨。岂不遽止，然犹防川，大决所犯，伤人必多，吾不克救也。不如小决使道，不如吾闻而药之也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「小决使道」四字，是中国政治思想里最早的一条「疏导」原理。</div>
+  <div class="src"><b>史源</b>「我闻忠善以损怨，不闻作威以防怨。岂不遽止，然犹防川，大决所犯，伤人必多，吾不克救也。不如小决使道，不如吾闻而药之也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">36</span><h2>信可事也</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>然明听完。</p>
+    <p>一个来劝你封嘴的人，改了口。</p>
+    <p>他说：从今往后，才知道您值得事奉。</p>
+    <div class="dlg"><span class="who">然明</span><span class="say">「蔑也今而后知吾子之信可事也。小人实不才。若果行此，其郑国实赖之，岂唯二三臣？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>说服一个人，不必辩倒他；让他看见「这样做真行」。</div>
+  <div class="src"><b>史源</b>然明曰：「蔑也今而后知吾子之信可事也。小人实不才。若果行此，其郑国实赖之，岂唯二三臣？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">37</span><h2>吾不信也</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>孔子后来听说这件事。</p>
+    <p>他说：由此看来。</p>
+    <p>有人说子产不仁，我不信。</p>
+    <div class="dlg"><span class="who">仲尼</span><span class="say">「以是观之，人谓子产不仁，吾不信也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>整部《左传》里，孔子替子产说话，只此一处最重。</div>
+  <div class="src"><b>史源</b>仲尼闻是语也，曰：「以是观之，人谓子产不仁，吾不信也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">38</span><h2>少，未知可否</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子皮想让尹何去做邑宰。</p>
+    <p>子产说：年轻，不知行不行。</p>
+    <p>子皮说：他老实，我喜欢他，他不会背叛我。</p>
+    <div class="dlg"><span class="who">子皮</span><span class="say">「愿，吾爱之，不吾叛也。使夫往而学焉，夫亦愈知治矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>子皮的理由全是「爱」；子产要说的，是「爱」也会伤人。</div>
+  <div class="src"><b>史源</b>子皮欲使尹何为邑。子产曰：「少，未知可否？」子皮曰：「愿，吾爱之，不吾叛也。使夫往而学焉，夫亦愈知治矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">39</span><h2>未能操刀</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子产说不行。</p>
+    <p>爱一个人，是要让他得利。</p>
+    <p>不会拿刀就让他去割，先伤的是他。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「人之爱人，求利之也。今吾子爱人则以政，犹未能操刀而使割也，其伤实多。子之爱人，伤之而已，其谁敢求爱于子？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>第一个比喻：刀。爱之，适所以伤之。</div>
+  <div class="src"><b>史源</b>子产曰：「不可。人之爱人，求利之也。今吾子爱人则以政，犹未能操刀而使割也，其伤实多。子之爱人，伤之而已，其谁敢求爱于子？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">40</span><h2>美锦</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子产再说。</p>
+    <p>您有美锦，不会让人拿它学裁剪。</p>
+    <p>一座城，比锦缎贵重得多，怎么舍得让人练手？</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「子有美锦，不使人学制焉。大官、大邑，身之所庇也，而使学者制焉。其为美锦，不亦多乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>第二个比喻：锦。重的东西，不拿来练手。</div>
+  <div class="src"><b>史源</b>「子有美锦，不使人学制焉。大官、大邑，身之所庇也，而使学者制焉。其为美锦，不亦多乎？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">41</span><h2>学而后入政</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>第三个比喻：打猎。</p>
+    <p>射箭驾车熟练了，才能打到猎物。</p>
+    <p>连车都没登过，只怕车翻被压。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「侨闻学而后入政，未闻以政学者也。若果行此，必有所害。譬如田猎，射御贯则能获禽，若未尝登车射御，则败绩厌覆是惧，何暇思获？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>本年立论之句：学好了再上场；上场不是练习。</div>
+  <div class="src"><b>史源</b>「侨闻学而后入政，未闻以政学者也。若果行此，必有所害。譬如田猎，射御贯则能获禽，若未尝登车射御，则败绩厌覆是惧，何暇思获？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">42</span><h2>听子而行</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子皮听完，一拜到底。</p>
+    <p>他说：我是小人，只看眼前。</p>
+    <p>从今天起，连我家的事，也听你的。</p>
+    <div class="dlg"><span class="who">子皮</span><span class="say">「善哉！虎不敏。……自今，请虽吾家，听子而行。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把「家」也交出去；这一让，比让政更难。</div>
+  <div class="src"><b>史源</b>子皮曰：「善哉！虎不敏。吾闻君子务知大者远者，小人务知小者近者。我小人也。衣服附在吾身，我知而慎之。大官、大邑所以庇身也，我远而慢之。微子之言，吾不知也。他日我曰：『子为郑国，我为吾家，以庇焉，其可也。』今而后知不足。自今，请虽吾家，听子而行。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">43</span><h2>如其面焉</h2><span class="when">是年</span></div>
+  <div class="scene">
+    <p>子产答得很谦。</p>
+    <p>人心不同，就像人脸不同。</p>
+    <p>我不敢说您的脸跟我的脸一样；只是觉得危险，就说。</p>
+    <div class="dlg"><span class="who">子产</span><span class="say">「人心之不同，如其面焉。吾岂敢谓子面如吾面乎？抑心所谓危，亦以告也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「抑心所谓危」五字，是「忠」的定义：不是顺从，是直言其危。</div>
+  <div class="src"><b>史源</b>子产曰：「人心之不同，如其面焉。吾岂敢谓子面如吾面乎？抑心所谓危，亦以告也。」子皮以为忠，故委政焉。子产是以能为郑国。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">44</span><h2>令尹似君</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>卫侯在楚。</p>
+    <p>北宫文子看见令尹围的威仪。</p>
+    <p>他对卫侯说：令尹像国君了。</p>
+    <div class="dlg"><span class="who">北宫文子</span><span class="say">「令尹似君矣！将有他志，虽获其志，不能终也。《诗》云：靡不有初，鲜克有终。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是看他穿戴得像君，是看他把自己摆在君的位置。</div>
+  <div class="src"><b>史源</b>卫侯在楚，北宫文子见令尹围之威仪，言于卫侯曰：「令尹似君矣！将有他志，虽获其志，不能终也。《诗》云：『靡不有初，鲜克有终。』终之实难，令尹其将不免。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">45</span><h2>民无则焉</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>卫侯问他怎么知道。</p>
+    <p>北宫文子引《诗》：敬慎威仪，惟民之则。</p>
+    <p>令尹没有威仪，人民就没有标准。</p>
+    <div class="dlg"><span class="who">北宫文子</span><span class="say">「令尹无威仪，民无则焉。民所不则，以在民上，不可以终。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>位置一越，民就无所法则；无所法则的人，坐不稳。</div>
+  <div class="src"><b>史源</b>对曰：「《诗》云：『敬慎威仪，惟民之则。』令尹无威仪，民无则焉。民所不则，以在民上，不可以终。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">46</span><h2>威与仪</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>卫侯说：什么叫威仪？</p>
+    <p>北宫文子给出定义。</p>
+    <p>有威而可畏是威，有仪而可象是仪。</p>
+    <div class="dlg"><span class="who">北宫文子</span><span class="say">「有威而可畏谓之威，有仪而可象谓之仪。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「可象」二字是「仪」的命门：不能让人照着做的，不叫仪。</div>
+  <div class="src"><b>史源</b>对曰：「有威而可畏谓之威，有仪而可象谓之仪。君有君之威仪，其臣畏而爱之，则而象之，故能有其国家，令闻长世。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">47</span><h2>文王四事</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>引《卫诗》《周诗》《周书》《诗》为证。</p>
+    <p>纣囚文王七年，诸侯都跟着去坐牢。</p>
+    <p>伐崇再驾而降，蛮夷相继归服。</p>
+    <div class="dlg"><span class="who">北宫文子</span><span class="say">「纣囚文王七年，诸侯皆从之囚……文王伐崇，再驾而降为臣，蛮夷帅服，可谓畏之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>爱之、畏之、则之、象之：四件事，把「威仪」证完。</div>
+  <div class="src"><b>史源</b>「纣囚文王七年，诸侯皆从之囚。纣于是乎惧而归之，可谓爱之。文王伐崇，再驾而降为臣，蛮夷帅服，可谓畏之。文王之功，天下诵而歌舞之，可谓则之。文王之行，至今为法，可谓象之。有威仪也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">48</span><h2>九可</h2><span class="when">十二月</span></div>
+  <div class="scene">
+    <p>最后列九个「可」。</p>
+    <p>在位可畏，施舍可爱，进退可度，周旋可则。</p>
+    <p>容止可观，作事可法，德行可象，声气可乐。</p>
+    <div class="dlg"><span class="who">北宫文子</span><span class="say">「动作有文，言语有章，以临其下，谓之有威仪也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>九个「可」，是《左传》给「君子」画的一张像；末一句压在「话」上。</div>
+  <div class="src"><b>史源</b>「故君子在位可畏，施舍可爱，进退可度，周旋可则，容止可观，作事可法，德行可象，声气可乐，动作有文，言语有章，以临其下，谓之有威仪也。」</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春正月</em><span>穆叔断赵孟「其语偷」、孟孝伯「朝不及夕」；晋公室卑，「政在侈家」，韩宣子不能图诸侯</span></div><div class="tl-item"><em>春</em><span>公作楚宫，穆叔引《大誓》「民之所欲，天必从之」，断「必死是宫」</span></div><div class="tl-item"><em>夏五月</em><span>齐子尾使闾丘婴伐阳州，旋杀之以说鲁师；四子奔莒，出群公子</span></div><div class="tl-item"><em>六月</em><span>襄公薨于楚宫，叔仲带窃拱璧；子产相郑伯如晋，坏馆垣纳车马；士文伯让，子产以文公之馆对；赵文子「我实不德」，筑诸侯之馆；叔向「辞之不可以已」</span></div><div class="tl-item"><em>秋九月</em><span>子野卒，「毁也」；立公子裯，穆叔谏「不度」，不听；「三易衰」「犹有童心」</span></div><div class="tl-item"><em>冬十月</em><span>滕成公来会葬，「惰而多涕」，子服惠伯断其将死；癸酉葬襄公</span></div><div class="tl-item"><em>十一月</em><span>莒展舆因国人弑犁比公，「罪之在也」</span></div><div class="tl-item"><em>十二月</em><span>屈狐庸答赵武「季子不立」；北宫文子过郑赞「郑有礼」；论令尹围「威仪」</span></div><div class="tl-item"><em>是年</em><span>子产择能而使（知→谋→断→行）；乡校不毁「是吾师也」；止子皮用尹何「学而后入政」</span></div></div></div>
+<div class="after"><b>余波</b><p>本年之后，郑国进入「子产执政」的二十年：昭四年「作丘赋」，昭六年「铸刑书」，昭二十年卒，「郑人皆哭泣」。子皮（罕虎）昭十年卒，临终「授政子产」之让，为郑「七穆」相安之基。子大叔（游吉）继子产执政，昭二十五年「黄父之会」、定四年「召陵之会」皆主郑。然「三易衰」「犹有童心」之昭公，昭二十五年出奔，客死乾侯（昭三十二年），「不能终」之断验。北宫文子所断令尹围，昭元年弑郏敖自立为楚灵王，昭十三年自缢乾溪，「虽获其志，不能终」亦验。屈狐庸所断季札「虽有国不立」，季札终老于延陵。莒展舆立而齐人纳去疾（昭元年），展舆奔吴。晋「筑诸侯之馆」之后，平丘之会（昭十三）仍以「鲁不堪晋求」为因，霸政终不能复。</p></div>
+<div class="howto"><b>读法</b><ol><li>记五字：「是吾师也。」——谤言不是敌人，是老师。</li><li>记四字：「学而后入政。」——本事学好了再上场。</li><li>记三字：知、谋、断、行——四道工序，不越位。</li><li>记一句：「辞之不可以已也。」——话说得有理，比拳头有用。</li><li>想一想：有人说你的缺点，你是堵他的嘴，还是改自己？</li></ol></div>
+  <div class="foot">本书按：本年子产三事，一对外、一对内、一对上——坏馆垣以辞胜晋，不毁乡校以听得民，止子皮以学分职。三者同出一源：不以力胜，而以理胜。　润泽说 道可道之左传 · ZZ181</div>
+</div>
+</body>
+</html>
