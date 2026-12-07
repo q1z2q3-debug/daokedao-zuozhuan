@@ -43,7 +43,7 @@ def main():
     s = open(p, encoding="utf-8").read()
 
     # 1 ver
-    s, n1 = re.subn(r'ver="v0\.7\.\d+"', 'ver="%s"' % a.ver, s, count=1)
+    s, n1 = re.subn(r'ver="v?0\.7\.\d+"', 'ver="v%s"' % a.ver, s, count=1)
     assert n1 == 1, "ver 未替换"
 
     # 2 chars（连同括号内分卷说明一起换）
