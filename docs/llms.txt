@@ -4,7 +4,7 @@
 
 ## 怎么取（先读这四条再动手）
 
-1. 通读：读 `FULL.md`（约 4.8 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
+1. 通读：读 `FULL.md`（约 4.9 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。
 2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。
 
 3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；回链分两种：机读取文本走 raw（`md_raw`/`page_raw_html`/`fig_raw_svg`，纯文本、跨环境稳）；人要看图必须走 Pages（`story`/`fig`）——raw 的 html/svg 以 text/plain 返回，打开是源码不是画面。
@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ001.md … ZZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-zuozhuan/book.html
-- 版本：v0.7.33；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.7.34；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -240,7 +240,8 @@
 - ZZ180 襄公·襄公三十年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ180.md
 - ZZ181 襄公·襄公三十一年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ181.md
 
-### 昭公（2 章）
+### 昭公（3 章）
 
 - ZZ182 昭公·昭公元年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ182.md
-- ZZ183 昭公·昭公2年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ183.md
+- ZZ183 昭公·昭公二年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ183.md
+- ZZ184 昭公·昭公3年— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ184.md
