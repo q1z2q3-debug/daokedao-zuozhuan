@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">子能复之，我必能兴之</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">定公四年 · 一会一论一战一哭</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 会</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">十九国谋楚</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 论</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">尚德不尚年</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 哭</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">七日不入口</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">复与兴</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">伍员复楚：柏举五战，入郢</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">包胥兴楚：哭庭七日，秦师出</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">两誓相对：一友而志反</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">货之败</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">求货辞蔡</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">十九国不战</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">德之立</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">可覆视也</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">乃长卫侯</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">兼读：《诗·秦风·无衣》「与子同袍」；《孙子·军争》「半济而击」；《论语·季氏》「不患寡而患不均」。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">子能复之，我必能兴之。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">ZZ217 · 定公四年</text>
+</svg>
