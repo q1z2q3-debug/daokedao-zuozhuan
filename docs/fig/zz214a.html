@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 天之所坏，不可支也</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>天之所坏，不可支也</h1>
+    <div class="sub">丧至乾侯·定公即位·仲幾被执·子家子将逃·沟与谥两止</div>
+  </div>
+<div class="meta"><div><b>时</b><span>定公元年（前509）</span></div><div><b>地</b><span>鲁·乾侯·成周·狄泉</span></div><div><b>要</b><span>位与义·死与葬·去与留</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>魏子莅政</h2><span class="when">春王正月辛巳</span></div>
+  <div class="scene">
+    <p>魏舒合诸侯之大夫于狄泉，将城成周。</p>
+    <p>魏子莅政——代天子下令。</p>
+    <p>上年是「南面」，本年增「莅政」。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「元年春，王正月辛巳，晋魏舒合诸侯之大夫于狄泉，将以城成周。魏子莅政。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「莅」，则临其事；一「政」，则代天子。</div>
+  <div class="src"><b>史源</b>元年春，王正月辛巳，晋魏舒合诸侯之大夫于狄泉，将以城成周。魏子莅政。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>易位以令</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>卫彪傒：将建天子，而易位以令，非义也。</p>
+    <p>「大事奸义，必有大咎」。</p>
+    <p>「晋不失诸侯，魏子其不免乎」。</p>
+    <div class="dlg"><span class="who">卫彪傒</span><span class="say">「将建天子，而易位以令，非义也。大事奸义，必有大咎。晋不失诸侯，魏子其不免乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>上年说「干位」，本年说「易位」。</div>
+  <div class="src"><b>史源</b>卫彪傒曰：「将建天子，而易位以令，非义也。大事奸义，必有大咎。晋不失诸侯，魏子其不免乎！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>田于大陆</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>魏献子属役于韩简子及原寿过。</p>
+    <p>而田于大陆，焚焉。</p>
+    <p>还，卒于宁。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「是行也，魏献子属役于韩简子及原寿过，而田于大陆，焚焉。还，卒于宁。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一委一私，焚字见其纵。</div>
+  <div class="src"><b>史源</b>是行也，魏献子属役于韩简子及原寿过，而田于大陆，焚焉。还，卒于宁。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>去其柏椁</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>范献子去其柏椁。</p>
+    <p>以其未复命而田也。</p>
+    <p>罚之重，不在刑，在礼之降。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「范献子去其柏椁，以其未复命而田也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>未复命三字，是最细一罚。</div>
+  <div class="src"><b>史源</b>范献子去其柏椁，以其未复命而田也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>庚寅栽</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>孟懿子会城成周。</p>
+    <p>庚寅，栽。</p>
+    <p>宋仲幾不受功：滕、薛、郳，吾役也。</p>
+    <div class="dlg"><span class="who">宋仲幾</span><span class="say">「滕、薛、郳，吾役也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一不受功，役之分不定。</div>
+  <div class="src"><b>史源</b>孟懿子会城成周。庚寅，栽。宋仲幾不受功，曰：「滕、薛、郳，吾役也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>绝我于周</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>薛宰：宋为无道。</p>
+    <p>「绝我小国于周，以我适楚」。</p>
+    <p>「故我常从宋」。</p>
+    <div class="dlg"><span class="who">薛宰</span><span class="say">「宋为无道，绝我小国于周，以我适楚。故我常从宋。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一绝，则周不知其名。</div>
+  <div class="src"><b>史源</b>薛宰曰：「宋为无道，绝我小国于周，以我适楚。故我常从宋。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>各复旧职</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>晋文公践土之盟：凡我同盟，各复旧职。</p>
+    <p>「若从践土，若从宋，亦唯命」。</p>
+    <p>旧职二字，是争之法。</p>
+    <div class="dlg"><span class="who">薛宰</span><span class="say">「晋文公为践土之盟，曰：『凡我同盟，各复旧职。』若从践土，若从宋，亦唯命。」</span></div>
+    <div class="dlg"><span class="who">宋仲幾</span><span class="say">「践土固然。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一旧一复，役有所本。</div>
+  <div class="src"><b>史源</b>薛宰曰：「晋文公为践土之盟，曰：『凡我同盟，各复旧职。』若从践土，若从宋，亦唯命。」仲幾曰：「践土固然。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>夏车正汤左相</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>薛之皇祖奚仲，居薛为夏车正。</p>
+    <p>仲虺居薛，为汤左相。</p>
+    <p>「若复旧职，将承王官」。</p>
+    <div class="dlg"><span class="who">薛宰</span><span class="say">「薛之皇祖奚仲，居薛以为夏车正。奚仲迁于邳，仲虺居薛，以为汤左相。若复旧职，将承王官，何故以役诸侯？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>两官一据，役不可加。</div>
+  <div class="src"><b>史源</b>薛宰曰：「薛之皇祖奚仲，居薛以为夏车正。奚仲迁于邳，仲虺居薛，以为汤左相。若复旧职，将承王官，何故以役诸侯？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>三代各异物</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>仲幾：三代各异物，薛焉得有旧。</p>
+    <p>「为宋役，亦其职也」。</p>
+    <p>此语最便，亦最薄。</p>
+    <div class="dlg"><span class="who">宋仲幾</span><span class="say">「三代各异物，薛焉得有旧？为宋役，亦其职也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一异，则旧不存。</div>
+  <div class="src"><b>史源</b>仲幾曰：「三代各异物，薛焉得有旧？为宋役，亦其职也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>视诸故府</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>士弥牟：晋之从政者新。</p>
+    <p>「子姑受功」。</p>
+    <p>「归，吾视诸故府」。</p>
+    <div class="dlg"><span class="who">士弥牟</span><span class="say">「晋之从政者新，子姑受功。归，吾视诸故府。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>故府二字，是争之正途。</div>
+  <div class="src"><b>史源</b>士弥牟曰：「晋之从政者新，子姑受功。归，吾视诸故府。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>鬼神其忘诸乎</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>仲幾：纵子忘之。</p>
+    <p>「山川鬼神其忘诸乎」。</p>
+    <p>士伯怒：薛征于人，宋征于鬼。</p>
+    <div class="dlg"><span class="who">宋仲幾</span><span class="say">「纵子忘之，山川鬼神其忘诸乎？」</span></div>
+    <div class="dlg"><span class="who">士弥牟</span><span class="say">「薛征于人，宋征于鬼，宋罪大矣。且己无辞而抑我以神，诬我也。启宠纳侮，其此之谓矣。必以仲幾为戮。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>托于神，则辩已穷。</div>
+  <div class="src"><b>史源</b>仲幾曰：「纵子忘之，山川鬼神其忘诸乎？」士伯怒，谓韩简子曰：「薛征于人，宋征于鬼，宋罪大矣。且己无辞而抑我以神，诬我也。启宠纳侮，其此之谓矣。必以仲幾为戮。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>归诸京师</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>乃执仲幾以归。</p>
+    <p>三月，归诸京师。</p>
+    <p>杀不在晋，法在王。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「乃执仲幾以归。三月，归诸京师。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一归，见执之礼在所处。</div>
+  <div class="src"><b>史源</b>乃执仲幾以归。三月，归诸京师。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>三旬而毕</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>城三旬而毕。</p>
+    <p>乃归诸侯之戍。</p>
+    <p>上年九事之精，本年见其效。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「城三旬而毕，乃归诸侯之戍。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三旬，是役之速。</div>
+  <div class="src"><b>史源</b>城三旬而毕，乃归诸侯之戍。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>天之所坏</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>齐高张后，不从诸侯。</p>
+    <p>女叔宽：苌叔违天，高子违人。</p>
+    <p>「天之所坏，不可支也；众之所为，不可奸也」。</p>
+    <div class="dlg"><span class="who">女叔宽</span><span class="say">「周苌弘、齐高张皆将不免。苌叔违天，高子违人。天之所坏，不可支也。众之所为，不可奸也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「天」一「众」，两不可抗。</div>
+  <div class="src"><b>史源</b>齐高张后，不从诸侯。晋女叔宽曰：「周苌弘、齐高张皆将不免。苌叔违天，高子违人。天之所坏，不可支也。众之所为，不可奸也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>逆公之丧</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>叔孙成子逆公之丧于乾侯。</p>
+    <p>季孙：子家子亟言于我，未尝不中吾志。</p>
+    <p>「子必止之，且听命焉」。</p>
+    <div class="dlg"><span class="who">季孙意如</span><span class="say">「子家子亟言于我，未尝不中吾志也。吾欲与之从政，子必止之，且听命焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一中，则敌为师；一听命，则政可让。</div>
+  <div class="src"><b>史源</b>夏，叔孙成子逆公之丧于乾侯。季孙曰：「子家子亟言于我，未尝不中吾志也。吾欲与之从政，子必止之，且听命焉。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>易几而哭</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>子家子不见叔孙。</p>
+    <p>易几而哭。</p>
+    <p>一易，则不见而不失礼。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「子家子不见叔孙，易几而哭。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>易几二字，是最微一拒。</div>
+  <div class="src"><b>史源</b>子家子不见叔孙，易几而哭。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>君不命而薨</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>叔孙请见，子家子辞。</p>
+    <p>「羁未得见，而从君以出」。</p>
+    <p>「君不命而薨，羁不敢见」。</p>
+    <div class="dlg"><span class="who">子家子</span><span class="say">「羁未得见，而从君以出。君不命而薨，羁不敢见。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不命二字，是辞之根。</div>
+  <div class="src"><b>史源</b>叔孙请见子家子，子家子辞，曰：「羁未得见，而从君以出。君不命而薨，羁不敢见。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>公子宋主社稷</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>叔孙使告：公衍、公为实使群臣不得事君。</p>
+    <p>「若公子宋主社稷，则群臣之愿也」。</p>
+    <p>「子家氏未有后，季孙愿与子从政」。</p>
+    <div class="dlg"><span class="who">叔孙成子</span><span class="say">「公衍、公为实使群臣不得事君。若公子宋主社稷，则群臣之愿也。凡从君出而可以入者，将唯子是听。子家氏未有后，季孙愿与子从政，此皆季孙之愿也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>唯子是听，是最至之诱。</div>
+  <div class="src"><b>史源</b>叔孙使告之曰：「公衍、公为实使群臣不得事君。若公子宋主社稷，则群臣之愿也。凡从君出而可以入者，将唯子是听。子家氏未有后，季孙愿与子从政，此皆季孙之愿也，使不敢以告。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>守龟在</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>若立君，则有卿士、大夫与守龟在。</p>
+    <p>「羁弗敢知」。</p>
+    <p>一龟，则君不以私立。</p>
+    <div class="dlg"><span class="who">子家子</span><span class="say">「若立君，则有卿士、大夫与守龟在，羁弗敢知。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>弗敢知三字，是立君之法。</div>
+  <div class="src"><b>史源</b>对曰：「若立君，则有卿士、大夫与守龟在，羁弗敢知。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>貌出寇出</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>貌而出者，入可也。</p>
+    <p>寇而出者，行可也。</p>
+    <p>一入一行，把从亡之众分两类。</p>
+    <div class="dlg"><span class="who">子家子</span><span class="say">「若从君者，则貌而出者，入可也。寇而出者，行可也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>貌与寇两分，归有所别。</div>
+  <div class="src"><b>史源</b>若从君者，则貌而出者，入可也。寇而出者，行可也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>羁将逃也</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>君知其出也，而未知其入也。</p>
+    <p>「羁将逃也」。</p>
+    <p>非貌非寇，自置两类之外。</p>
+    <div class="dlg"><span class="who">子家子</span><span class="say">「若羁也，则君知其出也，而未知其入也，羁将逃也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>逃则不食季孙之政，亦不食定公之位。</div>
+  <div class="src"><b>史源</b>若羁也，则君知其出也，而未知其入也，羁将逃也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>公子宋先入</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>丧及坏隤。</p>
+    <p>公子宋先入。</p>
+    <p>从公者皆自坏隤反。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「丧及坏隤，公子宋先入，从公者皆自坏隤反。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一先入，位定；一反，从亡者散。</div>
+  <div class="src"><b>史源</b>丧及坏隤，公子宋先入，从公者皆自坏隤反。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>公即位</h2><span class="when">六月癸亥·戊辰</span></div>
+  <div class="scene">
+    <p>癸亥，公之丧至自乾侯。</p>
+    <p>戊辰，公即位。</p>
+    <p>六日之间，丧与位相接。</p>
+    <div class="dlg"><span class="who">《经》</span><span class="say">「夏六月癸亥，公之丧至自乾侯。戊辰，公即位。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>至与即，见定公之始。</div>
+  <div class="src"><b>史源</b>六月癸亥，公之丧至自乾侯。戊辰，公即位。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>将沟焉</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>季孙使役如阚公氏，将沟焉。</p>
+    <p>一沟，则死亦见其绝。</p>
+    <p>荣驾鹅：生不能事，死又离之，以自旌也。</p>
+    <div class="dlg"><span class="who">荣驾鹅</span><span class="say">「生不能事，死又离之，以自旌也。纵子忍之，后必或耻之。」</span></div>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「乃止。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一沟，隔的不是昭公，是季孙。</div>
+  <div class="src"><b>史源</b>季孙使役如阚公氏，将沟焉。荣驾鹅曰：「生不能事，死又离之，以自旌也。纵子忍之，后必或耻之。」乃止。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>欲为君谥</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>季孙：吾欲为君谥，使子孙知之。</p>
+    <p>荣驾鹅：生弗能事，死又恶之。</p>
+    <p>「以自信也，将焉用之」。</p>
+    <div class="dlg"><span class="who">季孙意如</span><span class="say">「吾欲为君谥，使子孙知之。」</span></div>
+    <div class="dlg"><span class="who">荣驾鹅</span><span class="say">「生弗能事，死又恶之，以自信也，将焉用之？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>两言两止，礼守在人之争。</div>
+  <div class="src"><b>史源</b>季孙问于荣驾鹅曰：「吾欲为君谥，使子孙知之。」对曰：「生弗能事，死又恶之，以自信也，将焉用之？」乃止。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>墓道南</h2><span class="when">秋七月癸巳</span></div>
+  <div class="scene">
+    <p>葬昭公于墓道南。</p>
+    <p>先君墓地之外。</p>
+    <p>孔子为司寇，沟而合诸墓。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「秋七月癸巳，葬昭公于墓道南。孔子之为司寇也，沟而合诸墓。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一贬一正，见礼可复。</div>
+  <div class="src"><b>史源</b>秋七月癸巳，葬昭公于墓道南。孔子之为司寇也，沟而合诸墓。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>立炀宫</h2><span class="when">九月</span></div>
+  <div class="scene">
+    <p>昭公出故，季平子祷于炀公。</p>
+    <p>九月，立炀宫。</p>
+    <p>祷而立即私入于国。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「昭公出故，季平子祷于炀公。九月，立炀宫。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一宫，则私祷有所。</div>
+  <div class="src"><b>史源</b>昭公出故，季平子祷于炀公。九月，立炀宫。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>巩简公弃其子弟</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>周巩简公弃其子弟。</p>
+    <p>而好用远人。</p>
+    <p>弃亲用远，本先摇。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「周巩简公弃其子弟，而好用远人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一弃一用，是最简一戒。</div>
+  <div class="src"><b>史源</b>周巩简公弃其子弟，而好用远人。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春王正月辛巳</em><span>魏舒合诸侯大夫于狄泉，将城成周；「魏子莅政」</span></div><div class="tl-item"><em></em><span>卫彪傒「易位以令」「大事奸义，必有大咎」</span></div><div class="tl-item"><em></em><span>魏舒属役于韩简子、原寿过；田于大陆，焚；卒于宁</span></div><div class="tl-item"><em></em><span>范献子去其柏椁，「未复命而田」</span></div><div class="tl-item"><em></em><span>孟懿子会城；庚寅栽；仲幾「不受功」</span></div><div class="tl-item"><em></em><span>薛宰「绝我于周」「各复旧职」；「夏车正」「汤左相」</span></div><div class="tl-item"><em></em><span>士弥牟「视诸故府」；仲幾「鬼神其忘诸乎」</span></div><div class="tl-item"><em></em><span>士伯怒「薛征于人，宋征于鬼」；执仲幾</span></div><div class="tl-item"><em>三月</em><span>仲幾归诸京师</span></div><div class="tl-item"><em></em><span>城三旬而毕，归诸侯之戍</span></div><div class="tl-item"><em></em><span>齐高张后至；女叔宽「天之所坏，不可支也」</span></div><div class="tl-item"><em>夏</em><span>叔孙成子逆公之丧于乾侯；季孙「必止之」</span></div><div class="tl-item"><em></em><span>子家子不见、易几而哭、辞「君不命而薨」</span></div><div class="tl-item"><em></em><span>叔孙告「公子宋主社稷」「唯子是听」</span></div><div class="tl-item"><em></em><span>子家子「守龟在」「貌出寇出」「羁将逃也」</span></div><div class="tl-item"><em></em><span>丧及坏隤；公子宋先入；从者皆反</span></div><div class="tl-item"><em>六月癸亥</em><span>公之丧至自乾侯</span></div><div class="tl-item"><em>戊辰</em><span>公即位</span></div><div class="tl-item"><em></em><span>季孙「将沟焉」；荣驾鹅谏；乃止</span></div><div class="tl-item"><em></em><span>季孙「欲为君谥」；荣驾鹅再谏；乃止</span></div><div class="tl-item"><em>秋七月癸巳</em><span>葬昭公于墓道南；孔子后「沟而合诸墓」</span></div><div class="tl-item"><em>九月</em><span>立炀宫</span></div><div class="tl-item"><em>冬十月</em><span>陨霜杀菽</span></div><div class="tl-item"><em></em><span>周巩简公弃其子弟，好用远人</span></div></div></div>
+<div class="after"><b>余波</b><p>['定公在位十五年，「政在季氏」如故；季孙意如定五年卒，季氏世执鲁政。', '子家子「将逃」之后，不见于《左》；鲁之「从亡」者自此散尽。', '昭公之葬，「墓道南」之贬至孔子为司寇而正；一「沟」之隔，终以一「沟」合之。', '仲幾「归诸京师」后，定元年终被杀于王城；「宋征于鬼」之罪，终以「王法」处之。', '女叔宽「苌叔违天」之断，哀三年苌弘被杀于周；一「言」跨四十七年。', '魏舒「莅政」而「卒于宁」，晋之「政」移于范、赵、韩、魏之「争」；定十三年「晋阳之役」始。', '「立炀宫」之后，鲁之「私祷」入于国；定、哀之世，季氏之「庙」与「宫」并见。']</p></div>
+<div class="howto"><b>读法</b><ol><li>本年宜「三读」：一读「位」（魏舒莅政、仲幾争役、子家子避位、季孙动昭公之位），二读「葬」（沟、谥两止、墓道南、合诸墓），三读「断」（女叔宽之「不可支」「不可奸」）。三读之中，「断」为全卷之始。</li><li>「未复命而田」五字，须与上年「魏子南面」对读：一「南面」，一「去柏椁」；一「僭」，一「贬」——一「位」之「两端」。</li><li>「薛征于人，宋征于鬼」八字体一「辩」之「法」；读时与「视诸故府」合看：一「证」，一「压」，胜负在「据」。</li><li>「貌而出者，入可也」两句，是《左》写「归」之「最」分明者；一「貌」一「寇」，把「从亡」之「众」分出「两类」。</li><li>「羁将逃也」四字须与「守龟在」「弗敢知」连读：一「不敢知」，则「不」与「立君」；一「逃」，则「不」与「从政」。</li><li>「易几而哭」四字最妙：一「易」，则「不见」；一「几」，则「礼」不「废」；《左》写「拒」之「微」，无过此者。</li><li>荣驾鹅两「乃止」，宜与前「季孙愿与子从政」对读：一「诱」一「谏」，一「权」一「礼」，季孙两「止」，见「礼」尚可争。</li><li>「沟」字两见（季孙「将沟」、孔子「沟而合诸墓」），宜作一篇之「眼」：一「隔」一「合」，同一「器」，两「心」。</li><li>「陨霜杀菽」与「巩简公弃其子弟」并置年末，宜合看：一「天」警，一「人」警；一「食」，一「亲」。</li></ol></div>
+  <div class="foot">本格为《左传》定公元年，定卷第一格（ZZ214），母本 44KB，故事图 26 幕。断语取晋女叔宽「天之所坏，不可支也；众之所为，不可奸也」。本年以「位」为骨：魏舒以「莅政」越位而死，仲幾以「旧职」争役而被执，子家子以「弗敢知」避位而逃，季孙以「沟」「谥」两动昭公之位而两被止；末以孔子「沟而合诸墓」正之。</div>
+</div>
+</body>
+</html>
