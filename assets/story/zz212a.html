@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 微而显，婉而辨</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>微而显，婉而辨</h1>
+    <div class="sub">适历伏对·乾侯之誓·子家子两策·黑肱书名·史墨占六年</div>
+  </div>
+<div class="meta"><div><b>时</b><span>昭公三十一年（前511）</span></div><div><b>地</b><span>鲁·晋·楚·吴·邾</span></div><div><b>要</b><span>名不可不慎·忍与不忍</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>不能外内</h2><span class="when">春王正月</span></div>
+  <div class="scene">
+    <p>《经》：公在乾侯。</p>
+    <p>《传》：言不能外内也。</p>
+    <p>外不容于齐晋，内不容于季氏。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「三十一年春，王正月，公在乾侯，言不能外内也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>寄之困，不在无地，在无所容。</div>
+  <div class="src"><b>史源</b>三十一年春，王正月，公在乾侯，言不能外内也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>将以师纳公</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>晋侯将以师纳公。</p>
+    <p>范献子：召季孙而不来，则信不臣矣。</p>
+    <p>「然后伐之，若何」。</p>
+    <div class="dlg"><span class="who">范献子</span><span class="say">「若召季孙而不来，则信不臣矣，然后伐之，若何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把纳公转为试臣。</div>
+  <div class="src"><b>史源</b>晋侯将以师纳公。范献子曰：「若召季孙而不来，则信不臣矣，然后伐之，若何？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>我受其无咎</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>晋人召季孙。</p>
+    <p>献子使私焉。</p>
+    <p>「子必来，我受其无咎」。</p>
+    <div class="dlg"><span class="who">范献子</span><span class="say">「子必来，我受其无咎。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>召在公，保在私。</div>
+  <div class="src"><b>史源</b>晋人召季孙，献子使私焉，曰：「子必来，我受其无咎。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>何故出君</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>季孙意如会晋荀跞于适历。</p>
+    <p>荀跞：何故出君？</p>
+    <p>「有君不事，周有常刑」。</p>
+    <div class="dlg"><span class="who">荀跞</span><span class="say">「寡君使跞谓吾子，何故出君？有君不事，周有常刑，子其图之！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>出君二字，是诘之的。</div>
+  <div class="src"><b>史源</b>季孙意如会晋荀跞于适历。荀跞曰：「寡君使跞谓吾子，何故出君？有君不事，周有常刑，子其图之！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>练冠跣行</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>季孙练冠麻衣跣行。</p>
+    <p>伏而对曰：事君，臣之所不得也。</p>
+    <p>「敢逃刑命」。</p>
+    <div class="dlg"><span class="who">季孙意如</span><span class="say">「事君，臣之所不得也，敢逃刑命？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一跣，见罪之自处。</div>
+  <div class="src"><b>史源</b>季孙练冠麻衣跣行，伏而对曰：「事君，臣之所不得也，敢逃刑命？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>请囚于费</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>君若以臣为有罪，请囚于费。</p>
+    <p>「以待君之察也，亦唯君」。</p>
+    <p>「若弗杀弗亡，君之惠也」。</p>
+    <div class="dlg"><span class="who">季孙意如</span><span class="say">「君若以臣为有罪，请囚于费，以待君之察也，亦唯君。若以先臣之故，不绝季氏，而赐之死。若弗杀弗亡，君之惠也，死且不朽。若得从君而归，则固臣之愿也，敢有异心？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一段请，把死与生并陈。</div>
+  <div class="src"><b>史源</b>季孙曰：「君若以臣为有罪，请囚于费，以待君之察也，亦唯君。若以先臣之故，不绝季氏，而赐之死。若弗杀弗亡，君之惠也，死且不朽。若得从君而归，则固臣之愿也，敢有异心？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>一惭之不忍</h2><span class="when">夏四月</span></div>
+  <div class="scene">
+    <p>季孙从知伯如乾侯。</p>
+    <p>子家子：君与之归。</p>
+    <p>「一惭之不忍，而终身惭乎」。</p>
+    <div class="dlg"><span class="who">子家子</span><span class="say">「君与之归，一惭之不忍，而终身惭乎？」</span></div>
+    <div class="dlg"><span class="who">鲁昭公</span><span class="say">「诺。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一时之惭，可换终身之安。</div>
+  <div class="src"><b>史源</b>夏四月，季孙从知伯如乾侯。子家子曰：「君与之归，一惭之不忍，而终身惭乎？」公曰：「诺。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>在一言矣</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>众曰：在一言矣。</p>
+    <p>「君必逐之」。</p>
+    <p>一言可逐人，不能归国。</p>
+    <div class="dlg"><span class="who">众</span><span class="say">「在一言矣，君必逐之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>众之误，在只算一言。</div>
+  <div class="src"><b>史源</b>众曰：「在一言矣，君必逐之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>君其入也</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>荀跞以晋侯之命唁公。</p>
+    <p>「以君命讨于意如」。</p>
+    <p>「意如不敢逃死，君其入也」。</p>
+    <div class="dlg"><span class="who">荀跞</span><span class="say">「寡君使跞以君命讨于意如，意如不敢逃死，君其入也！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四字是纳公之机。</div>
+  <div class="src"><b>史源</b>荀跞以晋侯之命唁公，且曰：「寡君使跞以君命讨于意如，意如不敢逃死，君其入也！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>有如河</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>公：将使归粪除宗祧以事君。</p>
+    <p>「则不能见夫人」。</p>
+    <p>「己所能见夫人者，有如河」。</p>
+    <div class="dlg"><span class="who">鲁昭公</span><span class="say">「君惠顾先君之好，施及亡人，将使归粪除宗祧以事君，则不能见夫人。己所能见夫人者，有如河！」</span></div>
+    <div class="dlg"><span class="who">荀跞</span><span class="say">「寡君其罪之恐，敢与知鲁国之难？臣请复于寡君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一誓，可断一国之局。</div>
+  <div class="src"><b>史源</b>公曰：「君惠顾先君之好，施及亡人，将使归粪除宗祧以事君，则不能见夫人。己所能见夫人者，有如河！」荀跞掩耳而走，曰：「寡君其罪之恐，敢与知鲁国之难？臣请复于寡君。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>掩耳而走</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>荀跞掩耳而走。</p>
+    <p>退而谓季孙：君怒未怠。</p>
+    <p>「子姑归祭」。</p>
+    <div class="dlg"><span class="who">荀跞</span><span class="say">「君怒未怠，子姑归祭。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>归祭则国之权已移。</div>
+  <div class="src"><b>史源</b>荀跞退而谓季孙：「君怒未怠，子姑归祭。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>一乘入鲁师</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>子家子：君以一乘入于鲁师。</p>
+    <p>「季孙必与君归」。</p>
+    <p>公欲从之，众从者胁公。</p>
+    <div class="dlg"><span class="who">子家子</span><span class="say">「君以一乘入于鲁师，季孙必与君归。」</span></div>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「公欲从之，众从者胁公，不得归。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>破局之策，常在最险一着。</div>
+  <div class="src"><b>史源</b>子家子曰：「君以一乘入于鲁师，季孙必与君归。」公欲从之，众从者胁公，不得归。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>同盟故书</h2><span class="when">夏四月丁巳</span></div>
+  <div class="scene">
+    <p>薛伯穀卒。</p>
+    <p>同盟，故书。</p>
+    <p>一卒一葬，礼之常。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「薛伯穀卒，同盟，故书。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一书，见同盟之义。</div>
+  <div class="src"><b>史源</b>薛伯穀卒，同盟，故书。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>始用子胥之谋</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>吴人侵楚，伐夷，侵潜、六。</p>
+    <p>沈尹戌救潜，吴师还；迁潜于南冈。</p>
+    <p>吴师围弦，及豫章，吴师还。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「秋，吴人侵楚，伐夷，侵潜、六。楚沈尹戌帅师救潜，吴师还。楚师迁潜于南冈而还。吴师围弦。左司马戌、右司马稽帅师救弦，及豫章。吴师还。始用子胥之谋也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>来则扰，去则还，不求战。</div>
+  <div class="src"><b>史源</b>秋，吴人侵楚，伐夷，侵潜、六。楚沈尹戌帅师救潜，吴师还。楚师迁潜于南冈而还。吴师围弦。左司马戌、右司马稽帅师救弦，及豫章。吴师还。始用子胥之谋也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>贱而书名</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>邾黑肱以滥来奔。</p>
+    <p>贱而书名，重地故也。</p>
+    <p>君子：名之不可不慎也如是。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「名之不可不慎也如是。夫有所有名，而不如其已。以地叛，虽贱，必书地，以名其人，终为不义，弗可灭已。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>名可以为累。</div>
+  <div class="src"><b>史源</b>冬，邾黑肱以滥来奔，贱而书名，重地故也。君子曰：「名之不可不慎也如是。夫有所有名，而不如其已。以地叛，虽贱，必书地，以名其人，终为不义，弗可灭已。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>求名与欲盖</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>动则思礼，行则思义。</p>
+    <p>「不为利回，不为义疚」。</p>
+    <p>求名不得，欲盖名章。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「是故君子动则思礼，行则思义，不为利回，不为义疚。或求名而不得，或欲盖而名章，惩不义也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>名之权不在求者，在记者。</div>
+  <div class="src"><b>史源</b>君子曰：「是故君子动则思礼，行则思义，不为利回，不为义疚。或求名而不得，或欲盖而名章，惩不义也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>齐豹书盗</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>齐豹为卫司寇，守嗣大夫。</p>
+    <p>「作而不义，其书为盗」。</p>
+    <p>三叛人名，贱而必书。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「齐豹为卫司寇，守嗣大夫，作而不义，其书为『盗』。邾庶其、莒牟夷、邾黑肱以土地出，求食而已，不求其名，贱而必书。此二物者，所以惩肆而去贪也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>惩肆去贪，正名之效。</div>
+  <div class="src"><b>史源</b>君子曰：「齐豹为卫司寇，守嗣大夫，作而不义，其书为『盗』。邾庶其、莒牟夷、邾黑肱以土地出，求食而已，不求其名，贱而必书。此二物者，所以惩肆而去贪也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>微而显婉而辨</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>《春秋》书齐豹曰盗，三叛人名。</p>
+    <p>「惩不义，数恶无礼，其善志也」。</p>
+    <p>「微而显，婉而辨」。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「是以《春秋》书齐豹曰『盗』，三叛人名，以惩不义，数恶无礼，其善志也。故曰，《春秋》之称微而显，婉而辨。上之人能使昭明，善人劝焉，淫人惧焉，是以君子贵之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>史之贵，不在记事，在动人。</div>
+  <div class="src"><b>史源</b>君子曰：「是以《春秋》书齐豹曰『盗』，三叛人名，以惩不义，数恶无礼，其善志也。故曰，《春秋》之称微而显，婉而辨。上之人能使昭明，善人劝焉，淫人惧焉，是以君子贵之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>六年入郢</h2><span class="when">十有二月辛亥朔</span></div>
+  <div class="scene">
+    <p>日有食之。</p>
+    <p>赵简子梦童子臝而转以歌。</p>
+    <p>旦占诸史墨。</p>
+    <div class="dlg"><span class="who">赵简子</span><span class="say">「吾梦如是，今而日食，何也？」</span></div>
+    <div class="dlg"><span class="who">史墨</span><span class="say">「六年及此月也，吴其入郢乎！终亦弗克。入郢，必以庚辰。日月在辰尾，庚午之日，日始有谪。火胜金，故弗克。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一占，把未来写入今年。</div>
+  <div class="src"><b>史源</b>十有二月辛亥朔，日有食之。是夜也，赵简子梦童子臝而转以歌。旦占诸史墨，曰：「吾梦如是，今而日食，何也？」对曰：「六年及此月也，吴其入郢乎！终亦弗克。入郢，必以庚辰。日月在辰尾，庚午之日，日始有谪。火胜金，故弗克。」</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春王正月</em><span>公在乾侯；《传》「言不能外内也」</span></div><div class="tl-item"><em></em><span>晋侯将以师纳公；范献子「召季孙」之谋</span></div><div class="tl-item"><em></em><span>献子私许：「子必来，我受其无咎」</span></div><div class="tl-item"><em></em><span>会于适历；荀跞「何故出君」「周有常刑」</span></div><div class="tl-item"><em></em><span>季孙「练冠麻衣跣行」伏对；「请囚于费」</span></div><div class="tl-item"><em>夏四月丁巳</em><span>薛伯穀卒</span></div><div class="tl-item"><em>夏四月</em><span>季孙从知伯如乾侯；子家子「一惭之不忍」</span></div><div class="tl-item"><em></em><span>众「在一言矣」；荀跞唁公「君其入也」</span></div><div class="tl-item"><em></em><span>公誓「不能见夫人」「有如河」</span></div><div class="tl-item"><em></em><span>荀跞掩耳而走；谓季孙「子姑归祭」</span></div><div class="tl-item"><em></em><span>子家子「一乘入鲁师」；众胁公，不得归</span></div><div class="tl-item"><em>秋</em><span>吴侵楚，伐夷，侵潜、六；迁潜于南冈</span></div><div class="tl-item"><em></em><span>吴围弦，及豫章，吴师还；「始用子胥之谋」</span></div><div class="tl-item"><em>冬</em><span>邾黑肱以滥来奔；贱而书名</span></div><div class="tl-item"><em></em><span>君子论名；齐豹书「盗」；三叛人名</span></div><div class="tl-item"><em></em><span>「微而显，婉而辨」；「善劝淫惧」</span></div><div class="tl-item"><em>十有二月辛亥朔</em><span>日食；赵简子梦；史墨占「六年入郢」</span></div></div></div>
+<div class="after"><b>余波</b><p>['定四年「庚辰」，「吴入郢」，史墨之言验；「终亦弗克」者，「吴」终「不能」有「楚」，哀元年「夫差」之「亡」应之。', '昭公「不得归」，三十二年「薨于乾侯」；《经》书「公薨于乾侯」，一「在外」之「终」，终以「乾侯」为「地」。', '「子姑归祭」之后，季孙摄鲁政；定公即位，季氏世执其政。', '黑肱「书名」之例，与昭二十年「齐豹为盗」并称，《春秋》「书名」「书盗」之「法」，为此「二」端。', '「始用子胥之谋」之后，定四年「柏举」，哀元年「夫差」，吴之「兴」不过「四十年」——「其终不远」之「言」，正为此「发」。', '赵简子「梦童子」之「占」，为《左》书「梦」之「最「奇」」者；史墨之名，三十二年复「见」。']</p></div>
+<div class="howto"><b>读法</b><ol><li>本年宜「两读」：前读「归」（季孙伏对、昭公誓河），后读「名」（黑肱书名、君子论笔）。一「归」不成，一「名」乃立。</li><li>「一惭之不忍，而终身惭乎」十字，须与「誓有如河」对读：一「理」，一「情」，两「失」并存，最见「两难」。</li><li>「练冠麻衣跣行」六字，是《左》写「自贬」之「极」；读时与「请囚于费」合看，见「卑」之「策」。</li><li>「掩耳而走」四字最妙：一「掩耳」，见誓之烈；一「走」，见使之退；一「走」字，胜过百言。</li><li>君子论名一段，是《左》「论文法」之「要」：『微而显，婉而辨』八字，可作全《左》之「读法」。</li><li>「求名而不得，欲盖而名章」两反，宜与《论语》「必也正名」并看：一「史」，一「政」，皆「名」之「用」。</li><li>史墨占梦一段，须与定四年「入郢」对照：一「六年」，一「庚辰」，见《左》「预言」之「法」。</li></ol></div>
+  <div class="foot">本格为《左传》昭公三十一年，昭卷第三十六格（ZZ212），母本 42KB，故事图 19 幕。断语取君子「《春秋》之称微而显，婉而辨」。本年前半「归」不成，后半「名」乃立；至史墨占「六年入郢」，为定四年之伏。</div>
+</div>
+</body>
+</html>
