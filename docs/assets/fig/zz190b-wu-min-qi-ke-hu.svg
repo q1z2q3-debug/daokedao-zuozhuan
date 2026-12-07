@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">无囿犹可，无民其可乎</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">「其以剿民也。」</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一·辞</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">四土之辞，何迩封之有。</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二·本</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">裂冠毁冕，拔本塞原。</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三·民</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">速成则剿民。</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">三条本</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">詹桓伯——木水之有本原。</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">叔向——翼戴天子而加之以共。</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">屠蒯——股肱或亏，何痛如之。</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">叔孙昭子——无民其可乎。</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">可</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">无囿</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">少一游观</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">不可</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">无民</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">失其本</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">本年另有：迁许三次授田、陈灾裨灶「五年复封」、三杯酒之谏而君彻酒、孟僖子殷聘合礼。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">无囿犹可，无民其可乎。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">昭九</text>
+</svg>
