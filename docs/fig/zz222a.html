@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 用其道，不弃其人</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>用其道，不弃其人</h1>
+    <div class="sub">邓析竹刑·阳虎归宝玉大弓·鲍文子五谏·锲轴葱灵两逃·夷仪让登·中牟龟焦·三禭亲推</div>
+  </div>
+<div class="meta"><div><b>时</b><span>定公九年（前501）</span></div><div><b>地</b><span>阳关·西鄙·五氏·夷仪·中牟</span></div><div><b>要</b><span>道与人·仁与富·让与争·礼及于死</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>乐大心伪疾辞盟</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>宋公使乐大心盟于晋。</p>
+    <p>且逆乐祁之尸。</p>
+    <p>辞，伪有疾。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「宋公使乐大心盟于晋，且逆乐祁之尸。辞，伪有疾。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一伪疾，则辞为器。</div>
+  <div class="src"><b>史源</b>九年春，宋公使乐大心盟于晋，且逆乐祁之尸。辞，伪有疾。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>吾犹衰绖，而子击钟</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>乃使向巢如晋盟，且逆子梁之尸。</p>
+    <p>子明谓桐门右师出。</p>
+    <p>一衰绖一钟，丧与乐相对。</p>
+    <div class="dlg"><span class="who">子明</span><span class="say">「吾犹衰绖，而子击钟，何也？」</span></div>
+    <div class="dlg"><span class="who">右师</span><span class="say">「丧不在此故也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一此字，是尸不在。</div>
+  <div class="src"><b>史源</b>子明谓桐门右师出，曰：「吾犹衰绖，而子击钟，何也？」右师曰：「丧不在此故也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>己衰绖而生子，余何故舍钟</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>既而告人。</p>
+    <p>一既而，则前对为伪。</p>
+    <p>一告，则以人私报人责。</p>
+    <div class="dlg"><span class="who">右师</span><span class="say">「己衰绖而生子，余何故舍钟？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一报，则礼为怨之具。</div>
+  <div class="src"><b>史源</b>既而告人曰：「己衰绖而生子，余何故舍钟？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>乃逐桐门右师</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>子明闻之，怒，言于公。</p>
+    <p>右师将不利戴氏，不肯适晋，将作乱也。</p>
+    <p>不然无疾。</p>
+    <div class="dlg"><span class="who">子明</span><span class="say">「右师将不利戴氏，不肯适晋，将作乱也。不然无疾。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一伪者自受其伪。</div>
+  <div class="src"><b>史源</b>子明闻之，怒，言于公曰：「右师将不利戴氏，不肯适晋，将作乱也。不然无疾。」乃逐桐门右师。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>杀邓析，而用其竹刑</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>郑驷歂杀邓析。</p>
+    <p>而用其竹刑。</p>
+    <p>一杀一用，两事同句。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「郑驷歂杀邓析，而用其竹刑。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一杀一用，矛盾并立。</div>
+  <div class="src"><b>史源</b>郑驷歂杀邓析，而用其竹刑。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>子然于是不忠</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>君子谓。</p>
+    <p>苟有可以加于国家者，弃其邪可也。</p>
+    <p>一加字，是益。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「子然于是不忠。苟有可以加于国家者，弃其邪可也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一评而忠为准。</div>
+  <div class="src"><b>史源</b>君子谓：「子然于是不忠。苟有可以加于国家者，弃其邪可也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>用其道，不弃其人</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>《静女》之三章，取彤管焉。</p>
+    <p>《竿旄》何以告之，取其忠也。</p>
+    <p>一物一心，皆取其一。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「故用其道，不弃其人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一道一人，如车两轮。</div>
+  <div class="src"><b>史源</b>故用其道，不弃其人。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>思其人犹爱其树</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>《诗》云：蔽芾甘棠，勿翦勿伐，召伯所茇。</p>
+    <p>思其人犹爱其树。</p>
+    <p>况用其道而不恤其人乎。</p>
+    <div class="dlg"><span class="who">君子</span><span class="say">「思其人犹爱其树，况用其道而不恤其人乎？子然无以劝能矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一劝字，是劝其能者。</div>
+  <div class="src"><b>史源</b>《诗》云：「蔽芾甘棠，勿翦勿伐，召伯所茇。」思其人犹爱其树，况用其道而不恤其人乎？子然无以劝能矣。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>阳虎归宝玉、大弓</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>阳虎归宝玉、大弓。</p>
+    <p>书曰得，器用也。</p>
+    <p>一归而书得，以鲁受为主。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「凡获器用曰得，得用焉曰获。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一得一获，两字两义。</div>
+  <div class="src"><b>史源</b>夏，阳虎归宝玉、大弓。书曰「得」，器用也。凡获器用曰得，得用焉曰获。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>伐阳关，焚莱门</h2><span class="when">六月</span></div>
+  <div class="scene">
+    <p>伐阳关。</p>
+    <p>阳虎使焚莱门。</p>
+    <p>师惊，犯之而出。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「师惊，犯之而出，奔齐。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一焚为乱之幕，一惊则虎得出。</div>
+  <div class="src"><b>史源</b>六月，伐阳关。阳虎使焚莱门。师惊，犯之而出，奔齐。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>三加必取之</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>请师以伐鲁。</p>
+    <p>一借，则仇为术。</p>
+    <p>一必，则言为夸。</p>
+    <div class="dlg"><span class="who">阳虎</span><span class="say">「三加必取之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一必字，量鲁为物。</div>
+  <div class="src"><b>史源</b>请师以伐鲁，曰：「三加必取之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>鲁未可取也</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>齐侯将许之。</p>
+    <p>鲍文子谏曰：臣尝为隶于施氏。</p>
+    <p>一未字，是时之断。</p>
+    <div class="dlg"><span class="who">鲍文子</span><span class="say">「臣尝为隶于施氏矣，鲁未可取也。上下犹和，众庶犹睦，能事大国，而无天灾，若之何取之？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四者皆取之碍。</div>
+  <div class="src"><b>史源</b>鲍文子谏曰：「臣尝为隶于施氏矣，鲁未可取也。上下犹和，众庶犹睦，能事大国，而无天灾，若之何取之？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>阳虎欲勤齐师</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>齐师罢，大臣必多死亡。</p>
+    <p>己于是乎奋其诈谋。</p>
+    <p>一勤字，是劳。</p>
+    <div class="dlg"><span class="who">鲍文子</span><span class="say">「阳虎欲勤齐师也，齐师罢，大臣必多死亡，己于是乎奋其诈谋。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>请师之表，奋谋之里。</div>
+  <div class="src"><b>史源</b>阳虎欲勤齐师也，齐师罢，大臣必多死亡，己于是乎奋其诈谋。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>亲富不亲仁</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>虎有宠于季氏，而将杀季孙。</p>
+    <p>以不利鲁国，而求容焉。</p>
+    <p>一求容，则国为贽。</p>
+    <div class="dlg"><span class="who">鲍文子</span><span class="say">「夫阳虎有宠于季氏，而将杀季孙，以不利鲁国，而求容焉。亲富不亲仁，君焉用之？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>五字，断尽虎之一生。</div>
+  <div class="src"><b>史源</b>夫阳虎有宠于季氏，而将杀季孙，以不利鲁国，而求容焉。亲富不亲仁，君焉用之？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>君富于季氏，大于鲁国</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>兹阳虎所欲倾覆也。</p>
+    <p>鲁免其疾，而君又收之。</p>
+    <p>一无乃，是婉。</p>
+    <div class="dlg"><span class="who">鲍文子</span><span class="say">「君富于季氏，而大于鲁国，兹阳虎所欲倾覆也，鲁免其疾，而君又收之，无乃害乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>免与收相反，收为受其疾。</div>
+  <div class="src"><b>史源</b>君富于季氏，而大于鲁国，兹阳虎所欲倾覆也，鲁免其疾，而君又收之，无乃害乎？</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>将东之，虎愿东</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>齐侯执阳虎，将东之。</p>
+    <p>阳虎愿东。</p>
+    <p>乃囚诸西鄙。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「齐侯执阳虎，将东之。阳虎愿东，乃囚诸西鄙。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一愿为术之始。</div>
+  <div class="src"><b>史源</b>齐侯执阳虎，将东之。阳虎愿东，乃囚诸西鄙。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>锲其轴，麻约而归之</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>尽借邑人之车。</p>
+    <p>锲其轴，麻约而归之。</p>
+    <p>一还，则借不为窃。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「尽借邑人之车，锲其轴，麻约而归之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一借一锲一还，而车不可远追。</div>
+  <div class="src"><b>史源</b>尽借邑人之车，锲其轴，麻约而归之。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>载葱灵，寝于其中而逃</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>载葱灵。</p>
+    <p>寝于其中而逃。</p>
+    <p>追而得之，囚于齐。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「载葱灵，寝于其中而逃。追而得之，囚于齐。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一人为车之室，逃为暂。</div>
+  <div class="src"><b>史源</b>载葱灵，寝于其中而逃。追而得之，囚于齐。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>又以葱灵逃，适赵氏</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>奔宋，遂奔晋。</p>
+    <p>适赵氏。</p>
+    <p>一术两用。</p>
+    <div class="dlg"><span class="who">仲尼</span><span class="say">「赵氏其世有乱乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一人之收，而一族之乱系之。</div>
+  <div class="src"><b>史源</b>又以葱灵逃，奔宋，遂奔晋，适赵氏。仲尼曰：「赵氏其世有乱乎！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>敝无存让室</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>齐侯伐晋夷仪。</p>
+    <p>敝无存之父将室之。</p>
+    <p>辞，以与其弟。</p>
+    <div class="dlg"><span class="who">敝无存</span><span class="say">「此役也不死，反，必娶于高、国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一让一必，两辞相映。</div>
+  <div class="src"><b>史源</b>秋，齐侯伐晋夷仪。敝无存之父将室之，辞，以与其弟，曰：「此役也不死，反，必娶于高、国。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>先登，死于霤下</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>先登。</p>
+    <p>求自门出。</p>
+    <p>死于霤下。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「先登，求自门出，死于霤下。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三节而勇之层尽。</div>
+  <div class="src"><b>史源</b>先登，求自门出，死于霤下。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>子让而左，我让而右</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>东郭书让登。</p>
+    <p>犁弥从之。</p>
+    <p>使登者绝而后下。</p>
+    <div class="dlg"><span class="who">犁弥</span><span class="say">「子让而左，我让而右，使登者绝而后下。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一分，则登不相碍。</div>
+  <div class="src"><b>史源</b>东郭书让登，犁弥从之，曰：「子让而左，我让而右，使登者绝而后下。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>曩者之难，今又难焉</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>书左，弥先下。</p>
+    <p>书与王猛息，猛曰：我先登。</p>
+    <p>书敛甲而语。</p>
+    <div class="dlg"><span class="who">东郭书</span><span class="say">「曩者之难，今又难焉。」</span></div>
+    <div class="dlg"><span class="who">王猛</span><span class="say">「吾从子如骖之靳。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一让一争，一礼一谐。</div>
+  <div class="src"><b>史源</b>书左，弥先下。书与王猛息。猛曰：「我先登。」书敛甲，曰：「曩者之难，今又难焉。」猛笑曰：「吾从子如骖之靳。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>卜过之，龟焦</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>晋车千乘在中牟。</p>
+    <p>卫侯将如五氏。</p>
+    <p>卜过之，龟焦。</p>
+    <div class="dlg"><span class="who">卫侯</span><span class="say">「可也。卫车当其半，寡人当其半，敌矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一焦，则卜为无答。</div>
+  <div class="src"><b>史源</b>晋车千乘在中牟。卫侯将如五氏，卜过之，龟焦。卫侯曰：「可也。卫车当其半，寡人当其半，敌矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>卫虽小，其君在焉</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>乃过中牟。</p>
+    <p>中牟人欲伐之。</p>
+    <p>褚师圃亡在中牟。</p>
+    <div class="dlg"><span class="who">褚师圃</span><span class="say">「卫虽小，其君在焉，未可胜也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一在字，则人为重。</div>
+  <div class="src"><b>史源</b>乃过中牟。中牟人欲伐之，卫褚师圃亡在中牟，曰：「卫虽小，其君在焉，未可胜也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>齐师克城而骄</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>其帅又贱。</p>
+    <p>遇，必败之。</p>
+    <p>不如从齐。</p>
+    <div class="dlg"><span class="who">褚师圃</span><span class="say">「齐师克城而骄，其帅又贱，遇，必败之，不如从齐。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一骄一贱，皆为隙。</div>
+  <div class="src"><b>史源</b>齐师克城而骄，其帅又贱，遇，必败之，不如从齐。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>败齐师，致三邑</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>乃伐齐师，败之。</p>
+    <p>齐侯致禚、媚、杏于卫。</p>
+    <p>三邑皆齐西界。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「齐侯致禚、媚、杏于卫。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一败为赂之由。</div>
+  <div class="src"><b>史源</b>乃伐齐师，败之。齐侯致禚、媚、杏于卫。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>皙帻而衣狸制</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>齐侯赏犁弥。</p>
+    <p>犁弥辞：有先登者，臣从之。</p>
+    <p>以色与服为识。</p>
+    <div class="dlg"><span class="who">犁弥</span><span class="say">「有先登者，臣从之。皙帻而衣狸制。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一辞，则功为让之实。</div>
+  <div class="src"><b>史源</b>齐侯赏犁弥，犁弥辞，曰：「有先登者，臣从之。皙帻而衣狸制。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>彼，宾旅也</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>公使视东郭书。</p>
+    <p>曰：乃夫子也，吾贶子。</p>
+    <p>公赏东郭书，辞。</p>
+    <div class="dlg"><span class="who">东郭书</span><span class="say">「彼，宾旅也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一赏两辞，一辞两得。</div>
+  <div class="src"><b>史源</b>公使视东郭书，曰：「乃夫子也，吾贶子。」公赏东郭书，辞，曰：「彼，宾旅也。」乃赏犁弥。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>得敝无存者，以五家免</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>齐侯谓夷仪人。</p>
+    <p>以五家免。</p>
+    <p>乃得其尸。</p>
+    <div class="dlg"><span class="who">齐侯</span><span class="say">「得敝无存者，以五家免。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一价，则尸为礼之因。</div>
+  <div class="src"><b>史源</b>齐师之在夷仪也，齐侯谓夷仪人曰：「得敝无存者，以五家免。」乃得其尸。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>三禭、犀轩直盖、亲推之三</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>公三禭之。</p>
+    <p>与之犀轩与直盖，而先归之。</p>
+    <p>坐引者，以师哭之，亲推之三。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「公三禭之，与之犀轩与直盖，而先归之。坐引者，以师哭之，亲推之三。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四重之礼，而死者不虚死。</div>
+  <div class="src"><b>史源</b>公三禭之，与之犀轩与直盖，而先归之。坐引者，以师哭之，亲推之三。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>宋乐大心伪疾辞盟逆尸；向巢代往</span></div><div class="tl-item"><em></em><span>子明争丧钟，「丧不在此故也」；「己衰绖而生子」；逐桐门右师</span></div><div class="tl-item"><em></em><span>郑驷歂杀邓析而用竹刑；君子谓不忠</span></div><div class="tl-item"><em></em><span>「用其道，不弃其人」；甘棠之诗；子然无以劝能</span></div><div class="tl-item"><em>夏</em><span>阳虎归宝玉、大弓；书「得」，器用也；得与获之辨</span></div><div class="tl-item"><em>六月</em><span>伐阳关，虎焚莱门，师惊，犯之而出，奔齐</span></div><div class="tl-item"><em></em><span>请师伐鲁「三加必取之」；齐侯将许</span></div><div class="tl-item"><em></em><span>鲍文子谏：鲁未可取，亲富不亲仁，无乃害乎</span></div><div class="tl-item"><em></em><span>执虎，将东之，虎愿东，囚诸西鄙</span></div><div class="tl-item"><em></em><span>锲轴麻约，载葱灵两逃；奔宋奔晋，适赵氏</span></div><div class="tl-item"><em></em><span>仲尼曰「赵氏其世有乱乎」</span></div><div class="tl-item"><em>秋</em><span>齐侯伐晋夷仪；敝无存让室、先登、死霤下</span></div><div class="tl-item"><em></em><span>东郭书让登，犁弥「子让而左」；「骖之靳」</span></div><div class="tl-item"><em></em><span>晋车千乘在中牟；卫卜过之，龟焦</span></div><div class="tl-item"><em></em><span>卫侯「当其半」；褚师圃策；败齐师；致三邑</span></div><div class="tl-item"><em></em><span>赏犁弥辞；「皙帻而衣狸制」；东郭书辞「宾旅」</span></div><div class="tl-item"><em></em><span>求得敝无存尸；三禭、犀轩直盖、师哭、亲推之三</span></div></div></div>
+<div class="after"><b>余波</b><p>['定十年「夹谷之会」，「孔子」相「鲁」；「阳虎」既「去」，而「礼」为「鲁」之「用」。', '定十年「郈」「费」之「堕」，一「堕」而「陪臣」之「据」尽。', '定十一年「叔孙」，「叔仲」之「争」；一「鲁」之「三家」，终「不」能「一」。', '定十二年「堕三都」，「公敛处父」据「成」不「服」；一「成」之「忠」，至是而「变」。', '定十三年「晋」，「赵鞅」围「朝歌」；「赵氏其世有乱」之「言」，至是而「始」验。', '定十四年「卫」，「灵公」卒，「蒯聩」之「乱」；一「五氏」之「次」，为「后」之「争」之「端」。', '哀二年「铁」之战，「赵鞅」胜「范」「中行」；一「赵」之「乱」，在「定」之「九」已「兆」。', '哀十一年「齐」，「陈常」之「政」；「齐师克城而骄」之「评」，于「齐」之「后」为「验」。', '「邓析」之「竹刑」，至「战」国「法」家「犹」用其「意」；一「杀」其「人」而「存」其「法」，为「后」世「律」之「祖」。', '「赵氏其世有乱」一「语」，至「三家分晋」而「尽」；一「客」之「入」，而「一」族「之」运「系」之。']</p></div>
+<div class="howto"><b>读法</b><ol><li>本年「用」字四态，宜先立此纲再读细事：用道弃人（郑）、用谋囚身（齐）、用身疑世（赵）、用死厚尸（齐）。</li><li>「子然于是不忠」一段，宜逐字读：一「加」一「弃」，一「用」一「取」，一「思人犹爱树」，一「劝能」——四「层」而「义」尽。</li><li>「得」与「获」之辨宜记住：得器曰得，得用焉曰获；一「静」一「动」，看《经》之「笔」。</li><li>鲍文子之谏凡五层，宜编号读：鲁不可取／虎谋在疲齐／虎性亲富／齐为虎的／收之为害。层尽而后「执虎」。</li><li>「亲富不亲仁」五字，是本年之「镜」；读虎之两逃，皆可照此五字。</li><li>「锲轴」「麻约」「葱灵」三术，宜作「连环」读：一术缓追，一术藏身，一术再用；三术皆「应」，无「主」。</li><li>「赵氏其世有乱乎」一句，宜与定十三年「朝歌」、哀二年「铁」并读：一「叹」一「验」。</li><li>夷仪一段，宜以「让」为线：敝无存让室，东郭书让登，犁弥让赏，东郭书又让赏——四人四让，而「死」者得「礼」。</li><li>「子让而左，我让而右」八字，是全篇最「雅」一「笔」；一「左」一「右」，见「争」中「有」礼。</li><li>「龟焦」与「可也」宜对读：一「无」答而一「有」决，见「卜」之「虚」与「人」之「断」。</li><li>「卫虽小，其君在焉」，一「在」字，与上年「公敛阳在」同字；一「在」，则「人」为「重」——两「年」两「在」，可并看。</li><li>「齐师克城而骄，其帅又贱」，八字断一「军」之「败」；读战「事」，须先读「评」。</li><li>「皙帻而衣狸制」，是以「服」识「人」；一「识」，则「辞」为「实」。</li><li>「三禭」「坐引」「师哭」「亲推之三」，宜慢读：四「礼」逐「层」加厚，而「君」自「推」为「极」。</li><li>本年宜与上年（ZZ220、ZZ221）连读：ZZ220「居郓为政」，ZZ221「入讙阳关以叛」，本年「归宝玉」「奔齐」「适赵」——三「年」一「线」，陪臣之「始」「盛」「衰」尽。</li></ol></div>
+  <div class="foot">本格为《左传》定公九年，定卷第九格（ZZ222），母本 54KB，故事图 34 幕。断语取君子论驷歂「用其道，不弃其人」。四态：郑用道弃人、齐用谋囚身、晋用身疑世、齐用死厚尸。一「亲富不亲仁」，断尽阳虎。</div>
+</div>
+</body>
+</html>
