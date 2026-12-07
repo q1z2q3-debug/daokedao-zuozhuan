@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.7.48",
- "count": 198,
+ "version": "0.7.49",
+ "count": 199,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 5803991,
- "section_total": 2772,
+ "full_bytes": 5851958,
+ "section_total": 2786,
  "sections": [
   "章旨",
   "经传",
@@ -34,7 +34,7 @@
   "宣公": 18,
   "成公": 18,
   "襄公": 31,
-  "昭公": 17
+  "昭公": 18
  },
  "chapters": [
   {
@@ -21516,7 +21516,7 @@
    "pian": "昭公",
    "pian_no": 10,
    "zhang_no": "昭公17年",
-   "title": "昭公·昭公17年",
+   "title": "昭公·昭公十七年",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ198.md",
@@ -21531,91 +21531,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 5754831,
-   "full_end": 5803991,
+   "full_end": 5803995,
    "sections_index": [
     {
      "no": "章旨",
      "title": "章旨",
-     "start": 5754863,
-     "end": 5757429
+     "start": 5754867,
+     "end": 5757433
     },
     {
      "no": "经传",
      "title": "经传",
-     "start": 5757429,
-     "end": 5757956
+     "start": 5757433,
+     "end": 5757960
     },
     {
      "no": "传文",
      "title": "传文",
-     "start": 5757956,
-     "end": 5771939
+     "start": 5757960,
+     "end": 5771943
     },
     {
      "no": "校勘",
      "title": "校勘",
-     "start": 5771939,
-     "end": 5776978
+     "start": 5771943,
+     "end": 5776982
     },
     {
      "no": "字义与句读",
      "title": "字义与句读",
-     "start": 5776978,
-     "end": 5782456
+     "start": 5776982,
+     "end": 5782460
     },
     {
      "no": "今译",
      "title": "今译",
-     "start": 5782456,
-     "end": 5786668
+     "start": 5782460,
+     "end": 5786672
     },
     {
      "no": "史要",
      "title": "史要",
-     "start": 5786668,
-     "end": 5789072
+     "start": 5786672,
+     "end": 5789076
     },
     {
      "no": "三传异同",
      "title": "三传异同",
-     "start": 5789072,
-     "end": 5789943
+     "start": 5789076,
+     "end": 5789947
     },
     {
      "no": "义理",
      "title": "义理",
-     "start": 5789943,
-     "end": 5792746
+     "start": 5789947,
+     "end": 5792750
     },
     {
      "no": "时代之问",
      "title": "时代之问",
-     "start": 5792746,
-     "end": 5794601
+     "start": 5792750,
+     "end": 5794605
     },
     {
      "no": "跨典",
      "title": "跨典",
-     "start": 5794601,
-     "end": 5795895
+     "start": 5794605,
+     "end": 5795899
     },
     {
      "no": "存疑",
      "title": "存疑",
-     "start": 5795895,
-     "end": 5798310
+     "start": 5795899,
+     "end": 5798314
     },
     {
      "no": "双卡",
      "title": "双卡",
-     "start": 5798310,
-     "end": 5799346
+     "start": 5798314,
+     "end": 5799350
     },
     {
      "no": "少年读",
      "title": "少年读",
-     "start": 5799346,
-     "end": 5803991
+     "start": 5799350,
+     "end": 5803995
+    }
+   ]
+  },
+  {
+   "id": "ZZ199",
+   "slug": "zz199",
+   "pian": "昭公",
+   "pian_no": 10,
+   "zhang_no": "昭公18年",
+   "title": "昭公·昭公十八年",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ199.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ199.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz199.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz199.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz199a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz199a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz199b-tian-dao-yuan-ren-dao-er.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz199b-tian-dao-yuan-ren-dao-er.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 5803995,
+   "full_end": 5851958,
+   "sections_index": [
+    {
+     "no": "章旨",
+     "title": "章旨",
+     "start": 5804031,
+     "end": 5806732
+    },
+    {
+     "no": "经传",
+     "title": "经传",
+     "start": 5806732,
+     "end": 5807191
+    },
+    {
+     "no": "传文",
+     "title": "传文",
+     "start": 5807191,
+     "end": 5821099
+    },
+    {
+     "no": "校勘",
+     "title": "校勘",
+     "start": 5821099,
+     "end": 5825059
+    },
+    {
+     "no": "字义与句读",
+     "title": "字义与句读",
+     "start": 5825059,
+     "end": 5830591
+    },
+    {
+     "no": "今译",
+     "title": "今译",
+     "start": 5830591,
+     "end": 5834768
+    },
+    {
+     "no": "史要",
+     "title": "史要",
+     "start": 5834768,
+     "end": 5836871
+    },
+    {
+     "no": "三传异同",
+     "title": "三传异同",
+     "start": 5836871,
+     "end": 5837685
+    },
+    {
+     "no": "义理",
+     "title": "义理",
+     "start": 5837685,
+     "end": 5840468
+    },
+    {
+     "no": "时代之问",
+     "title": "时代之问",
+     "start": 5840468,
+     "end": 5842275
+    },
+    {
+     "no": "跨典",
+     "title": "跨典",
+     "start": 5842275,
+     "end": 5843612
+    },
+    {
+     "no": "存疑",
+     "title": "存疑",
+     "start": 5843612,
+     "end": 5845982
+    },
+    {
+     "no": "双卡",
+     "title": "双卡",
+     "start": 5845982,
+     "end": 5846858
+    },
+    {
+     "no": "少年读",
+     "title": "少年读",
+     "start": 5846858,
+     "end": 5851958
     }
    ]
   }
