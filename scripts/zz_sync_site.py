@@ -47,13 +47,13 @@ def main():
     assert n1 == 1, "ver 未替换"
 
     # 2 chars（连同括号内分卷说明一起换）
-    pat = r'"\d+\.\d 万字（隐 11 \+ 桓 18 \+ 庄 32 \+ 闵 2 \+ 僖 33 \+ 文 18 \+ 宣 18 \+ 成 18 全卷 \+ 襄 \d+ 年，附七卷末小结）"'
-    new = '"%s 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + 襄 %s 年，附七卷末小结）"' % (a.chars_num, a.xiang)
+    pat = r'"\d+\.\d 万字（隐 11[^"]*，附[七八九十]卷末小结）"'
+    new = '"%s 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + 襄 31 + 昭 %s 年，附八卷末小结）"' % (a.chars_num, a.xiang)
     s, n2 = re.subn(pat, new, s, count=1)
     assert n2 == 1, "chars 未替换"
 
     # 3 extra 末条（襄公卷）
-    pat3 = r'\("襄公卷 ZZ\d+ [^"]*", "https://q1z2q3-debug\.github\.io/daokedao-zuozhuan/ch/zz\d+\.html"\)'
+    pat3 = r'\("(?:襄|昭|定|哀)公[^"]*ZZ\d+[^"]*", "https://q1z2q3-debug\.github\.io/daokedao-zuozhuan/ch/zz\d+\.html"\)'
     new3 = '("%s", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/%s.html")' % (a.entry, a.cid)
     s, n3 = re.subn(pat3, new3, s, count=1)
     assert n3 == 1, "extra 末条未替换"
