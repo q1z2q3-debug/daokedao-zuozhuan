@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 一日必葺</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>一日必葺</h1>
+    <div class="sub">叔孙被执·两冠拒贿·鸡父之战·子朝入王城·城郢之论</div>
+  </div>
+<div class="meta"><div><b>时</b><span>昭公二十三年（前519）</span></div><div><b>地</b><span>晋·鲁·周·吴·楚·莒</span></div><div><b>要</b><span>守在外不在城·制在囚不失·威克其爱</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>围郊告间</h2><span class="when">春正月</span></div>
+  <div class="scene">
+    <p>周、晋二师围郊。</p>
+    <p>郊、溃。</p>
+    <p>王使「告间」，晋师还。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「二十三年春，王正月壬寅朔，二师围郊。癸卯，郊、溃。丁未，晋师在平阴，王师在泽邑。王使告间，庚戌，还。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>纳王之后，是收。</div>
+  <div class="src"><b>史源</b>二十三年春，王正月壬寅朔，二师围郊。癸卯，郊、溃。丁未，晋师在平阴，王师在泽邑。王使告间，庚戌，还。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>断木取邾师</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>邾人城翼，将自离姑。</p>
+    <p>公孙鉏欲自武城，徐鉏等主离姑。</p>
+    <p>武城人断其后之木而弗殊。</p>
+    <div class="dlg"><span class="who">徐鉏丘弱茅地</span><span class="say">「道下遇雨，将不出，是不归也。」</span></div>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「武城人塞其前，断其后之木而弗殊。邾师过之，乃推而蹷之。遂取邾师。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一条路、几棵树，取一军。</div>
+  <div class="src"><b>史源</b>邾人城翼，还，将自离姑。公孙鉏曰：「鲁将御我。」欲自武城还，循山而南。徐鉏、丘弱、茅地曰：「道下遇雨，将不出，是不归也。」遂自离姑。武城人塞其前，断其后之木而弗殊。邾师过之，乃推而蹷之。遂取邾师，获鉏、弱、地。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>不果坐</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>邾诉于晋，晋执叔孙。</p>
+    <p>书「执我行人」，言使人也。</p>
+    <p>命与邾大夫坐，叔孙不与。</p>
+    <div class="dlg"><span class="who">叔孙婼</span><span class="say">「列国之卿，当小国之君，固周制也。邾又夷也。寡君之命介子服回在，请使当之，不敢废周制故也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>身被囚，而制不可屈。</div>
+  <div class="src"><b>史源</b>邾人诉于晋，晋人来讨。叔孙婼如晋，晋人执之。书曰：「晋人执我行人叔孙婼。」言使人也。晋人使与邾大夫坐。叔孙曰：「列国之卿，当小国之君，固周制也。邾又夷也。寡君之命介子服回在，请使当之，不敢废周制故也。」乃不果坐。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>焉用盟主</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>韩宣子欲以叔孙与邾。</p>
+    <p>叔孙去众与兵而朝。</p>
+    <p>士弥牟谏而止。</p>
+    <div class="dlg"><span class="who">士弥牟</span><span class="say">「子弗良图，而以叔孙与其仇，叔孙必死之。鲁亡叔孙，必亡邾。……所谓盟主，讨违命也。若皆相执，焉用盟主？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>伯之衰，先衰在执使。</div>
+  <div class="src"><b>史源</b>韩宣子使邾人聚其众，将以叔孙与之。叔孙闻之，去众与兵而朝。土弥牟谓韩宣子曰：「子弗良图，而以叔孙与其仇，叔孙必死之。鲁亡叔孙，必亡邾。邾君亡国，将焉归？子虽悔之，何及？所谓盟主，讨违命也。若皆相执，焉用盟主？」乃弗与。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>过邾馆</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>使各居一馆；皆执之。</p>
+    <p>士伯御叔孙，过邾馆以如吏。</p>
+    <p>「馆子于都」，乃馆诸箕。</p>
+    <div class="dlg"><span class="who">士弥牟</span><span class="say">「以刍荛之难，从者之病，将馆子于都。」</span></div>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「叔孙旦而立，期焉。乃馆诸箕。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「旦而立」，待命之恭。</div>
+  <div class="src"><b>史源</b>士伯御叔孙，从者四人，过邾馆以如吏。先归邾子。士伯曰：「以刍荛之难，从者之病，将馆子于都。」叔孙旦而立，期焉。乃馆诸箕。舍子服昭伯于他邑。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>与之两冠</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>范献子求货，借口讨帽。</p>
+    <p>叔孙取其冠法，与之两冠。</p>
+    <p>申丰以货如晋，见而不出。</p>
+    <div class="dlg"><span class="who">叔孙婼</span><span class="say">「尽矣。」</span></div>
+    <div class="dlg"><span class="who">叔孙婼</span><span class="say">「见我，吾告女所行货。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>拒贿之法，在「尽」与「不见」。</div>
+  <div class="src"><b>史源</b>范献子求货于叔孙，使请冠焉。取其冠法，而与之两冠，曰：「尽矣。」为叔孙故，申丰以货如晋。叔孙曰：「见我，吾告女所行货。」见，而不出。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>一日必葺</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>吏人请其吠狗，弗与。</p>
+    <p>将归，杀而与之食之。</p>
+    <p>所馆虽一日，必葺其墙屋。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「叔孙所馆者，虽一日必葺其墙屋，去之如始至。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>本年断语：格在无人看处。</div>
+  <div class="src"><b>史源</b>吏人之与叔孙居于箕者，请其吠狗，弗与。及将归，杀而与之食之。叔孙所馆者，虽一日必葺其墙屋，去之如始至。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>子朝入王城</h2><span class="when">夏四月</span></div>
+  <div class="scene">
+    <p>单子取訾，刘子取墙人、直人。</p>
+    <p>尹圉诱杀刘佗。</p>
+    <p>王子朝入王城，纳诸庄宫。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「甲午，王子朝入于王城，次于左巷。秋七月戊申，罗纳诸庄宫。尹辛败刘师于唐。……丙寅，攻蒯，蒯溃。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>上年奔京，本年入王城。</div>
+  <div class="src"><b>史源</b>夏四月乙酉，单子取訾，刘子取墙人、直人。六月壬午，王子朝入于尹。癸未，尹圉诱刘佗杀之。……庚寅，单子、刘子、樊齐以王如刘。甲午，王子朝入于王城，次于左巷。秋七月戊申，罗纳诸庄宫。尹辛败刘师于唐。丙辰，又败诸。甲子，尹辛取西闱。丙寅，攻蒯，蒯溃。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>虐而好剑</h2><span class="when">秋七月</span></div>
+  <div class="scene">
+    <p>莒子庚舆虐而好剑。</p>
+    <p>苟铸剑，必试诸人。</p>
+    <p>乌存逐之，奔鲁。</p>
+    <div class="dlg"><span class="who">苑羊牧之</span><span class="say">「君过之，乌存以力闻可矣，何必以弑君成名？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>上年「大恶其君」，本年「逐之」。</div>
+  <div class="src"><b>史源</b>莒子庚舆虐而好剑，苟铸剑，必试诸人。国人患之。又将叛齐。乌存帅国人以逐之。庚舆将出，闻乌存执殳而立于道左，惧将止死。苑羊牧之曰：「君过之，乌存以力闻可矣，何必以弑君成名？」遂来奔。齐人纳郊公。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>威克其爱</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>吴伐州来，楚帅诸侯救之。</p>
+    <p>子瑕卒，楚师熸。</p>
+    <p>公子光论「七国不同心」。</p>
+    <div class="dlg"><span class="who">公子光</span><span class="say">「作事威克其爱，虽小必济。……七国同役而不同心，帅贱而不能整，无大威命，楚可败也。……请先者去备薄威，后者敦陈整旅。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>兵之胜，先在心上分。</div>
+  <div class="src"><b>史源</b>吴人伐州来，楚薳越帅师及诸侯之师奔命救州来。吴人御诸钟离。子瑕卒，楚师熸。吴公子光曰：「诸侯从于楚者众，而皆小国也，畏楚而不获已，是以来。吾闻之曰，作事威克其爱，虽小必济。……七国同役而不同心，帅贱而不能整，无大威命，楚可败也。……请先者去备薄威，后者敦陈整旅。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>罪人三千</h2><span class="when">戊辰</span></div>
+  <div class="scene">
+    <p>战于鸡父。</p>
+    <p>吴子以罪人三千先犯三国。</p>
+    <p>三国争之，阵乱。</p>
+    <div class="dlg"><span class="who">《传》</span><span class="say">「吴子以罪人三千，先犯胡、沈与陈。三国争之。……吴之罪人或奔或止，三国乱。吴师击之，三国败。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以罪人为饵，是兵之忍。</div>
+  <div class="src"><b>史源</b>戊辰晦，战于鸡父。吴子以罪人三千，先犯胡、沈与陈。三国争之。吴为三军以系于后：中军从王，光帅右，掩余帅左。吴之罪人或奔或止，三国乱。吴师击之，三国败，获胡、沈之君及陈大夫。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>吾君死矣</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>舍胡、沈之囚。</p>
+    <p>使奔许、蔡、顿，曰「吾君死矣」。</p>
+    <p>师噪而从之，楚师大奔。</p>
+    <div class="dlg"><span class="who">吴之囚</span><span class="say">「吾君死矣！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「噪」字，是心的溃。</div>
+  <div class="src"><b>史源</b>舍胡、沈之囚，使奔许与蔡、顿，曰：「吾君死矣！」师噪而从之，三国奔。楚师大奔。书曰：「胡子髡、沈子逞灭，获陈夏齧。」君臣之辞也。不言战，楚未陈也。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>天弃之矣</h2><span class="when">八月</span></div>
+  <div class="scene">
+    <p>南宫极震。</p>
+    <p>苌弘谓刘文公。</p>
+    <p>「西王之大民亦震」「东王必大克」。</p>
+    <div class="dlg"><span class="who">苌弘</span><span class="say">「君其勉之，先君之力可济也。周之亡也，其三川震。今西王之大民亦震，天弃之矣。东王必大克。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>占之验，多在势已定之后。</div>
+  <div class="src"><b>史源</b>八月丁酉，南宫极震。苌弘谓刘文公曰：「君其勉之，先君之力可济也。周之亡也，其三川震。今西王之大民亦震，天弃之矣。东王必大克。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>缢于薳澨</h2><span class="when">冬十月</span></div>
+  <div class="scene">
+    <p>太子建之母在郹，召吴人启之。</p>
+    <p>吴取楚夫人与宝器。</p>
+    <p>薳越追之不及。</p>
+    <div class="dlg"><span class="who">薳越</span><span class="say">「再败君师，死且有罪。亡君夫人，不可以莫之死也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「缢」，是守的终。</div>
+  <div class="src"><b>史源</b>楚大子建之母在郹，召吴人而启之。冬十月甲申，吴大子诸樊入郹，取楚夫人与其宝器以归。楚司马薳越追之，不及。将死，众曰：「请遂伐吴以徼之。」薳越曰：「再败君师，死且有罪。亡君夫人，不可以莫之死也。」乃缢于薳澨。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>守已小矣</h2><span class="when"></span></div>
+  <div class="scene">
+    <p>公为叔孙如晋，及河有疾而返。</p>
+    <p>楚囊瓦为令尹，城郢。</p>
+    <p>沈尹戌「守在外，不在城」。</p>
+    <div class="dlg"><span class="who">沈尹戌</span><span class="say">「子常必亡郢，苟不能卫，城无益也。古者天子守在四夷……诸侯卑，守在四竟。……今吴是惧而城于郢，守已小矣。……国焉用城？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>城越高，守越小。</div>
+  <div class="src"><b>史源</b>楚囊瓦为令尹，城郢。沈尹戌曰：「子常必亡郢，苟不能卫，城无益也。古者天子守在四夷。天子卑，守在诸侯。诸侯守在四邻。诸侯卑，守在四竟。慎其四竟，结其四援……国焉用城？今吴是惧而城于郢，守已小矣。」</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春正月壬寅朔</em><span>周、晋二师围郊；郊溃；王使「告间」，晋师还</span></div><div class="tl-item"><em></em><span>邾城翼，走离姑；武城人「断木而弗殊」，取邾师</span></div><div class="tl-item"><em></em><span>邾诉于晋；晋执叔孙婼；书「执我行人」</span></div><div class="tl-item"><em></em><span>叔孙「不与邾坐」：列国卿当小国之君</span></div><div class="tl-item"><em></em><span>韩宣子欲以叔孙与邾；士弥牟「焉用盟主」；皆执之</span></div><div class="tl-item"><em></em><span>过邾馆；馆诸箕；「旦而立」</span></div><div class="tl-item"><em></em><span>范献子求货；叔孙「与之两冠，曰尽矣」；申丰「见而不出」</span></div><div class="tl-item"><em></em><span>吏人请吠狗弗与，将归杀而共食；「虽一日必葺其墙屋」</span></div><div class="tl-item"><em>夏四月</em><span>单子取訾，刘子取墙人、直人；尹圉诱杀刘佗</span></div><div class="tl-item"><em>六月-七月</em><span>王子朝入王城，纳诸庄宫；尹辛三败刘师，蒯溃</span></div><div class="tl-item"><em>秋七月</em><span>莒子庚舆「虐而好剑」，乌存逐之，奔鲁</span></div><div class="tl-item"><em>戊辰晦</em><span>鸡父之战：罪人三千为饵；获胡、沈之君；楚师大奔</span></div><div class="tl-item"><em>八月</em><span>南宫极震；苌弘「天弃之矣」「东王必大克」</span></div><div class="tl-item"><em>冬十月</em><span>吴取楚夫人于郹；薳越缢于薳澨</span></div><div class="tl-item"><em></em><span>公如晋，及河有疾而返</span></div><div class="tl-item"><em></em><span>囊瓦城郢；沈尹戌「守已小矣」「国焉用城」</span></div></div></div>
+<div class="after"><b>余波</b><p>['叔孙婼归鲁，昭二十四年「卒」，《经》书「叔孙舍卒」；其「一日必葺」之风，为鲁季世士人之范。', '王子朝入王城，昭二十四年「晋侯使士景伯涖问周故」，二十五年「晋侯使赵鞅纳王」，二十六年「子朝奔楚」——「纳诸庄宫」三年而后出。', '鸡父既败，吴势大张：昭二十四年「吴灭巢」，二十六年「楚子常奔郑」，定四年「入郢」——鸡父为入郢之始。', '囊瓦城郢，定四年「柏举」之败，五战入郢——沈尹戌「守已小矣」，十八年而验，其本人亦战死。', '莒子庚舆奔鲁，昭二十四年「居于鲁」，后「郊公」在位三十八年，莒终为齐、鲁所弱。']</p></div>
+<div class="howto"><b>读法</b><ol><li>本年读「四守」：叔孙守「制」「洁」「葺」，沈尹戌守「四竟」，薳越守「死」。</li><li>叔孙一段要慢读：不与邾坐（守分）、两冠「尽矣」（守界）、申丰「不出」（守门）、「一日必葺」（守形）。</li><li>鸡父一段与上年「赭丘」对读：赭丘讲「礼」，鸡父讲「术」——礼在阵上渐退。</li><li>子朝入王城与上年「夜取王」连读：一「取」一「纳」，王在谁手的三年之局。</li><li>「国焉用城」是本年最重一问，与叔孙「葺墙屋」相照：一个是国之守，一个是人之守。</li></ol></div>
+  <div class="foot">本格为《左传》昭公二十三年，昭卷第二十八格（ZZ204），母本 55KB，故事图 16 幕。断语取《传》「叔孙所馆者，虽一日必葺其墙屋，去之如始至」。上与昭二十二年相续：一「与」一「守」——所与定其克，所守定其人。本格亦为本批「每次十章」ZZ195–ZZ204 之收。</div>
+</div>
+</body>
+</html>
