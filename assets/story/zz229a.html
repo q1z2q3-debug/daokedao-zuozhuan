@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 视民如伤</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>视民如伤</h1>
+    <div class="sub">楚报柏举·夫椒败越·伍员少康之谏·逢滑视民论·子西论阖闾夫差</div>
+  </div>
+<div class="meta"><div><b>时</b><span>哀公元年（前494）</span></div><div><b>地</b><span>蔡·夫椒·会稽·五鹿·棘蒲·朝歌</span></div><div><b>要</b><span>报与怨·德与尽·恤与虐·自败与人败</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>前事一：柏举之败与楚之几亡</h2><span class="when">定公四年</span></div>
+  <div class="scene">
+    <p>吴入郢，楚昭王出奔，楚几亡。</p>
+    <p>申包胥哭秦庭七日，秦师乃出。</p>
+    <p>楚之复国，自此始；而报柏举，亦自此伏。</p>
+    <div class="dlg"><span class="who">申包胥</span><span class="say">「子能复之，我必能兴之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一败一复，四年而后报：报之念，从败之日就已生出。</div>
+  <div class="src"><b>史源</b>定公四年、五年：「吴入郢……申包胥哭于秦庭。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>前事二：檇李之败与阖闾之死</h2><span class="when">定公十四年</span></div>
+  <div class="scene">
+    <p>越败吴于檇李，灵姑浮击阖闾，伤将指。</p>
+    <p>阖闾还，卒于陉，去檇李七里。</p>
+    <p>夫差立庭人自警：夫差，而忘越王之杀而父乎。</p>
+    <div class="dlg"><span class="who">夫差</span><span class="say">「唯，不敢忘！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三年而报：夫椒之役，即此「不敢忘」之兑现。</div>
+  <div class="src"><b>史源</b>定公十四年：「还，卒于陉……夫差使人立于庭。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>前事三：蔡之亲吴</h2><span class="when">定公年间</span></div>
+  <div class="scene">
+    <p>蔡屡受楚兵，柏举之役蔡与吴同伐楚。</p>
+    <p>楚既定，蔡为楚所恶。</p>
+    <p>蔡于是有请迁于吴之意。</p>
+    <div class="dlg"><span class="who">蔡侯</span><span class="say">「楚不可亲，吴可托也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>小国之势：亲楚则吴伐，亲吴则楚围。</div>
+  <div class="src"><b>史源</b>哀公元年：「蔡于是乎请迁于吴。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>一：楚子围蔡，报柏举</h2><span class="when">元年春</span></div>
+  <div class="scene">
+    <p>楚昭王、陈侯、随侯、许男围蔡。</p>
+    <p>报柏举之役。</p>
+    <p>四国合兵，以一国为的。</p>
+    <div class="dlg"><span class="who">楚子</span><span class="say">「柏举之耻，今日可报。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一报之始，即一迁之始。</div>
+  <div class="src"><b>史源</b>「元年春，楚子围蔡，报柏举也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>二：里而栽，广丈高倍</h2><span class="when">围城之初</span></div>
+  <div class="scene">
+    <p>距蔡都一里而筑垒。</p>
+    <p>垒厚一丈，高倍之，即二丈。</p>
+    <p>筑法极精：不求攻，先求困。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「垒成则蔡不出，蔡不出则蔡自降。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不攻坚而筑垒：此年楚之谋，全在「困」字。</div>
+  <div class="src"><b>史源</b>「里而栽，广丈，高倍。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>三：九日而成，如子西之素</h2><span class="when">围城九日</span></div>
+  <div class="scene">
+    <p>屯兵九昼夜，垒成。</p>
+    <p>与子西预定之期完全相合。</p>
+    <p>「如素」二字，见其谋之先定。</p>
+    <div class="dlg"><span class="who">楚人</span><span class="say">「垒成如素，可谓有谋。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>事先有算，事后有验：此《左传》写「谋」之笔法。</div>
+  <div class="src"><b>史源</b>「夫屯昼夜九日，如子西之素。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>四：蔡人男女以辨出降</h2><span class="when">垒成之后</span></div>
+  <div class="scene">
+    <p>蔡人男女分别自缚，列队出降。</p>
+    <p>不战而降，以全其民。</p>
+    <p>楚使其迁于江、汝之间而还。</p>
+    <div class="dlg"><span class="who">蔡人</span><span class="say">「垒成不可守，请以民易国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一围而降，一降而迁：蔡自此不为蔡。</div>
+  <div class="src"><b>史源</b>「蔡人男女以辨，使疆于江、汝之间而还。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>五：蔡请迁于吴</h2><span class="when">楚师既还</span></div>
+  <div class="scene">
+    <p>蔡既失地，请迁于吴。</p>
+    <p>楚报其怨，反推蔡入吴。</p>
+    <p>小国一迁，即为大国之属。</p>
+    <div class="dlg"><span class="who">蔡侯</span><span class="say">「楚既迁我，我请迁吴。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>报怨者常把对方推入敌营：此为「报」的第一悖论。</div>
+  <div class="src"><b>史源</b>「蔡于是乎请迁于吴。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>六：夫椒之败，遂入越</h2><span class="when">元年</span></div>
+  <div class="scene">
+    <p>吴王夫差败越于夫椒，报槜李之役。</p>
+    <p>遂入越，越不能御。</p>
+    <p>越子以甲楯五千，保于会稽。</p>
+    <div class="dlg"><span class="who">夫差</span><span class="say">「父仇在檇李，今日报之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三年之报，一战而成：此「不敢忘」之效。</div>
+  <div class="src"><b>史源</b>「吴王夫差败越于夫椒，报槜李也。遂入越。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>七：越使种因嚭行成</h2><span class="when">越既败</span></div>
+  <div class="scene">
+    <p>越子使大夫种通过吴太宰嚭求和。</p>
+    <p>「因嚭」二字，已伏后患。</p>
+    <p>吴子将许之。</p>
+    <div class="dlg"><span class="who">大夫种</span><span class="say">「请因太宰以行成。」</span></div>
+    <div class="dlg"><span class="who">太宰嚭</span><span class="say">「越既服，可许也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>和议之路，从赂臣身上走：此吴之第一病。</div>
+  <div class="src"><b>史源</b>「使大夫种因吴大宰嚭以行成，吴子将许之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>八：伍员开口，树德与去疾</h2><span class="when">议和之廷</span></div>
+  <div class="scene">
+    <p>伍员曰不可。</p>
+    <p>树德莫如滋，去疾莫如尽。</p>
+    <p>德要加法，疾要减法：二语为全篇纲领。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「不可。臣闻之：树德莫如滋，去疾莫如尽。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>德与疾，两套算法；夫差于两者皆反其道。</div>
+  <div class="src"><b>史源</b>「伍员曰：不可。臣闻之树德莫如滋，去疾莫如尽。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>九：少康之史（一）——浇之灭相</h2><span class="when">伍员引史</span></div>
+  <div class="scene">
+    <p>有过浇杀斟灌、伐斟鄩，灭夏后相。</p>
+    <p>后缗怀孕，从墙窦逃出，归有仍。</p>
+    <p>生少康，为有仍牧正。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「昔有过浇杀斟灌以伐斟鄩，灭夏后相。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>亡国之始，是一个孕妇从墙洞里爬出去。</div>
+  <div class="src"><b>史源</b>「昔有过浇杀斟灌以伐斟鄩，灭夏后相……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>十：少康之史（二）——一成之田，一旅之众</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>少康奔有虞，为庖正，以避其害。</p>
+    <p>虞思妻之以二姚，邑诸纶。</p>
+    <p>有田一成（十里），有众一旅（五百人）。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「有田一成，有众一旅，能布其德，而兆其谋。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>复国之基，只有十里之地、五百之人：此其所以可畏。</div>
+  <div class="src"><b>史源</b>「有田一成，有众一旅，能布其德，而兆其谋。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>十一：少康之史（三）——谍与诱，灭过复禹</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>收夏众，抚其官职。</p>
+    <p>使女艾谍浇，使季杼诱豷。</p>
+    <p>遂灭过、戈，复禹之绩，祀夏配天，不失旧物。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「遂灭过、戈，复禹之绩。」」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>德、谋、谍、诱，四者俱备，故能复国。</div>
+  <div class="src"><b>史源</b>「使女艾谍浇，使季杼诱豷，遂灭过、戈，复禹之绩。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>十二：今吴不如过，越大于少康</h2><span class="when">史论既毕</span></div>
+  <div class="scene">
+    <p>吴不如过：过尚能灭相。</p>
+    <p>越大于少康：其地其众皆过之。</p>
+    <p>句践能亲而务施，施不失人，亲不弃劳。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「今吴不如过，而越大于少康，或将丰之，不亦难乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以史比今，一比即见：今日之越，正是当年之少康。</div>
+  <div class="src"><b>史源</b>「今吴不如过，而越大于少康……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>十三：同壤世仇，克而弗取</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>与我同壤，而世为仇雠。</p>
+    <p>克而弗取，将又存之，是违天而长寇仇。</p>
+    <p>后虽悔之，不可食已。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「违天而长寇仇，后虽悔之，不可食已。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「不可食已」四字：后悔也吃不下去，即无可挽回。</div>
+  <div class="src"><b>史源</b>「与我同壤而世为仇雠……后虽悔之，不可食已。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>十四：不听，退告「吴其为沼」</h2><span class="when">议罢</span></div>
+  <div class="scene">
+    <p>夫差不听。</p>
+    <p>伍员退而告人：越十年生聚，十年教训。</p>
+    <p>二十年之外，吴其为沼乎！</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「越十年生聚，而十年教训，二十年之外，吴其为沼乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是亡，是变成一片水草地：二十二年后果验。</div>
+  <div class="src"><b>史源</b>「退而告人曰：越十年生聚，而十年教训，二十年之外，吴其为沼乎！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>十五：三月吴越平，入越不书</h2><span class="when">三月</span></div>
+  <div class="scene">
+    <p>越及吴平，和成。</p>
+    <p>吴入越，《春秋》不书。</p>
+    <p>因吴不告庆，越不告败。</p>
+    <div class="dlg"><span class="who">史官</span><span class="say">「不告则不书，此《春秋》之例。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>史笔之阙，不是无此事，是无此告。</div>
+  <div class="src"><b>史源</b>「三月，越及吴平。吴入越，不书，吴不告庆，越不告败也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>十六：齐卫救邯郸，围五鹿</h2><span class="when">夏四月</span></div>
+  <div class="scene">
+    <p>齐侯、卫侯救邯郸。</p>
+    <p>围五鹿：邯郸之党也。</p>
+    <p>晋乱未已，诸侯犹以「救」为名。</p>
+    <div class="dlg"><span class="who">齐侯</span><span class="say">「救邯郸者，分晋之利也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「救」之名，行「分」之实：此为定十三年之延长线。</div>
+  <div class="src"><b>史源</b>「夏四月，齐侯、卫侯救邯郸，围五鹿。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>十七：陈怀公朝国人，右左之问</h2><span class="when">秋前</span></div>
+  <div class="scene">
+    <p>吴入楚时，召陈怀公。</p>
+    <p>怀公朝国人而问：欲与楚者右，欲与吴者左。</p>
+    <p>陈人从田，无田从党：以田与族定从违。</p>
+    <div class="dlg"><span class="who">陈怀公</span><span class="say">「欲与楚者右，欲与吴者左。陈人从田，无田从党。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>春秋最露骨的一次「民意测验」，其法极粗。</div>
+  <div class="src"><b>史源</b>「怀公朝国人而问焉……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>十八：逢滑对，福祸之辨</h2><span class="when">朝议</span></div>
+  <div class="scene">
+    <p>逢滑当公而进：国之兴也以福，亡也以祸。</p>
+    <p>今吴未有福，楚未有祸。</p>
+    <p>楚未可弃，吴未可从；以晋为辞，可也。</p>
+    <div class="dlg"><span class="who">逢滑</span><span class="say">「今吴未有福，楚未有祸。楚未可弃，吴未可从。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>小国自处之道，不在择强，而在「有辞」。</div>
+  <div class="src"><b>史源</b>「逢滑当公而进，曰：臣闻国之兴也以福，其亡也以祸……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>十九：视民如伤，是其福也</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>公以「国胜君亡」为祸。</p>
+    <p>逢滑答：国之有是多矣，何必不复；小国犹复，况大国乎。</p>
+    <p>国之兴也，视民如伤，是其福也；其亡也，以民为土芥，是其祸也。</p>
+    <div class="dlg"><span class="who">逢滑</span><span class="say">「臣闻国之兴也，视民如伤，是其福也；其亡也，以民为土芥，是其祸也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>全书政论之冠：兴亡可于「如何看民」处断。</div>
+  <div class="src"><b>史源</b>「臣闻国之兴也，视民如伤，是其福也……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>二十：楚不艾杀其民，吴暴骨如莽</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>楚虽无德，亦不艾杀其民。</p>
+    <p>吴日敝于兵，暴骨如莽，而未见德焉。</p>
+    <p>天其或者正训楚也，祸之适吴，其何日之有。</p>
+    <div class="dlg"><span class="who">逢滑</span><span class="say">「天其或者正训楚也，祸之适吴，其何日之有？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>断祸于未见之时：半年之后，吴即侵陈。</div>
+  <div class="src"><b>史源</b>「楚虽无德，亦不艾杀其民。吴日敝于兵，暴骨如莽……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>二十一：陈从逢滑，吴侵陈以修旧怨</h2><span class="when">秋八月</span></div>
+  <div class="scene">
+    <p>陈侯从之，不与吴。</p>
+    <p>及夫差克越，乃修先君之怨。</p>
+    <p>八月，吴侵陈，修旧怨也。</p>
+    <div class="dlg"><span class="who">夫差</span><span class="say">「陈不我从，是先君之怨未报也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>从吴者，吴先伐之：逢滑之断，半年即验。</div>
+  <div class="src"><b>史源</b>「陈侯从之。及夫差克越，乃修先君之怨。秋八月，吴侵陈，修旧怨也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>二十二：齐卫会乾侯，伐晋取棘蒲</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>齐侯、卫侯会于乾侯，救范氏。</p>
+    <p>鲁师与齐师、卫孔圉、鲜虞人伐晋。</p>
+    <p>取棘蒲：晋之边邑。</p>
+    <div class="dlg"><span class="who">齐侯</span><span class="say">「救范氏者，所以弱晋也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>诸侯以「救」为名，行「弱晋」之实。</div>
+  <div class="src"><b>史源</b>「齐侯、卫侯会于乾侯，救范氏也……取棘蒲。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>二十三：楚大夫惧吴</h2><span class="when">吴师在陈</span></div>
+  <div class="scene">
+    <p>楚大夫皆惧：阖闾能用其民，败我于柏举。</p>
+    <p>今闻其嗣又甚焉，将若之何。</p>
+    <p>惧的是「其嗣又甚」，以为夫差更强。</p>
+    <div class="dlg"><span class="who">楚大夫</span><span class="say">「今闻其嗣又甚焉，将若之何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以为外患更强，故惧；子西独曰不然。</div>
+  <div class="src"><b>史源</b>「吴师在陈，楚大夫皆惧……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>二十四：子西论阖闾之俭（七不）</h2><span class="when">对答</span></div>
+  <div class="scene">
+    <p>二三子恤不相睦，无患吴矣。</p>
+    <p>阖闾食不二味，居不重席，室不崇坛，器不彤镂。</p>
+    <p>宫室不观，舟车不饰，衣服财用，择不取费。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「二三子恤不相睦，无患吴矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>七「不」字，把一个霸主写成苦行之士。</div>
+  <div class="src"><b>史源</b>「子西曰：二三子恤不相睦，无患吴矣。昔阖闾食不二味……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>二十五：子西论阖闾之恤（在国在军）</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>在国，天有灾疠，亲巡孤寡，而共其乏困。</p>
+    <p>在军，熟食者分，而后敢食；所尝者，卒乘与焉。</p>
+    <p>民不罢劳，死知不旷：役民而恤之。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「勤恤其民而与之劳逸，是以民不罢劳，死知不旷。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「视民如伤」的实操版：不是不役民，是役而恤之。</div>
+  <div class="src"><b>史源</b>「在国，天有灾疠，亲巡孤寡……死知不旷。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>二十六：子常易之，所以败我</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>先大夫子常轻视阖闾。</p>
+    <p>故柏举之败。</p>
+    <p>一「易」字，把败归到「轻」上。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「吾先大夫子常易之，所以败我也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不是兵不如，是心不敬。</div>
+  <div class="src"><b>史源</b>「吾先大夫子常易之，所以败我也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>二十七：子西论夫差之奢，先自败也已</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>次有台榭陂池，宿有妃嫱嫔御。</p>
+    <p>一日之行，所欲必成，玩好必从；珍异是聚，观乐是务。</p>
+    <p>视民如仇，而用之日新。</p>
+    <div class="dlg"><span class="who">子西</span><span class="say">「夫先自败也已，安能败我？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>他自己先败了，哪里还能败我：外患之入，因内有隙。</div>
+  <div class="src"><b>史源</b>「今闻夫差次有台榭陂池焉……夫先自败也已，安能败我？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>二十八：赵鞅伐朝歌</h2><span class="when">冬十一月</span></div>
+  <div class="scene">
+    <p>朝歌为范、中行所据。</p>
+    <p>赵鞅伐之，晋乱四年而局渐定。</p>
+    <p>次年铁之战，即此役之续。</p>
+    <div class="dlg"><span class="who">赵鞅</span><span class="say">「朝歌不破，范中行不亡。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>晋之乱收口，而六卿之局将成四家。</div>
+  <div class="src"><b>史源</b>「冬十一月，晋赵鞅伐朝歌。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">32</span><h2>余波一：越之生聚教训</h2><span class="when">哀公元年至二十二年</span></div>
+  <div class="scene">
+    <p>句践栖会稽而后归国，卧薪尝胆。</p>
+    <p>十年生聚，十年教训，民忘其辱而习其战。</p>
+    <p>哀二十二年，越灭吴。</p>
+    <div class="dlg"><span class="who">句践</span><span class="say">「二十年之外，吾当有以报吴。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「吴其为沼」之语，二十二年后成实。</div>
+  <div class="src"><b>史源</b>哀二十二年：「越灭吴。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">33</span><h2>余波二：伍员之死</h2><span class="when">哀公十一年</span></div>
+  <div class="scene">
+    <p>夫差争霸中原，伍员屡谏。</p>
+    <p>嚭谗之，夫差赐属镂之剑。</p>
+    <p>伍员死，吴遂无人。</p>
+    <div class="dlg"><span class="who">伍员</span><span class="say">「抉吾眼，悬之东门，以观越之入吴也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>忠言不听，则忠者先死，国随之。</div>
+  <div class="src"><b>史源</b>哀公十一年：「吴将伐齐……王赐之属镂以死。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">34</span><h2>余波三：蔡迁州来与陈之亡</h2><span class="when">哀公年间</span></div>
+  <div class="scene">
+    <p>蔡迁于州来，依吴。</p>
+    <p>哀四年，楚灭陈：逢滑之论，陈终不免。</p>
+    <p>哀六年，楚昭王卒于城父，楚亦内变。</p>
+    <div class="dlg"><span class="who">蔡侯</span><span class="say">「迁于州来，去楚远矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>小国依人而迁，终不能自立。</div>
+  <div class="src"><b>史源</b>哀公二年：「蔡迁于州来。」</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>楚子、陈侯、随侯、许男围蔡，报柏举；蔡迁江汝之间，请迁吴</span></div><div class="tl-item"><em>春</em><span>吴败越于夫椒，入越；越保会稽，使种因嚭行成，伍员谏不听</span></div><div class="tl-item"><em>三月</em><span>吴越平；吴入越不书</span></div><div class="tl-item"><em>夏四月</em><span>齐、卫救邯郸，围五鹿</span></div><div class="tl-item"><em>夏</em><span>陈怀公朝国人；逢滑论视民如伤</span></div><div class="tl-item"><em>秋八月</em><span>吴侵陈，修旧怨</span></div><div class="tl-item"><em>秋</em><span>齐、卫会乾侯，救范氏；鲁与齐卫鲜虞伐晋取棘蒲</span></div><div class="tl-item"><em>秋</em><span>子西论阖闾之俭、夫差之奢，先自败也已</span></div><div class="tl-item"><em>冬十一月</em><span>晋赵鞅伐朝歌</span></div></div></div>
+<div class="after"><b>余波</b><p>['哀二年，蔡迁州来；赵鞅败范中行于铁。', '哀四年，楚灭陈：逢滑之论，终不能救陈之亡。', '哀十一年，伍员赐死；哀十三年，黄池之会，吴霸而衰。', '哀二十二年，越灭吴：伍员「吴其为沼」之语，二十二年而成。']</p></div>
+<div class="howto"><b>读法</b><ol><li>先记住两句话：一句伍员的「树德莫如滋，去疾莫如尽」，一句逢滑的「视民如伤」。</li><li>再记住两个国君：阖闾吃饭不上两个菜，夫差住的地方有台榭池沼。</li><li>最后记住一句最狠的话：「夫先自败也已，安能败我？」敌人还没来，他已经败了。</li></ol></div>
+  <div class="foot">本格为《左传》哀公元年，哀卷第一格（ZZ229），故事图 31 幕。本年经五句、传六段：楚围蔡、夫椒败越、齐卫救邯郸、陈怀公择从、子西论吴、赵鞅伐朝歌。断语取「国之兴也，视民如伤，是其福也」。此格为哀卷之首，亦为全书政论之要。</div>
+</div>
+</body>
+</html>

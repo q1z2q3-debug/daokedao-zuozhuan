@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">视民如伤，是其福也</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">哀公元年 · 一报、一败、一论</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 报</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">楚围蔡而蔡迁吴</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 尽</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">夫椒许和</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 恤</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">阖闾七不</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">兴亡四证</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">报者开新账，怨乃无尽</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">德与尽，成一悖论</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">虐民可胜一时，不存二十年</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">先自败，而后人败之</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">吴之自败</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">台榭妃嫱</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">用民日新，视之如仇</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">越之能复</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">一成田一旅众</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">布德兆谋，二十年为沼</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">兼读：《尚书》民惟邦本；《孟子》得其民斯得天下、率兽食人；《荀子》水则载舟水则覆舟；《易·剥》硕果不食。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">视民如伤，是其福也。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">ZZ229 · 哀公元年</text>
+</svg>
