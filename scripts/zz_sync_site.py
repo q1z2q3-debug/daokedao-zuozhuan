@@ -62,11 +62,17 @@ def main():
     while re.search(r"（[^（）]*定 \d+ 年[^（）]*） 万字（隐 11[^（）]*）", s):
         s = re.sub(r"（([^（）]*定 \d+ 年[^（）]*）) 万字（隐 11[^（）]*）", r"（\1", s, count=1)
 
-    # 3 extra 末条（襄公卷）
-    pat3 = r'\("(?:襄|昭|定|哀)公[^"]*ZZ\d+[^"]*", "https://q1z2q3-debug\.github\.io/daokedao-zuozhuan/ch/zz\d+\.html"\)'
-    new3 = '("%s", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/%s.html")' % (a.entry, a.cid)
-    s, n3 = re.subn(pat3, new3, s, count=1)
-    assert n3 == 1, "extra 末条未替换"
+    # 3 extra 末条：在左传题串最后一条后追加，保留旧条
+    pat3 = r'ch/zz\d+\.html"\)\]'
+    ms = list(re.finditer(pat3, s))
+    assert ms, "未找到 extra 末条"
+    if ('ch/%s.html' % a.cid) in s:
+        print("extra 已含 %s，跳过追加" % a.cid)
+    else:
+        m = ms[-1]
+        br = m.end() - 1            # 指向 ]
+        ins = ',\n               ("%s", "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/%s.html")' % (a.entry, a.cid)
+        s = s[:br] + ins + s[br:]
 
     open(p, "w", encoding="utf-8").write(s)
     print("替换：ver=%s chars=%s 万字 襄 %s 年 末条=%s" % (a.ver, a.chars_num, a.xiang, a.cid))
