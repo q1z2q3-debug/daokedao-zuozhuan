@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 私仇不及公</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>私仇不及公</h1>
+    <div class="sub">柏人之围·王生荐仇·齐景公不立嗣·驷秦僭卿服</div>
+  </div>
+<div class="meta"><div><b>时</b><span>哀公五年（前490）</span></div><div><b>地</b><span>柏人·中牟·莱·郑</span></div><div><b>要</b><span>分与义·嗣与卿·位与福</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>前事一：柏人之纳</h2><span class="when">上年十二月</span></div>
+  <div class="scene">
+    <p>齐伐晋，取八邑。</p>
+    <p>会鲜虞，纳荀寅于柏人。</p>
+    <p>柏人为范氏最后之邑。</p>
+    <div class="dlg"><span class="who">国夏</span><span class="say">「柏人既纳，范氏可栖。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一邑之存，即一氏之命。</div>
+  <div class="src"><b>史源</b>哀四年：「会鲜虞，纳荀寅于柏人。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>前事二：范中行之乱九年</h2><span class="when">定十三年至此</span></div>
+  <div class="scene">
+    <p>赵鞅杀邯郸午，范、中行作乱。</p>
+    <p>二氏奔朝歌，历铁之战、邯郸之降。</p>
+    <p>至本年，柏人不能守。</p>
+    <div class="dlg"><span class="who">荀寅</span><span class="say">「九年奔命，今日又东。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>晋之六卿，至此余四。</div>
+  <div class="src"><b>史源</b>定十三年至哀五年，范中行事。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>一：晋围柏人，二氏奔齐</h2><span class="when">五年春</span></div>
+  <div class="scene">
+    <p>晋师围柏人。</p>
+    <p>荀寅、士吉射奔齐。</p>
+    <p>范、中行二氏自此亡于晋。</p>
+    <div class="dlg"><span class="who">士吉射</span><span class="say">「柏人不可守，东走齐。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>九年之乱，以一奔终。</div>
+  <div class="src"><b>史源</b>「五年春，晋围柏人，荀寅、士吉射奔齐。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>二：王生恶张柳朔</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>范氏之臣王生。</p>
+    <p>与张柳朔有仇。</p>
+    <p>仇而不言其所以仇。</p>
+    <div class="dlg"><span class="who">王生</span><span class="say">「吾恶张柳朔。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「恶」字，为下文「荐」字张本。</div>
+  <div class="src"><b>史源</b>「初，范氏之臣王生恶张柳朔。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>三：言诸昭子，使为柏人</h2><span class="when">初</span></div>
+  <div class="scene">
+    <p>王生向士吉射进言。</p>
+    <p>荐张柳朔为柏人宰。</p>
+    <p>荐仇人于必守之地。</p>
+    <div class="dlg"><span class="who">王生</span><span class="say">「柏人之宰，莫如张柳朔。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>荐仇为死地之宰：此荐可两解。</div>
+  <div class="src"><b>史源</b>「言诸昭子，使为柏人。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>四：昭子曰，夫非而仇乎</h2><span class="when">同刻</span></div>
+  <div class="scene">
+    <p>士吉射之问，正是读者之问。</p>
+    <p>「非」，不是；「而」，你。</p>
+    <p>他不是你的仇人吗？</p>
+    <div class="dlg"><span class="who">士吉射</span><span class="say">「夫非而仇乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一问把「借刀」与「举贤」两解摆出。</div>
+  <div class="src"><b>史源</b>「昭子曰：夫非而仇乎？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>五：私仇不及公</h2><span class="when">同刻</span></div>
+  <div class="scene">
+    <p>王生答：私仇不及公。</p>
+    <p>好不废过：爱之而不掩其过。</p>
+    <p>恶不去善：恶之而不没其善。</p>
+    <div class="dlg"><span class="who">王生</span><span class="say">「私仇不及公，好不废过，恶不去善，义之经也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>本年断语：义不以情感为转移。</div>
+  <div class="src"><b>史源</b>「对曰：私仇不及公，好不废过，恶不去善，义之经也，臣敢违之？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>六：范氏出，张柳朔谓其子</h2><span class="when">城将破</span></div>
+  <div class="scene">
+    <p>范氏出奔。</p>
+    <p>张柳朔召其子。</p>
+    <p>曰：尔从主，勉之。</p>
+    <div class="dlg"><span class="who">张柳朔</span><span class="say">「尔从主，勉之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先遣其子，后定己志：此谓「有序」。</div>
+  <div class="src"><b>史源</b>「及范氏出，张柳朔谓其子：尔从主，勉之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>七：我将止死，王生授我矣</h2><span class="when">同刻</span></div>
+  <div class="scene">
+    <p>我将留而死。</p>
+    <p>王生以柏人授我，即以死节授我。</p>
+    <p>我不可以使之言不信。</p>
+    <div class="dlg"><span class="who">张柳朔</span><span class="say">「我将止死，王生授我矣，吾不可以僭之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「授」字，把「仇」解为「信」。</div>
+  <div class="src"><b>史源</b>「我将止死，王生授我矣，吾不可以僭之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>八：遂死于柏人</h2><span class="when">城破</span></div>
+  <div class="scene">
+    <p>不战、不逃、不降。</p>
+    <p>死于其所守之地。</p>
+    <p>一荐一死，两不相负。</p>
+    <div class="dlg"><span class="who">张柳朔</span><span class="say">「此吾死所也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>义之成立，不必问动机之纯，可问行事之当。</div>
+  <div class="src"><b>史源</b>「遂死于柏人。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>九：赵鞅伐卫</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>上年卫与齐共救范氏。</p>
+    <p>赵鞅以「范氏之故」伐卫。</p>
+    <p>师必有名，名不必实。</p>
+    <div class="dlg"><span class="who">赵鞅</span><span class="say">「卫尝救范，此其罪也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以名加兵：春秋末之常。</div>
+  <div class="src"><b>史源</b>「夏，赵鞅伐卫，范氏之故也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>十：遂围中牟</h2><span class="when">同夏</span></div>
+  <div class="scene">
+    <p>中牟当卫之北鄙。</p>
+    <p>不曰伐中牟，曰「遂围」。</p>
+    <p>兵自伐卫而转围一邑。</p>
+    <div class="dlg"><span class="who">赵鞅</span><span class="say">「遂围中牟，以绝卫晋之冲。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「遂」字，见兵势之顺。</div>
+  <div class="src"><b>史源</b>「遂围中牟。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>十一：燕姬生子，不成而死</h2><span class="when">齐事</span></div>
+  <div class="scene">
+    <p>燕姬为景公嫡夫人。</p>
+    <p>生子而未成人而死。</p>
+    <p>齐遂无嫡。</p>
+    <div class="dlg"><span class="who">燕姬</span><span class="say">「嫡嗣不存，奈何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>无嫡，则嗣之争自此始。</div>
+  <div class="src"><b>史源</b>「齐燕姬生子，不成而死。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>十二：鬻姒之子荼嬖</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>诸姬之中，鬻姒之子名荼。</p>
+    <p>有宠于景公。</p>
+    <p>一「嬖」字，已定其非正。</p>
+    <div class="dlg"><span class="who">景公</span><span class="say">「荼可人意。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>宠而无位，则乱之阶。</div>
+  <div class="src"><b>史源</b>「诸子鬻姒之子荼嬖。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>十三：诸大夫恐其为大子</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>大夫所惧，不在荼之贤否。</p>
+    <p>在「其为大子」。</p>
+    <p>故以「未有大子」为辞而谏。</p>
+    <div class="dlg"><span class="who">诸大夫</span><span class="say">「君之齿长矣，未有大子，若之何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>谏法之婉：以国本为辞。</div>
+  <div class="src"><b>史源</b>「诸大夫恐其为大子也，言于公曰：君之齿长矣，未有大子，若之何？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>十四：公曰，亦姑谋乐</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>公答：你们忧多则病。</p>
+    <p>且去寻乐。</p>
+    <p>何必忧无君。</p>
+    <div class="dlg"><span class="who">齐景公</span><span class="say">「二三子间于忧虞，则有疾疢。亦姑谋乐，何忧于无君？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>表面是昏，实为「不能」：君不能自定其嗣。</div>
+  <div class="src"><b>史源</b>「公曰：二三子间于忧虞，则有疾疢。亦姑谋乐，何忧于无君？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>十五：公疾，使国高二子立荼</h2><span class="when">病中</span></div>
+  <div class="scene">
+    <p>至病乃定嗣。</p>
+    <p>不亲告于朝，而使二卿立之。</p>
+    <p>嗣由卿立，则嗣为卿之政。</p>
+    <div class="dlg"><span class="who">齐景公</span><span class="say">「使国惠子、高昭子立荼。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>齐乱之第一机关。</div>
+  <div class="src"><b>史源</b>「公疾，使国惠子、高昭子立荼。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>十六：置群公子于莱</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>尽逐诸公子于东鄙莱地。</p>
+    <p>异日之争，无内应。</p>
+    <p>宗室为空名。</p>
+    <div class="dlg"><span class="who">齐景公</span><span class="say">「群公子出居莱。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>齐乱之第二机关。</div>
+  <div class="src"><b>史源</b>「置群公子于莱。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>十七：秋，齐景公卒</h2><span class="when">九月癸酉</span></div>
+  <div class="scene">
+    <p>景公在位五十八年。</p>
+    <p>齐之最强在景公之世。</p>
+    <p>而其死也，嗣不定于生前。</p>
+    <div class="dlg"><span class="who">齐人</span><span class="say">「五十八年之君，一夕而逝。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一君之终，牵出齐二十年之乱。</div>
+  <div class="src"><b>史源</b>「秋，齐景公卒。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>十八：群公子出奔</h2><span class="when">冬十月</span></div>
+  <div class="scene">
+    <p>公子嘉、驹、黔奔卫。</p>
+    <p>公子鉏、阳生奔鲁。</p>
+    <p>阳生者，后之齐悼公。</p>
+    <div class="dlg"><span class="who">公子阳生</span><span class="say">「出奔，或可复入。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「置群公子于莱」之后，果皆奔。</div>
+  <div class="src"><b>史源</b>「冬十月，公子嘉、公子驹、公子黔奔卫，公子鉏、公子阳生来奔。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>十九：莱人之歌</h2><span class="when">葬后</span></div>
+  <div class="scene">
+    <p>景公死乎不与埋。</p>
+    <p>三军之事乎不与谋。</p>
+    <p>师乎师乎，何党之乎。</p>
+    <div class="dlg"><span class="who">莱人</span><span class="say">「师乎师乎，何党之乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>三句之歌，抵一篇史论。</div>
+  <div class="src"><b>史源</b>「莱人歌之曰：景公死乎不与埋，三军之事乎不与谋。师乎师乎，何党之乎？」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>二十：歌之三哀</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>一哀不得与葬。</p>
+    <p>二哀不得与政。</p>
+    <p>三哀不知所往。</p>
+    <div class="dlg"><span class="who">释者</span><span class="say">「称谥而歌，盖葬后而为也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>史家录此，使制度之坏有人的声音。</div>
+  <div class="src"><b>史源</b>杜注：「称谥，盖葬后而为此歌，哀群公子失所。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>二十一：郑驷秦富而侈</h2><span class="when">郑事</span></div>
+  <div class="scene">
+    <p>驷秦为郑之下大夫（嬖大夫）。</p>
+    <p>富而好侈。</p>
+    <p>富与侈，本非罪。</p>
+    <div class="dlg"><span class="who">郑人</span><span class="say">「驷秦之富，甲于族。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>罪不在富，在「位」。</div>
+  <div class="src"><b>史源</b>「郑驷秦富而侈，嬖大夫也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>二十二：陈卿之车服于其庭</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>常以卿之车、卿之服陈于己庭。</p>
+    <p>车服者，位之标识。</p>
+    <p>以嬖大夫而冒卿之位。</p>
+    <div class="dlg"><span class="who">驷秦</span><span class="say">「卿之车服，吾亦有之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>僭之罪，在「分」之被冒。</div>
+  <div class="src"><b>史源</b>「而常陈卿之车服于其庭。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>二十三：郑人恶而杀之</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>不曰郑伯杀之。</p>
+    <p>不曰郑人讨之。</p>
+    <p>曰「恶而杀之」：杀之者众，其由恶。</p>
+    <div class="dlg"><span class="who">郑人</span><span class="say">「此不可容。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>众怒即刑：法与分两失之证。</div>
+  <div class="src"><b>史源</b>「郑人恶而杀之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>二十四：子思引假乐</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>子思，子产之子国参。</p>
+    <p>引《大雅·假乐》：不解于位，民之攸塈。</p>
+    <p>不懈于位，则民得安息。</p>
+    <div class="dlg"><span class="who">子思</span><span class="say">「不解于位，民之攸塈。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以天子之诗，论一嬖大夫：以小喻大。</div>
+  <div class="src"><b>史源</b>「子思曰：《诗》曰：不解于位，民之攸塈。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>二十五：子思引殷武</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>引《商颂·殷武》：不僭不滥，不敢怠皇。</p>
+    <p>「僭」「滥」与驷秦之陈车服正相对。</p>
+    <p>守分则命以多福。</p>
+    <div class="dlg"><span class="who">子思</span><span class="say">「不僭不滥，不敢怠皇，命以多福。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>位与福相连：此春秋末「位分」之最后申说。</div>
+  <div class="src"><b>史源</b>「《商颂》曰：不僭不滥，不敢怠皇，命以多福。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>二十六：不守其位，能久者鲜</h2><span class="when">同</span></div>
+  <div class="scene">
+    <p>子思之断，只一句。</p>
+    <p>位者，非荣宠之谓，是「分」之谓。</p>
+    <p>不守其分，虽富且宠，不能久。</p>
+    <div class="dlg"><span class="who">子思</span><span class="say">「不守其位，而能久者鲜矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>本年之断，与王生「义之经」相为表里。</div>
+  <div class="src"><b>史源</b>「不守其位，而能久者鲜矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>余波一：荼弑而阳生入</h2><span class="when">哀六年</span></div>
+  <div class="scene">
+    <p>陈乞伪事国、高二子。</p>
+    <p>遂弑晏孺子（荼）。</p>
+    <p>阳生自鲁入，是为悼公。</p>
+    <div class="dlg"><span class="who">陈乞</span><span class="say">「国、高不去，齐政不归陈氏。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>景公之嗣乱，五年而成陈氏之阶。</div>
+  <div class="src"><b>史源</b>哀六年：「陈乞……弑晏孺子。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>余波二：陈氏代齐</h2><span class="when">哀公至战国</span></div>
+  <div class="scene">
+    <p>陈乞之子陈恒（田常）专齐。</p>
+    <p>弑简公，立平公。</p>
+    <p>至田和，遂代齐为诸侯。</p>
+    <div class="dlg"><span class="who">陈恒</span><span class="say">「齐政在陈，何必君？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「卿立君」之极，即「卿代君」。</div>
+  <div class="src"><b>史源</b>哀十四年：「陈恒执公于舒州。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>余波三：晋之余四卿</h2><span class="when">哀五年后</span></div>
+  <div class="scene">
+    <p>范、中行既亡，晋余赵、韩、魏、知。</p>
+    <p>知氏最强，终为三家所灭。</p>
+    <p>晋三分而为诸侯。</p>
+    <div class="dlg"><span class="who">赵鞅</span><span class="say">「四卿并处，终有一并。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>柏人一围，为三家分晋去其一障。</div>
+  <div class="src"><b>史源</b>哀五年后晋事，参《史记·晋世家》。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>晋围柏人，荀寅、士吉射奔齐；王生荐仇、张柳朔死柏人</span></div><div class="tl-item"><em>春</em><span>鲁城毗（经）</span></div><div class="tl-item"><em>夏</em><span>赵鞅伐卫，以范氏之故，遂围中牟；齐侯伐宋（经）</span></div><div class="tl-item"><em>秋九月癸酉</em><span>齐景公杵臼卒；荼以嬖立，国惠子、高昭子受命，群公子置莱</span></div><div class="tl-item"><em>冬十月</em><span>公子嘉、驹、黔奔卫，公子鉏、阳生奔鲁；莱人作歌</span></div><div class="tl-item"><em>冬</em><span>叔还如齐（经）</span></div><div class="tl-item"><em>闰月</em><span>葬齐景公（经）</span></div><div class="tl-item"><em>本年</em><span>郑驷秦陈卿车服于庭，郑人杀之；子思引《假乐》《殷武》</span></div></div></div>
+<div class="after"><b>余波</b><p>['哀六年，陈乞弑晏孺子荼，阳生入齐为悼公；国、高二氏见逐见杀。', '陈氏自此专齐，至田和代齐为诸侯。', '范、中行亡，晋余四卿；知氏最强而终灭，三家分晋。', '张柳朔之死，为《左传》「家臣死节」之最后一例。']</p></div>
+<div class="howto"><b>读法</b><ol><li>先记一句话：王生推荐了自己的仇人去做柏人的邑宰，说「私仇不及公」；那人后来守不住城，就死在那里，说「王生把这件事交给我了，我不能让他失信」。</li><li>再看一个国君：齐景公当了五十八年国君，到死也没立太子。他一病死，儿子们全跑了，莱地的人唱：「景公死了啊，我们不参加埋葬。」</li><li>最后看一辆车：郑国一个下大夫把「卿」才配用的车和衣服摆在自家院子里，郑人把他杀了。子思只说一句：「不守其位，而能久者鲜矣。」</li></ol></div>
+  <div class="foot">本格为《左传》哀公五年，哀卷第五格（ZZ233），故事图三十余幕。本年经六句、传三段：晋围柏人而范中行亡、赵鞅伐卫围中牟、齐景公之死与嗣乱、郑驷秦僭而被杀。断语取王生语「私仇不及公，好不废过，恶不去善，义之经也」。</div>
+</div>
+</body>
+</html>

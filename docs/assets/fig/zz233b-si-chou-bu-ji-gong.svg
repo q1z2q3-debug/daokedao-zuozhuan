@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">私仇不及公，义之经也</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">哀公五年 · 位与分之守</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">一 · 荐</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">不以仇废人</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">二 · 死</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">不以身负言</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">三 · 僭</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">陈卿服而诛</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">三事一义</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">守公者死而义立</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">托嗣于卿则国乱</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">车服即分不可冒</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">不守其位者不久</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">柏人</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">王生荐仇，柳朔死节</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">私仇不及公</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">齐嗣</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">嬖荼立，群公子奔莱</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">莱人三句之歌</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">兼读：《诗·假乐》不解于位；《诗·殷武》不僭不滥；《论语》敬而无失；《孟子》不揣其本。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">私仇不及公，义之经也。</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">ZZ233 · 哀公五年</text>
+</svg>
