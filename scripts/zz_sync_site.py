@@ -50,6 +50,9 @@ def main():
     # 2 chars（连同括号内分卷说明一起换）
     pat = r'"\d+\.\d 万字（隐 11[^"]*）"'
     new = '"%s 万字（隐 11 + 桓 18 + 庄 32 + 闵 2 + 僖 33 + 文 18 + 宣 18 + 成 18 全卷 + %s）"' % (a.chars_num, a.tail)
+    if "定" not in a.tail:
+        mid = "襄 31 + 昭 32 + 定 15 全卷 + "
+        new = new.replace("成 18 全卷 + ", "成 18 全卷 + " + mid, 1)
     s, n2 = re.subn(pat, new, s, count=1)
     assert n2 == 1, "chars 未替换"
     # 兜底：若替换后仍残留「） 万字（…）」重复尾，收紧为一处
