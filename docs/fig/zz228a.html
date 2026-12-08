@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 高仰与卑俯</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>高仰与卑俯</h1>
+    <div class="sub">执玉高卑·子贡断二君之亡·定公薨·雨不克葬·葬定姒</div>
+  </div>
+<div class="meta"><div><b>时</b><span>定公十五年（前495）</span></div><div><b>地</b><span>曲阜·高寝·老丘·胡·漆</span></div><div><b>要</b><span>体与度·骄与替·言与不幸·命与礼</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>前事一：夫子去鲁，子贡从学</h2><span class="when">定公十四年</span></div>
+  <div class="scene">
+    <p>孔子去鲁适卫，弟子从之。</p>
+    <p>子贡端木赐，卫人，敏于言语。</p>
+    <p>定十五年春，子贡在鲁观朝礼。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「赐也，始可与言诗已矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个敏于言语的弟子，看一场朝礼，说中两君之死。</div>
+  <div class="src"><b>史源</b>《史记·孔子世家》系年；定十五年传：「子贡观焉。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>前事二：邾之弱与鲁之衰</h2><span class="when">定公中年</span></div>
+  <div class="scene">
+    <p>邾屡受鲁侵，邾隐公欲结鲁以自安。</p>
+    <p>鲁之政尽在三家，定公拱手而已。</p>
+    <p>两国相朝，一骄一替，而皆无其实。</p>
+    <div class="dlg"><span class="who">邾隐公</span><span class="say">「鲁虽衰，犹可依也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>弱国来朝，强国受朝：皆失其度。</div>
+  <div class="src"><b>史源</b>定十五年：「邾隐公来朝。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>前事三：吴入楚与胡之乘危</h2><span class="when">定公四年至十四年</span></div>
+  <div class="scene">
+    <p>吴入郢，楚几亡。</p>
+    <p>胡国乘机尽俘楚近胡之邑。</p>
+    <p>楚既定，胡又不事楚：结怨在前，失礼在后。</p>
+    <div class="dlg"><span class="who">胡子豹</span><span class="say">「楚方乱，吾可取邑。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>乘人之危者，必受其报。</div>
+  <div class="src"><b>史源</b>「吴之入楚也，胡子尽俘楚邑之近胡者。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>一：邾隐公来朝</h2><span class="when">十五年春正月</span></div>
+  <div class="scene">
+    <p>邾子来朝，行朝礼。</p>
+    <p>朝礼有执玉之节：举玉有度，容止有仪。</p>
+    <p>子贡在旁，观其动作。</p>
+    <div class="dlg"><span class="who">邾隐公</span><span class="say">「愿以玉见鲁君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一礼之始，即为全书礼论之端。</div>
+  <div class="src"><b>史源</b>「十五年春，邾隐公来朝。子贡观焉。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>二：执玉高，其容仰</h2><span class="when">朝礼之际</span></div>
+  <div class="scene">
+    <p>邾子执玉过高。</p>
+    <p>面容上仰，目视高处。</p>
+    <p>高与仰，皆过其度。</p>
+    <div class="dlg"><span class="who">邾隐公</span><span class="say">「（举玉过顶，容仰）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>举玉过高者，自视过高。</div>
+  <div class="src"><b>史源</b>「邾子执玉高，其容仰。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>三：受玉卑，其容俯</h2><span class="when">同刻</span></div>
+  <div class="scene">
+    <p>定公受玉过低。</p>
+    <p>面容下俯，目视地。</p>
+    <p>低与俯，皆不及度。</p>
+    <div class="dlg"><span class="who">鲁定公</span><span class="say">「（受玉极低，容俯）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>受玉过低者，气已不足。</div>
+  <div class="src"><b>史源</b>「公受玉卑，其容俯。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>四：子贡断二君皆有死亡</h2><span class="when">朝罢</span></div>
+  <div class="scene">
+    <p>子贡曰：以礼观之，二君者皆有死亡焉。</p>
+    <p>不占卜，不观星，只观形。</p>
+    <p>形者，心之表；心者，命之主。</p>
+    <div class="dlg"><span class="who">子贡</span><span class="say">「以礼观之，二君者，皆有死亡焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以形观神：礼学成为诊断之术。</div>
+  <div class="src"><b>史源</b>「子贡曰：以礼观之，二君者，皆有死亡焉。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>五：礼为死生存亡之体</h2><span class="when">子贡申说</span></div>
+  <div class="scene">
+    <p>夫礼，死生存亡之体也。</p>
+    <p>左右周旋、进退俯仰，于是乎取之。</p>
+    <p>朝祀丧戎，于是乎观之。</p>
+    <div class="dlg"><span class="who">子贡</span><span class="say">「夫礼，死生存亡之体也。将左右周旋，进退俯仰，于是乎取之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>礼不是外加的规矩，是生命自身的形体。</div>
+  <div class="src"><b>史源</b>「夫礼，死生存亡之体也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>六：皆不度，心已亡</h2><span class="when">申说之二</span></div>
+  <div class="scene">
+    <p>今正月相朝，而两边都不合度。</p>
+    <p>不度者，非仪节之失，是心之失。</p>
+    <p>故曰：心已亡矣。</p>
+    <div class="dlg"><span class="who">子贡</span><span class="say">「今正月相朝，而皆不度，心已亡矣。嘉事不体，何以能久？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>形失则心失，心失则命失。</div>
+  <div class="src"><b>史源</b>「而皆不度，心已亡矣。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>七：高仰为骄，卑俯为替</h2><span class="when">申说之三</span></div>
+  <div class="scene">
+    <p>高而仰，是骄。</p>
+    <p>低而俯，是替（衰颓）。</p>
+    <p>骄近乱，替近疾：两者皆非中。</p>
+    <p>定公为地主，故断其先亡。</p>
+    <div class="dlg"><span class="who">子贡</span><span class="say">「高仰，骄也；卑俯，替也。骄近乱，替近疾。君为主，其先亡乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一岁之内，替者先死：断语有验。</div>
+  <div class="src"><b>史源</b>「高仰，骄也；卑俯，替也……君为主，其先亡乎！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>八：楚灭胡之前因</h2><span class="when">十五年春</span></div>
+  <div class="scene">
+    <p>吴入楚时，胡子尽俘楚近胡之邑。</p>
+    <p>楚既定，胡子豹又不事楚。</p>
+    <p>曰：存亡有命，事楚何为？多取费焉。</p>
+    <div class="dlg"><span class="who">胡子豹</span><span class="say">「存亡有命，事楚何为？多取费焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把不作为说成知命，把失礼说成达观。</div>
+  <div class="src"><b>史源</b>「胡子豹又不事楚，曰：存亡有命……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>九：二月楚灭胡</h2><span class="when">二月辛丑</span></div>
+  <div class="scene">
+    <p>楚子灭胡，以胡子豹归。</p>
+    <p>不杀而俘，留为傀儡。</p>
+    <p>小国一择而两怨，终以亡。</p>
+    <div class="dlg"><span class="who">楚子</span><span class="say">「胡结怨于前，失礼于后，是不可不灭。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以命废礼者，命亦废之。</div>
+  <div class="src"><b>史源</b>「二月，楚灭胡。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>十：鼷鼠食郊牛</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>鼷鼠咬食郊祀之牛，牛死。</p>
+    <p>改卜他牛，郊祀乃行。</p>
+    <p>《春秋》记灾异，此其一。</p>
+    <div class="dlg"><span class="who">太史</span><span class="say">「郊牛既死，当改卜。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>天变与人事并书，是《春秋》常法。</div>
+  <div class="src"><b>史源</b>「鼷鼠食郊牛，牛死，改卜牛。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>十一：五月辛亥郊</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>郊祀行于五月。</p>
+    <p>郊者，祭天于南郊，国之大事。</p>
+    <p>定公将死，而国之大祀不缺。</p>
+    <div class="dlg"><span class="who">有司</span><span class="say">「郊事既毕，然后君有疾。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>礼不以人之将死而废。</div>
+  <div class="src"><b>史源</b>「夏五月辛亥，郊。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>十二：五月壬申，公薨于高寝</h2><span class="when">五月壬申</span></div>
+  <div class="scene">
+    <p>定公薨于高寝：寝者，正寝。</p>
+    <p>去春朝不过数月，子贡之言验。</p>
+    <p>鲁之定公，一代而终，公室益卑。</p>
+    <div class="dlg"><span class="who">定公</span><span class="say">「（薨）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>骄者先乱，替者先病：替者果然先亡。</div>
+  <div class="src"><b>史源</b>「壬申，公薨于高寝。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>十三：仲尼叹赐不幸言而中</h2><span class="when">噩耗至</span></div>
+  <div class="scene">
+    <p>仲尼曰：赐不幸言而中。</p>
+    <p>是使赐为多言者也。</p>
+    <p>不贺其术，而忧其名。</p>
+    <div class="dlg"><span class="who">仲尼</span><span class="say">「赐不幸言而中，是使赐多言者也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>能看准是本事；看准了而无救，是悲哀。</div>
+  <div class="src"><b>史源</b>「仲尼曰：赐不幸言而中，是使赐多言者也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>十四：郑罕达败宋师于老丘</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>郑罕达帅师伐宋。</p>
+    <p>败宋师于老丘。</p>
+    <p>中原之争，已成大国之附。</p>
+    <div class="dlg"><span class="who">罕达</span><span class="say">「宋附晋而郑附楚，此战不可已。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>晋、楚相争之下，宋郑之兵为两家之兵。</div>
+  <div class="src"><b>史源</b>「郑罕达败宋师于老丘。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>十五：齐卫次蘧挐谋救宋</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>齐侯、卫侯次于渠蒢（蘧挐）。</p>
+    <p>谋救宋也。</p>
+    <p>会而不战：存诸侯之名。</p>
+    <div class="dlg"><span class="who">齐侯</span><span class="say">「救宋之名，可以结宋之心。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>春秋末年的会盟，多是议而不战。</div>
+  <div class="src"><b>史源</b>「齐侯、卫侯次于蘧挐，谋救宋也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>十六：邾子来奔丧</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>邾隐公来奔丧。</p>
+    <p>春朝而夏丧，一岁之内两至鲁。</p>
+    <p>执玉高仰之君，今来吊替者之丧。</p>
+    <div class="dlg"><span class="who">邾隐公</span><span class="say">「春朝而夏吊，吾礼不废。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>骄者亦有其礼：骄与无礼，并非一事。</div>
+  <div class="src"><b>史源</b>「邾子来奔丧。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>十七：姒氏卒，不称夫人</h2><span class="when">秋七月壬申</span></div>
+  <div class="scene">
+    <p>姒氏卒：定公之妃、哀公之母。</p>
+    <p>不称夫人，因其一不赴，二不祔。</p>
+    <p>《春秋》以称名定其分。</p>
+    <div class="dlg"><span class="who">史官</span><span class="say">「不赴不祔，则不得称夫人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>此非贬其人，是贬其丧之不成礼。</div>
+  <div class="src"><b>史源</b>「秋七月壬申，姒氏卒。不称夫人，不赴，且不祔也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>十八：日食与滕子会葬</h2><span class="when">八月、九月</span></div>
+  <div class="scene">
+    <p>八月庚辰朔，日有食之。</p>
+    <p>九月，滕子来会葬。</p>
+    <p>天变与丧礼并行，皆书于经。</p>
+    <div class="dlg"><span class="who">滕子</span><span class="say">「诸侯之丧，礼当会葬。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>小国以会葬存其礼，亦以会葬存其国。</div>
+  <div class="src"><b>史源</b>「八月庚辰朔，日有食之。九月，滕子来会葬。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>十九：丁巳葬定公，雨不克葬</h2><span class="when">葬日</span></div>
+  <div class="scene">
+    <p>丁巳，葬我君定公。</p>
+    <p>遇雨，未能完成葬事。</p>
+    <p>不为争一时之便而苟且成礼。</p>
+    <div class="dlg"><span class="who">有司</span><span class="say">「雨大，事不可成，请止。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>遇雨而止，是礼也：礼不因急而废。</div>
+  <div class="src"><b>史源</b>「丁巳，葬我君定公，雨，不克葬。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>二十：戊午日昃乃克葬</h2><span class="when">次日</span></div>
+  <div class="scene">
+    <p>戊午，日下昃，雨止。</p>
+    <p>乃克葬，传曰：礼也。</p>
+    <p>迟一日而礼不失。</p>
+    <div class="dlg"><span class="who">有司</span><span class="say">「日昃可葬，请成事。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>宁可迟一天，也不肯把礼做坏。</div>
+  <div class="src"><b>史源</b>「戊午，日下昃，乃克葬。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>二十一：辛巳葬定姒，不称小君</h2><span class="when">葬定姒之日</span></div>
+  <div class="scene">
+    <p>辛巳，葬定姒。</p>
+    <p>不称小君，因丧礼未成。</p>
+    <p>同一人，卒与葬两处不称：礼不足者，名不予。</p>
+    <div class="dlg"><span class="who">史官</span><span class="say">「不成丧，则不称小君。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>《春秋》之严：名随礼定。</div>
+  <div class="src"><b>史源</b>「辛巳，葬定姒。不称小君，不成丧也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>二十二：冬城漆，不时告</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>冬，城漆。</p>
+    <p>书之，因告庙不及时。</p>
+    <p>连筑城亦须告：礼入于日常。</p>
+    <div class="dlg"><span class="who">有司</span><span class="say">「城成而不时告，是失礼也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一切工程皆须告于祖庙，此即礼之入于日常。</div>
+  <div class="src"><b>史源</b>「冬，城漆。书，不时告也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>余波一：哀公即位与三家专政</h2><span class="when">定公卒后</span></div>
+  <div class="scene">
+    <p>哀公蒋立，年幼。</p>
+    <p>鲁政尽在季孙、叔孙、孟孙。</p>
+    <p>定卷十五格，终于「葬我君定公」。</p>
+    <div class="dlg"><span class="who">季孙</span><span class="say">「新君初立，政在吾家。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>定公一死，公室如小侯：定卷之终，即鲁衰之始。</div>
+  <div class="src"><b>史源</b>哀公元年：「公会吴……。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>余波二：邾隐公之后事</h2><span class="when">哀公年间</span></div>
+  <div class="scene">
+    <p>邾隐公骄而失度，后为鲁所执。</p>
+    <p>哀七年，鲁伐邾，执邾子以归。</p>
+    <p>子贡之断，验于定公，亦验于邾君。</p>
+    <div class="dlg"><span class="who">子贡</span><span class="say">「骄近乱：骄者不独亡其身，亦亡其国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>二君皆亡：一死于疾，一执于鲁。</div>
+  <div class="src"><b>史源</b>哀公七年：「鲁伐邾，执邾子。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>余波三：定卷之终与哀卷之始</h2><span class="when">定公十五年终</span></div>
+  <div class="scene">
+    <p>定卷十五格，起于「元年春王正月」，终于「葬我君定公」。</p>
+    <p>首尾皆是礼，中间皆是失礼。</p>
+    <p>下卷哀公，二十七年，鲁愈弱，而天下愈乱。</p>
+    <div class="dlg"><span class="who">后之读史者</span><span class="say">「定公之世，礼在而政不在：此其所以终。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一章之末，即一卷之末：礼为死生存亡之体，此为定卷之谳。</div>
+  <div class="src"><b>史源</b>定公十五年经传终。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春正月</em><span>邾隐公来朝，执玉高而仰；定公受玉卑而俯</span></div><div class="tl-item"><em>春</em><span>子贡断二君皆有死亡；鼷鼠食郊牛，改卜</span></div><div class="tl-item"><em>二月辛丑</em><span>楚灭胡，以胡子豹归</span></div><div class="tl-item"><em>夏五月辛亥</em><span>郊</span></div><div class="tl-item"><em>五月壬申</em><span>公薨于高寝；仲尼叹「赐不幸言而中」</span></div><div class="tl-item"><em>夏</em><span>郑罕达败宋师于老丘；齐、卫次蘧挐谋救宋；邾子来奔丧</span></div><div class="tl-item"><em>秋七月壬申</em><span>姒氏卒，不称夫人</span></div><div class="tl-item"><em>八月庚辰朔</em><span>日有食之；九月滕子来会葬</span></div><div class="tl-item"><em>丁巳</em><span>葬定公，雨不克葬；戊午日昃乃克葬；辛巳葬定姒</span></div><div class="tl-item"><em>冬</em><span>城漆，不时告</span></div></div></div>
+<div class="after"><b>余波</b><p>['哀公元年，哀公即位，鲁政尽归三家；孔子尚在卫。', '哀七年，鲁伐邾，执邾隐公：子贡「骄近乱」之断，验于二君。', '定卷十五格至此终：首尾皆礼，中间皆失礼。', '下卷哀公二十七年，为《左传》最后一卷，亦为春秋之末。']</p></div>
+<div class="howto"><b>读法</b><ol><li>先看两个动作：邾君举玉太高、仰着脸；鲁君接玉太低、低着头。</li><li>再记一句话：「礼，是死生存亡的形体。」身体站不正，心就歪；心歪，命就短。</li><li>最后记一场雨：定公下葬遇雨，宁可等一天，也不肯把礼做坏。</li></ol></div>
+  <div class="foot">本格为《左传》定公十五年，定卷第十五格（ZZ228），故事图 25 幕。本年经十四句、传七段：邾子来朝、楚灭胡、定公薨、老丘之战、姒氏之丧、葬定公、城漆。断语取「夫礼，死生存亡之体也」。此格为定卷之终。</div>
+</div>
+</body>
+</html>

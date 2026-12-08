@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.7.77",
- "count": 227,
+ "version": "0.7.78",
+ "count": 228,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 7146757,
- "section_total": 3178,
+ "full_bytes": 7170134,
+ "section_total": 3192,
  "sections": [
   "章旨",
   "经传",
@@ -35,7 +35,7 @@
   "成公": 18,
   "襄公": 31,
   "昭公": 32,
-  "定公": 14
+  "定公": 15
  },
  "chapters": [
   {
@@ -24678,7 +24678,7 @@
    "pian": "定公",
    "pian_no": 11,
    "zhang_no": "定公14年",
-   "title": "定公·定公14年",
+   "title": "定公·定公十四年",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ227.md",
@@ -24693,91 +24693,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 7115345,
-   "full_end": 7146757,
+   "full_end": 7146761,
    "sections_index": [
     {
      "no": "一、章旨",
      "title": "一、章旨",
-     "start": 7115441,
-     "end": 7117083
+     "start": 7115445,
+     "end": 7117087
     },
     {
      "no": "二、经传",
      "title": "二、经传",
-     "start": 7117083,
-     "end": 7120470
+     "start": 7117087,
+     "end": 7120474
     },
     {
      "no": "三、传文",
      "title": "三、传文",
-     "start": 7120470,
-     "end": 7128613
+     "start": 7120474,
+     "end": 7128617
     },
     {
      "no": "四、校勘",
      "title": "四、校勘",
-     "start": 7128613,
-     "end": 7129403
+     "start": 7128617,
+     "end": 7129407
     },
     {
      "no": "五、字义与句读",
      "title": "五、字义与句读",
-     "start": 7129403,
-     "end": 7130641
+     "start": 7129407,
+     "end": 7130645
     },
     {
      "no": "六、今译",
      "title": "六、今译",
-     "start": 7130641,
-     "end": 7133344
+     "start": 7130645,
+     "end": 7133348
     },
     {
      "no": "七、史要",
      "title": "七、史要",
-     "start": 7133344,
-     "end": 7136068
+     "start": 7133348,
+     "end": 7136072
     },
     {
      "no": "八、三传异同",
      "title": "八、三传异同",
-     "start": 7136068,
-     "end": 7137074
+     "start": 7136072,
+     "end": 7137078
     },
     {
      "no": "九、义理四论与反证",
      "title": "九、义理四论与反证",
-     "start": 7137074,
-     "end": 7139869
+     "start": 7137078,
+     "end": 7139873
     },
     {
      "no": "十、时代之问",
      "title": "十、时代之问",
-     "start": 7139869,
-     "end": 7140860
+     "start": 7139873,
+     "end": 7140864
     },
     {
      "no": "十一、跨典",
      "title": "十一、跨典",
-     "start": 7140860,
-     "end": 7142136
+     "start": 7140864,
+     "end": 7142140
     },
     {
      "no": "十二、存疑",
      "title": "十二、存疑",
-     "start": 7142136,
-     "end": 7143176
+     "start": 7142140,
+     "end": 7143180
     },
     {
      "no": "十三、双卡",
      "title": "十三、双卡",
-     "start": 7143176,
-     "end": 7144285
+     "start": 7143180,
+     "end": 7144289
     },
     {
      "no": "十四、少年读",
      "title": "十四、少年读",
-     "start": 7144285,
-     "end": 7146757
+     "start": 7144289,
+     "end": 7146761
+    }
+   ]
+  },
+  {
+   "id": "ZZ228",
+   "slug": "zz228",
+   "pian": "定公",
+   "pian_no": 11,
+   "zhang_no": "定公15年",
+   "title": "定公·定公15年",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ228.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ228.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz228.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz228.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz228a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz228a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz228b-li-wei-si-sheng-cun-wang-zhi-ti.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz228b-li-wei-si-sheng-cun-wang-zhi-ti.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 7146761,
+   "full_end": 7170134,
+   "sections_index": [
+    {
+     "no": "一、章旨",
+     "title": "一、章旨",
+     "start": 7146857,
+     "end": 7148588
+    },
+    {
+     "no": "二、经传",
+     "title": "二、经传",
+     "start": 7148588,
+     "end": 7150332
+    },
+    {
+     "no": "三、传文",
+     "title": "三、传文",
+     "start": 7150332,
+     "end": 7154973
+    },
+    {
+     "no": "四、校勘",
+     "title": "四、校勘",
+     "start": 7154973,
+     "end": 7155668
+    },
+    {
+     "no": "五、字义与句读",
+     "title": "五、字义与句读",
+     "start": 7155668,
+     "end": 7156777
+    },
+    {
+     "no": "六、今译",
+     "title": "六、今译",
+     "start": 7156777,
+     "end": 7158403
+    },
+    {
+     "no": "七、史要",
+     "title": "七、史要",
+     "start": 7158403,
+     "end": 7160058
+    },
+    {
+     "no": "八、三传异同",
+     "title": "八、三传异同",
+     "start": 7160058,
+     "end": 7160936
+    },
+    {
+     "no": "九、义理四论与反证",
+     "title": "九、义理四论与反证",
+     "start": 7160936,
+     "end": 7163934
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 7163934,
+     "end": 7164924
+    },
+    {
+     "no": "十一、跨典",
+     "title": "十一、跨典",
+     "start": 7164924,
+     "end": 7166135
+    },
+    {
+     "no": "十二、存疑",
+     "title": "十二、存疑",
+     "start": 7166135,
+     "end": 7167036
+    },
+    {
+     "no": "十三、双卡",
+     "title": "十三、双卡",
+     "start": 7167036,
+     "end": 7167947
+    },
+    {
+     "no": "十四、少年读",
+     "title": "十四、少年读",
+     "start": 7167947,
+     "end": 7170134
     }
    ]
   }
