@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 进退无谤</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>进退无谤</h1>
+    <div class="sub">骤谏而不改·降食而不济·一使而质验·围城一问君子</div>
+  </div>
+<div class="meta"><div><b>年</b><span>鲁哀公二十年·前475</span></div><div><b>卷</b><span>哀公·第二十</span></div><div><b>格</b><span>ZZ248</span></div><div><b>断语</b><span>进不见恶，退无谤言</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>齐人征会</h2><span class="when">二十年春</span></div>
+  <div class="scene">
+    <p>霸</p>
+    <p>主</p>
+    <p>召</p>
+    <p>会</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「二十年春，齐人来征会」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>会于廪丘</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>为郑谋伐晋</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>郑</p>
+    <p>为</p>
+    <p>名</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「为郑故，谋伐晋」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>谋成于会</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>郑人辞诸侯</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>小</p>
+    <p>国</p>
+    <p>自</p>
+    <p>守</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「郑人辞诸侯」</span></div>
+    <div class="dlg"><span class="who">传</span><span class="say">「秋，师还」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一辞而众谋空</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>庆忌骤谏</h2><span class="when">其年</span></div>
+  <div class="scene">
+    <p>屡</p>
+    <p>谏</p>
+    <p>其</p>
+    <p>君</p>
+    <div class="dlg"><span class="who">庆忌</span><span class="say">「不改，必亡」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>言已尽而君不听</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>弗听</h2><span class="when">其年</span></div>
+  <div class="scene">
+    <p>谏</p>
+    <p>之</p>
+    <p>废</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「弗听」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>言尽则去</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>出居于艾遂适楚</h2><span class="when">其年</span></div>
+  <div class="scene">
+    <p>不</p>
+    <p>与</p>
+    <p>同</p>
+    <p>亡</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「出居于艾，遂适楚」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>去其国</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>请归平越</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>去</p>
+    <p>而</p>
+    <p>复</p>
+    <p>返</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「闻越将伐吴，冬，请归平越，遂归」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>赴难而不避死</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>欲除不忠以说于越</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>刃</p>
+    <p>自</p>
+    <p>救</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「欲除不忠者以说于越」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>除人者先被目为不忠</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>吴人杀之</h2><span class="when">冬</span></div>
+  <div class="scene">
+    <p>自</p>
+    <p>去</p>
+    <p>其</p>
+    <p>忠</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「吴人杀之」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>吴之最后一人去</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>越围吴</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>吴</p>
+    <p>亡</p>
+    <p>之</p>
+    <p>始</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「十一月，越围吴」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>围城</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>赵孟降于丧食</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>礼</p>
+    <p>之</p>
+    <p>外</p>
+    <p>有</p>
+    <p>事</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「赵孟降于丧食」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一降而楚隆问</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>三年之丧亲昵之极</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>察</p>
+    <p>其</p>
+    <p>微</p>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「三年之丧，亲昵之极也。主又降之，无乃有故乎」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一问得其事</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>好恶同之</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>黄</p>
+    <p>池</p>
+    <p>之</p>
+    <p>质</p>
+    <div class="dlg"><span class="who">赵孟</span><span class="say">「黄池之役，先主与吴王有质，曰：好恶同之」</span></div>
+    <div class="dlg"><span class="who">赵孟</span><span class="say">「非晋之所能及也，吾是以为降」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>力不足而礼可尽</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>请尝之</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>谋</p>
+    <p>之</p>
+    <p>生</p>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「若使吴王知之，若何」</span></div>
+    <div class="dlg"><span class="who">赵孟</span><span class="say">「可乎」</span></div>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「请尝之」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>问疑决三步</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>先造于越军</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>借</p>
+    <p>路</p>
+    <p>之</p>
+    <p>辞</p>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「吴犯间上国多矣，闻君亲讨焉」</span></div>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「诸夏之人莫不欣喜，唯恐君志之不从」</span></div>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「请入视之」</span></div>
+    <div class="dlg"><span class="who">传</span><span class="say">「许之」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不入越军则不得入吴</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>寡君之老无恤</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>致</p>
+    <p>辞</p>
+    <p>之</p>
+    <p>体</p>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「寡君之老无恤，使陪臣隆敢展谢其不共」</span></div>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「君之先臣志父得承齐盟，曰：好恶同之」</span></div>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「今君在难，无恤不敢惮劳」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>五者具而辞成</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>拜命之辱</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>受</p>
+    <p>言</p>
+    <p>之</p>
+    <p>礼</p>
+    <div class="dlg"><span class="who">吴王</span><span class="say">「寡人不佞，不能事越，以为大夫忧」</span></div>
+    <div class="dlg"><span class="who">吴王</span><span class="say">「拜命之辱」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不以君自居</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>一箪珠</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>亡</p>
+    <p>国</p>
+    <p>之</p>
+    <p>遗</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「与之一箪珠，使问赵孟」</span></div>
+    <div class="dlg"><span class="who">吴王</span><span class="say">「句践将生忧寡人，寡人死之不得矣」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>自知其亡</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>溺人必笑</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>强</p>
+    <p>欢</p>
+    <div class="dlg"><span class="who">吴王</span><span class="say">「溺人必笑，吾将有问也」</span></div>
+    <div class="dlg"><span class="who">吴王</span><span class="say">「史黯何以得为君子」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>围城中问名</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>进不见恶退无谤言</h2><span class="when">十一月</span></div>
+  <div class="scene">
+    <p>君</p>
+    <p>子</p>
+    <p>之</p>
+    <p>实</p>
+    <div class="dlg"><span class="who">楚隆</span><span class="say">「黯也进不见恶，退无谤言」</span></div>
+    <div class="dlg"><span class="who">吴王</span><span class="say">「宜哉」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>名定于敌国之叹</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>前475·春</em><span>齐人征会；夏会于廪丘，为郑谋伐晋</span></div><div class="tl-item"><em>秋</em><span>郑人辞诸侯，师还</span></div><div class="tl-item"><em>其年</em><span>庆忌骤谏「不改必亡」，出居艾、适楚；冬请归平越，欲除不忠，吴人杀之</span></div><div class="tl-item"><em>十一月</em><span>越围吴；赵孟降于丧食，述黄池之质</span></div><div class="tl-item"><em>十一月</em><span>楚隆先造越军而后入吴，吴王拜稽首、赠一箪珠，问史黯</span></div><div class="tl-item"><em>十一月</em><span>答「进不见恶，退无谤言」，王曰宜哉</span></div></div></div>
+<div class="after"><b>余波</b><p>[('会', '一辞而众谋空'), ('谏', '言尽则去，去而复归'), ('质', '好恶同之，验于一使'), ('名', '君子定于敌口')]</p></div>
+<div class="howto"><b>读法</b><ol><li>三</li><li>人</li><li>并</li><li>列</li><li>：</li><li>进</li><li>太</li><li>急</li><li>者</li><li>死</li><li>，</li><li>退</li><li>太</li><li>苦</li><li>者</li><li>尽</li><li>礼</li><li>，</li><li>进</li><li>退</li><li>皆</li><li>安</li><li>者</li><li>得</li><li>名</li><li>。</li></ol></div>
+  <div class="foot">润泽说 道可道之左传 · ZZ248 · 哀公二十年</div>
+</div>
+</body>
+</html>
