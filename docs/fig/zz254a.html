@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 无竞惟人</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>无竞惟人</h1>
+    <div class="sub">四国纳卫而众勿纳·宋大尹之乱·子赣对以弓</div>
+  </div>
+<div class="meta"><div><b>年</b><span>鲁哀公二十六年·前469</span></div><div><b>卷</b><span>哀公·第二十六</span></div><div><b>格</b><span>ZZ254</span></div><div><b>断语</b><span>无竞惟人，四方其顺之</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>叔孙舒会越宋纳卫侯</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>四</p>
+    <p>国</p>
+    <p>共</p>
+    <p>一</p>
+    <p>纳</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「叔孙舒帅师会越皋如、后庸、宋乐茷纳卫侯」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君之出入皆在大国手</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>君愎而虐少待之</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>民</p>
+    <p>为</p>
+    <p>器</p>
+    <div class="dlg"><span class="who">懿子</span><span class="say">「君愎而虐，少待之，必毒于民，乃睦于子矣」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不救民而用民之怨</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>掘褚师定子之墓焚之</h2><span class="when">师侵外州</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>泄</p>
+    <p>怨</p>
+    <p>为</p>
+    <p>政</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「师侵外州，大获。出御之，大败。掘褚师定子之墓，焚之于平庄之上」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君未入而先辱其臣之墓</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>子将大灭卫乎抑纳君而已</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>问</p>
+    <p>探</p>
+    <p>意</p>
+    <div class="dlg"><span class="who">文子</span><span class="say">「子将大灭卫乎，抑纳君而已乎」</span></div>
+    <div class="dlg"><span class="who">皋如</span><span class="say">「寡君之命无他，纳卫君而已」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>越不贪，名实兼得</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>致众而问众曰勿纳</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>众</p>
+    <p>为</p>
+    <p>辞</p>
+    <div class="dlg"><span class="who">文子</span><span class="say">「君以蛮夷伐国，国几亡矣，请纳之」</span></div>
+    <div class="dlg"><span class="who">众</span><span class="say">「勿纳」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>纳之事其阻不在外在内</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>请自北门出众曰勿出</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>身</p>
+    <p>试</p>
+    <p>众</p>
+    <div class="dlg"><span class="who">文子</span><span class="say">「弥牟亡而有益，请自北门出」</span></div>
+    <div class="dlg"><span class="who">众</span><span class="say">「勿出」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>众所拒者君，所留者相</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>重赂越人申开守陴而纳公公不敢入</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>纳</p>
+    <p>之</p>
+    <p>虚</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「重赂越人，申开守陴而纳公，公不敢入」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>四国纳之而公不敢入</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>立悼公南氏相之以城鉏与越</h2><span class="when">师还</span></div>
+  <div class="scene">
+    <p>一</p>
+    <p>纳</p>
+    <p>三</p>
+    <p>易</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「师还，立悼公，南氏相之。以城鉏与越人」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君易、政定、地割</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>令有怨于夫人者报之</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>私</p>
+    <p>怨</p>
+    <p>为</p>
+    <p>政</p>
+    <div class="dlg"><span class="who">出公</span><span class="say">「期则为此……苟有怨于夫人者，报之」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君不君则国不国</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>夺期之币杀其甥之为大子者</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>怒</p>
+    <p>之</p>
+    <p>失</p>
+    <p>次</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「司徒期聘于越，公攻而夺之币……公怒，杀期之甥之为大子者。遂卒于越」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>迁怒至自绝其嗣</div>
+  <div class="src"><b>史源</b>传一</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>宋景公无子畜得与启</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>养</p>
+    <p>代</p>
+    <p>立</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「宋景公无子，取公孙周之子得与启，畜诸公宫，未有立焉」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>乱之根在立之不定</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>大尹称君命以令</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>名</p>
+    <p>行</p>
+    <p>私</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「六卿三族降听政，因大尹以达。大尹常不告，而以其欲称君命以令」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>六卿之权为一介所隔</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>重而无基能无敝乎</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>第</p>
+    <p>二</p>
+    <p>术</p>
+    <div class="dlg"><span class="who">左师</span><span class="say">「纵之，使盈其罪。重而无基，能无敝乎」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不争为上的政争之术</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>卒于连中大尹兴千甲劫六卿盟</h2><span class="when">冬十月辛巳</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>尸</p>
+    <p>为</p>
+    <p>兵</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「大尹兴空泽之士千甲，奉公自空桐入，如沃宫……以甲劫之……盟于少寝之庭，曰：无为公室不利」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>立启、匿丧三日</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>得梦乌集启上必立</h2><span class="when">三日之后</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>梦</p>
+    <p>为</p>
+    <p>据</p>
+    <div class="dlg"><span class="who">得</span><span class="say">「启北首而寝于卢门之外，己为乌而集于其上……余梦美，必立」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>立之争其据为梦</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>祝襄以载书告皇非我</h2><span class="when">将盟</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>内</p>
+    <p>泄</p>
+    <p>谋</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「祝襄以载书告皇非我」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>大尹之谋自载书而泄</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>民与我逐之乎</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>民</p>
+    <p>为</p>
+    <p>断</p>
+    <div class="dlg"><span class="who">皇非我</span><span class="say">「民与我，逐之乎」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>皆归授甲，徇曰救君者</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>众曰无别</h2><span class="when">两徇之后</span></div>
+  <div class="scene">
+    <p>众</p>
+    <p>已</p>
+    <p>辨</p>
+    <p>其</p>
+    <p>伪</p>
+    <div class="dlg"><span class="who">大尹</span><span class="say">「戴氏、皇氏将不利公室，与我者，无忧不富」</span></div>
+    <div class="dlg"><span class="who">众</span><span class="say">「无别」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>众之冷胜于兵</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>我伐公则甚焉</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>讨</p>
+    <p>罪</p>
+    <p>有</p>
+    <p>界</p>
+    <div class="dlg"><span class="who">乐得</span><span class="say">「不可。彼以陵公有罪，我伐公，则甚焉」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>逐大尹而不伐公</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>三族共政无相害也</h2><span class="when">乱定</span></div>
+  <div class="scene">
+    <p>乱</p>
+    <p>之</p>
+    <p>终</p>
+    <div class="dlg"><span class="who">传</span><span class="say">「大尹奉启以奔楚，乃立得。司城为上卿，盟曰：三族共政，无相害也」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>宋乱以共政之盟收</div>
+  <div class="src"><b>史源</b>传二</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>以弓问子赣吾其入乎</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>礼</p>
+    <p>求</p>
+    <p>言</p>
+    <div class="dlg"><span class="who">出公</span><span class="say">「吾其入乎」</span></div>
+    <div class="dlg"><span class="who">子赣</span><span class="say">「臣不识也」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不答而礼不失</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>内不闻献之亲外不闻成之卿</h2><span class="when">私于使者</span></div>
+  <div class="scene">
+    <p>以</p>
+    <p>无</p>
+    <p>对</p>
+    <p>有</p>
+    <div class="dlg"><span class="who">子赣</span><span class="say">「昔成公孙于陈……献公孙于齐……今君再在孙矣，内不闻献之亲，外不闻成之卿，则赐不识所由入也」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>入之无路在无人</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>无竞惟人四方其顺之</h2><span class="when">本年</span></div>
+  <div class="scene">
+    <p>本</p>
+    <p>年</p>
+    <p>之</p>
+    <p>骨</p>
+    <div class="dlg"><span class="who">子赣</span><span class="say">「《诗》曰：无竞惟人，四方其顺之。若得其人，四方以为主，而国于何有」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>强不在力，在得其人</div>
+  <div class="src"><b>史源</b>传三</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>夏五月</em><span>四国纳卫侯；懿子「少待之」；掘褚师定子之墓焚之</span></div><div class="tl-item"><em>本年</em><span>文子致众，众曰勿纳、勿出；赂越而纳，公不敢入；立悼公，城鉏与越</span></div><div class="tl-item"><em>本年</em><span>出公夺期之币、杀其甥，遂卒于越</span></div><div class="tl-item"><em>冬十月</em><span>宋景公卒；大尹劫六卿盟、立启、匿丧三日</span></div><div class="tl-item"><em>本年</em><span>皇非我「民与我」而逐之，众曰「无别」；乐得「伐公则甚焉」；大尹奔楚，立得</span></div><div class="tl-item"><em>本年</em><span>出公以弓问子赣，子赣对「不识」，私论「无竞惟人」</span></div></div></div>
+<div class="after"><b>余波</b><p>[('纳', '四国纳之而众勿纳，君不敢入'), ('立', '宋乱以三族共政之盟收'), ('问', '子赣以「人」断入之有无')]</p></div>
+<div class="howto"><b>读法</b><ol><li>三</li><li>段</li><li>各</li><li>占</li><li>一</li><li>字</li><li>：</li><li>纳</li><li>、</li><li>立</li><li>、</li><li>问</li><li>。</li><li>末</li><li>段</li><li>一</li><li>「</li><li>人</li><li>」</li><li>字</li><li>，</li><li>括</li><li>全</li><li>书</li><li>政</li><li>论</li><li>。</li></ol></div>
+  <div class="foot">润泽说 道可道之左传 · ZZ254 · 哀公二十六年</div>
+</div>
+</body>
+</html>
