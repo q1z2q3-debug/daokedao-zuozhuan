@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 盈必毁</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>盈必毁</h1>
+    <div class="sub">冉求三说而清战胜·艾陵六具死而齐师败·属镂一剑而吴柱折</div>
+  </div>
+<div class="meta"><div><b>时</b><span>哀公十一年（前484）</span></div><div><b>地</b><span>清·稷曲·艾陵·吴宫</span></div><div><b>要</b><span>耻与信·气与死·盈与毁</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一：齐为鄎故伐鲁</h2><span class="when">十一年春</span></div>
+  <div class="scene">
+    <p>齐以鄎之役为辞，使国书、高无㔻伐鲁。</p>
+    <p>师及清。</p>
+    <p>季孙谓其宰冉求：齐师在清，必鲁故也。</p>
+    <div class="dlg"><span class="who">季孙</span><span class="say">「若之何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一问之下，清之战开始。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年：「齐为鄎故，国书、高无㔻帅师伐我，及清。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二：第一说·御诸竟</h2><span class="when">春·鲁廷</span></div>
+  <div class="scene">
+    <p>冉求曰：一子守，二子从公御诸竟。</p>
+    <p>季孙曰：不能。</p>
+    <p>「不能」二字，见三桓已成三政府。</p>
+    <div class="dlg"><span class="who">冉求</span><span class="say">「一子守，二子从公御诸竟。」</span></div>
+    <div class="dlg"><span class="who">季孙</span><span class="say">「不能。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>最正之策，先被「不能」挡回。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">03</span><h2>三：第二说·居封疆之间</h2><span class="when">春·鲁廷</span></div>
+  <div class="scene">
+    <p>冉求退一步：居封疆之间御之。</p>
+    <p>季孙告二子。</p>
+    <p>二子不可。</p>
+  </div>
+  <div class="effect"><b>后果</b>再退一步，仍不可：二家不欲战。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四：第三说·背城而战</h2><span class="when">春·鲁廷</span></div>
+  <div class="scene">
+    <p>冉求曰：君无出，一子帅师，背城而战。</p>
+    <p>「不属者，非鲁人也」——不从战者，逐出「鲁人」之列。</p>
+    <p>又曰：鲁之群室众于齐之兵车，一室敌车优矣。</p>
+    <div class="dlg"><span class="who">冉求</span><span class="say">「不属者，非鲁人也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>把「国战」转为「季氏一家之战」。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五：政在季氏，子之耻也</h2><span class="when">春·鲁廷</span></div>
+  <div class="scene">
+    <p>冉求曰：二子之不欲战也宜，政在季氏。</p>
+    <p>当子之身，齐人伐鲁而不能战，子之耻也。</p>
+    <p>「大不列于诸侯矣」。</p>
+    <div class="dlg"><span class="who">冉求</span><span class="say">「当子之身，齐人伐鲁而不能战，子之耻也，大不列于诸侯矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「耻」字，逼出一战。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>六：俟于党氏之沟</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>季孙使冉求从于朝，俟于党氏之沟。</p>
+    <p>武叔呼而问战。</p>
+    <p>冉求曰：君子有远虑，小人何知。</p>
+    <div class="dlg"><span class="who">武叔</span><span class="say">「问战焉。」</span></div>
+    <div class="dlg"><span class="who">冉求</span><span class="say">「君子有远虑，小人何知？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>自居小人，实讥二子。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>七：是谓我不成丈夫也</h2><span class="when">春·沟上</span></div>
+  <div class="scene">
+    <p>懿子强问之。</p>
+    <p>冉求曰：小人虑材而言，量力而共者也。</p>
+    <p>武叔曰：是谓我不成丈夫也。退而蒐乘。</p>
+    <div class="dlg"><span class="who">武叔</span><span class="say">「是谓我不成丈夫也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一怒而阅兵：二家始出。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>八：两师分将</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>孟孺子泄帅右师，颜羽御，邴泄为右。</p>
+    <p>冉求帅左师，管周父御，樊迟为右。</p>
+    <p>季孙曰：须也弱。冉求曰：就用命焉。</p>
+    <div class="dlg"><span class="who">季孙</span><span class="say">「须也弱。」</span></div>
+    <div class="dlg"><span class="who">冉求</span><span class="say">「就用命焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>右师不欲战，左师欲战：一国之军，两心。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>九：七千甲与三百徒卒</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>季氏之甲七千。</p>
+    <p>冉求以武城人三百为「己徒卒」。</p>
+    <p>老幼守宫，次于雩门之外。五日，右师从之。</p>
+  </div>
+  <div class="effect"><b>后果</b>「五日」二字，见右师之迟。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>十：事充政重，上不能谋</h2><span class="when">春·雩门外</span></div>
+  <div class="scene">
+    <p>公叔务人见守城者而泣。</p>
+    <p>曰：事充政重，上不能谋，士不能死，何以治民？</p>
+    <p>「吾既言之矣，敢不勉乎！」</p>
+    <div class="dlg"><span class="who">公叔务人</span><span class="say">「上不能谋，士不能死，何以治民？吾既言之矣，敢不勉乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先责「上不能谋」，而后以身当其言。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">11</span><h2>十一：战于郊，师不逾沟</h2><span class="when">春·郊</span></div>
+  <div class="scene">
+    <p>师及齐师战于郊，齐师自稷曲。</p>
+    <p>鲁师不逾沟。</p>
+    <p>众非怯，是疑其将。</p>
+  </div>
+  <div class="effect"><b>后果</b>沟在阵前，疑在人心。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>十二：三刻而逾之</h2><span class="when">春·阵前</span></div>
+  <div class="scene">
+    <p>樊迟曰：非不能也，不信子也。</p>
+    <p>请三刻而逾之。</p>
+    <p>如其言，众从之，师入齐军。</p>
+    <div class="dlg"><span class="who">樊迟</span><span class="say">「非不能也，不信子也，请三刻而逾之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「三」立信：令成而后行。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">13</span><h2>十三：右师奔，涉泗</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>右师奔。</p>
+    <p>齐人从之，陈瓘、陈庄涉泗而追。</p>
+    <p>左师入齐军，右师溃于泗上。</p>
+  </div>
+  <div class="effect"><b>后果</b>一国之内，两师两果。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>十四：马不进也</h2><span class="when">春·泗上</span></div>
+  <div class="scene">
+    <p>孟之侧最后入而为殿。</p>
+    <p>抽矢策其马，曰：马不进也。</p>
+    <p>一「马不进」，则「奔」成「殿」。</p>
+    <div class="dlg"><span class="who">孟之侧</span><span class="say">「马不进也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>败将之饰辞，亦是败军之实录。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>十五：谁不如？恶贤？徐步而死</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>林不狃之伍曰：走乎？</p>
+    <p>不狃曰：谁不如？</p>
+    <p>曰：然则止乎？不狃曰：恶贤？</p>
+    <p>于是徐步而死。</p>
+    <div class="dlg"><span class="who">林不狃</span><span class="say">「谁不如？」</span></div>
+    <div class="dlg"><span class="who">林不狃</span><span class="say">「恶贤？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不走不止，只徐步而死：无所适之死。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">16</span><h2>十六：获甲首八十，齐人不能师</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>鲁师获甲首八十。</p>
+    <p>齐人不能成军。</p>
+    <p>宵，谍曰：齐人遁。</p>
+  </div>
+  <div class="effect"><b>后果</b>不以多杀为功，以「不能师」为果。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">17</span><h2>十七：三请追而不许</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>冉有请从之三。</p>
+    <p>季孙弗许。</p>
+    <p>胜而不追，是「留平之地」。</p>
+  </div>
+  <div class="effect"><b>后果</b>弗许者，不欲尽胜：胜尽则怨深。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>十八：我不欲战而能默</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>孟孺子语人：我不如颜羽，而贤于邴泄。</p>
+    <p>子羽锐敏，我不欲战而能默。</p>
+    <p>泄曰：驱之。</p>
+    <div class="dlg"><span class="who">孟孺子</span><span class="say">「我不欲战而能默。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「默」与「驱之」：不欲战之两态。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>十九：汪锜之死，可无殇也</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>公为与其嬖僮汪锜同乘，皆死，皆殡。</p>
+    <p>孔子曰：能执干戈以卫社稷，可无殇也。</p>
+    <p>殇礼之破例，以「事」不以「年」。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「能执干戈以卫社稷，可无殇也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一少年之死，改一礼之断。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>二十：冉有用矛，孔子曰义</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>冉有用矛于齐师，故能入其军。</p>
+    <p>孔子曰：义也。</p>
+    <p>孔子许其事，非许其术。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「义也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「义」字出于「用矛」，不出于「说辞」。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">21</span><h2>廿一：辕颇赋封田</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>陈辕颇为司徒。</p>
+    <p>赋封田以嫁公女。</p>
+    <p>有余，以为己大器。</p>
+  </div>
+  <div class="effect"><b>后果</b>一「余」字，即是「罪」字。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>廿二：器成而具</h2><span class="when">夏·道中</span></div>
+  <div class="scene">
+    <p>国人逐之，故出。</p>
+    <p>道渴，其族辕咺进稻醴、粱糗、腵脯。</p>
+    <p>喜曰：何其给也？对曰：器成而具。</p>
+    <div class="dlg"><span class="who">辕咺</span><span class="say">「器成而具。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「器成」，则「奔」之期已定。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>廿三：何不吾谏？惧先行</h2><span class="when">夏·道中</span></div>
+  <div class="scene">
+    <p>问：何不吾谏？</p>
+    <p>对曰：惧先行。</p>
+    <p>一「惧」字，见其族之明。</p>
+    <div class="dlg"><span class="who">辕咺</span><span class="say">「惧先行。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>谏之不行，在「先逐」之惧。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">24</span><h2>廿四：会吴伐齐，克博至嬴</h2><span class="when">夏五月</span></div>
+  <div class="scene">
+    <p>为郊战故，公会吴子伐齐。</p>
+    <p>五月克博，壬申，至于嬴。</p>
+    <p>吴之四军：中军从王，胥门巢上军，王子姑曹下军，展如右军。</p>
+  </div>
+  <div class="effect"><b>后果</b>鲁以郊战之仇，借吴之兵。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">25</span><h2>廿五：齐之三军</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>齐国书将中军。</p>
+    <p>高无㔻将上军，宗楼将下军。</p>
+    <p>齐之三军，将皆世卿。</p>
+  </div>
+  <div class="effect"><b>后果</b>三卿三军，而政在陈氏。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>廿六：尔死，我必得志</h2><span class="when">夏·军前</span></div>
+  <div class="scene">
+    <p>陈僖子谓其弟书：尔死，我必得志。</p>
+    <p>以一弟之死，为一家得志之资。</p>
+    <p>此语出，则齐军之「死」已成「政争之具」。</p>
+    <div class="dlg"><span class="who">陈僖子</span><span class="say">「尔死，我必得志。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>齐之败，先败于陈氏之志。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>廿七：相厉、御国子</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>宗子阳与闾丘明相厉（相勉以死）。</p>
+    <p>桑掩胥御国子。</p>
+    <p>公孙夏曰：二子必死。</p>
+    <div class="dlg"><span class="who">公孙夏</span><span class="say">「二子必死。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>未战而先相勉以死，气已异。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">28</span><h2>廿八：歌虞殡，具含玉</h2><span class="when">夏·将战</span></div>
+  <div class="scene">
+    <p>公孙夏命其徒歌《虞殡》——送葬之歌。</p>
+    <p>陈子行命其徒具含玉——死者口含之玉。</p>
+    <p>战未起，丧具已备。</p>
+  </div>
+  <div class="effect"><b>后果</b>六具死之首二：歌与玉。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>廿九：人寻约，吴发短</h2><span class="when">夏·将战</span></div>
+  <div class="scene">
+    <p>公孙挥命其徒：每人八尺绳。</p>
+    <p>曰：吴发短。</p>
+    <p>绳以备缚，亦以自系。</p>
+    <div class="dlg"><span class="who">公孙挥</span><span class="say">「人寻约，吴发短。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>第三具：绳。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>三十：三战必死，赠琴为别</h2><span class="when">夏·将战</span></div>
+  <div class="scene">
+    <p>东郭书曰：三战必死，于此三矣。</p>
+    <p>使问弦多以琴，曰：吾不复见子矣。</p>
+    <p>第四具：琴。</p>
+    <div class="dlg"><span class="who">东郭书</span><span class="say">「吾不复见子矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以琴为别，以言为诀。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>卅一：闻鼓而已，不闻金矣</h2><span class="when">夏·将战</span></div>
+  <div class="scene">
+    <p>陈书曰：此行也，吾闻鼓而已，不闻金矣。</p>
+    <p>鼓进金退：不闻金，即不还。</p>
+    <p>第五具：言。</p>
+    <div class="dlg"><span class="who">陈书</span><span class="say">「吾闻鼓而已，不闻金矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>六具死毕：齐军之心已尽。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">32</span><h2>卅二：战于艾陵，大败齐师</h2><span class="when">甲戌</span></div>
+  <div class="scene">
+    <p>展如败高子，国子败胥门巢。</p>
+    <p>王卒助之，大败齐师。</p>
+    <p>获国书、公孙夏、闾丘明、陈书、东郭书。</p>
+  </div>
+  <div class="effect"><b>后果</b>一助而定：吴之「王卒」为胜负之枢。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年经、传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">33</span><h2>卅三：革车八百，甲首三千</h2><span class="when">甲戌后</span></div>
+  <div class="scene">
+    <p>革车八百乘，甲首三千。</p>
+    <p>以献于公——献捷之礼。</p>
+    <p>鲁为「下国」，而受此献。</p>
+  </div>
+  <div class="effect"><b>后果</b>献捷于鲁，是吴「以鲁为与」之示。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">34</span><h2>卅四：叔孙从司马</h2><span class="when">将战</span></div>
+  <div class="scene">
+    <p>吴王呼叔孙：而事何也？</p>
+    <p>对曰：从司马。</p>
+    <p>王赐之甲、剑铍，曰：奉尔君事，敬无废命。</p>
+    <div class="dlg"><span class="who">吴王</span><span class="say">「而事何也？」</span></div>
+    <div class="dlg"><span class="who">叔孙</span><span class="say">「从司马。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>鲁卿从吴司马：鲁军属吴之实。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">35</span><h2>卅五：子贡代对</h2><span class="when">将战</span></div>
+  <div class="scene">
+    <p>叔孙未能对。</p>
+    <p>卫赐（子贡）进曰：州仇奉甲从君而拜。</p>
+    <p>一句而成礼：辞令之敏。</p>
+    <div class="dlg"><span class="who">子贡</span><span class="say">「州仇奉甲从君而拜。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>代对而礼成，见辞之重。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">36</span><h2>卅六：归国子之元</h2><span class="when">战后</span></div>
+  <div class="scene">
+    <p>公使大史固归国子之元。</p>
+    <p>置新箧，褽以玄纁，加组带。</p>
+    <p>置书曰：天若不识不衷，何以使下国？</p>
+    <div class="dlg"><span class="who">鲁公之书</span><span class="say">「天若不识不衷，何以使下国？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「天」为辞：谦亦傲。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">37</span><h2>卅七：是豢吴也夫</h2><span class="when">秋前</span></div>
+  <div class="scene">
+    <p>吴将伐齐，越子率众以朝，王及列士皆有馈赂。</p>
+    <p>吴人皆喜，惟子胥惧。</p>
+    <p>曰：是豢吴也夫！</p>
+    <div class="dlg"><span class="who">伍子胥</span><span class="say">「是豢吴也夫！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「皆喜」之时，即「可惧」之时。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">38</span><h2>卅八：心腹之疾与石田</h2><span class="when">秋前·吴廷</span></div>
+  <div class="scene">
+    <p>谏曰：越在我，心腹之疾也。</p>
+    <p>得志于齐，犹获石田也，无所用之。</p>
+    <p>「越不为沼，吴其泯矣」。</p>
+    <div class="dlg"><span class="who">伍子胥</span><span class="say">「得志于齐，犹获石田也，无所用之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「近」为急：远地之得无用。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">39</span><h2>卅九：必遗类焉者未之有也</h2><span class="when">秋前·吴廷</span></div>
+  <div class="scene">
+    <p>使医除疾，而曰「必遗类焉」者，未之有也。</p>
+    <p>引《盘庚》：颠越不共，则劓殄无遗育。</p>
+    <p>「是商所以兴也」。</p>
+    <div class="dlg"><span class="who">伍子胥</span><span class="say">「使医除疾，而曰必遗类焉者，未之有也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>除疾必尽根：以医喻政。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">40</span><h2>四十：属其子于鲍氏</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>吴王弗听。</p>
+    <p>子胥使于齐，属其子于鲍氏，为王孙氏。</p>
+    <p>反役，王闻之。</p>
+  </div>
+  <div class="effect"><b>后果</b>「存其祀」之举，成一「自疑」之证。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">41</span><h2>四一：赐之属镂以死</h2><span class="when">秋·吴宫</span></div>
+  <div class="scene">
+    <p>王使赐之属镂以死。</p>
+    <p>一剑而吴之柱折。</p>
+    <p>子胥将死，不作怨语。</p>
+  </div>
+  <div class="effect"><b>后果</b>忠而近愚：不去，故死。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">42</span><h2>四二：树吾墓槚</h2><span class="when">秋·将死</span></div>
+  <div class="scene">
+    <p>曰：树吾墓槚，槚可材也，吴其亡乎！</p>
+    <p>三年，其始弱矣。</p>
+    <p>以「材」计「年」：三年成材，三年始弱。</p>
+    <div class="dlg"><span class="who">伍子胥</span><span class="say">「树吾墓槚，槚可材也，吴其亡乎！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以墓为时之标：预见之死。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">43</span><h2>四三：盈必毁，天之道也</h2><span class="when">秋·将死</span></div>
+  <div class="scene">
+    <p>盈必毁，天之道也。</p>
+    <p>盈者必毁，非天之怒，是势之常。</p>
+    <p>此语可概全年：齐盈而败，吴盈而亡征，鲁胜而以为祸。</p>
+    <div class="dlg"><span class="who">伍子胥</span><span class="say">「盈必毁，天之道也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一篇之断语：盛衰以势言。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">44</span><h2>四四：小胜大，祸也</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>季孙命修守备。</p>
+    <p>曰：小胜大，祸也，齐至无日矣。</p>
+    <p>胜而修备：以胜为惧。</p>
+    <div class="dlg"><span class="who">季孙</span><span class="say">「小胜大，祸也。齐至无日矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>不庆胜而备败：与「盈必毁」同调。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">45</span><h2>四五：鸟则择木</h2><span class="when">冬·卫</span></div>
+  <div class="scene">
+    <p>孔文子将攻太叔疾，访于仲尼。</p>
+    <p>仲尼曰：胡簋之事，尝学之矣；甲兵之事，未之闻也。</p>
+    <p>退，命驾而行，曰：鸟则择木，木岂能择鸟？</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「鸟则择木，木岂能择鸟？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「去」之权在鸟，不在木。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">46</span><h2>四六：三发而不对</h2><span class="when">冬·鲁</span></div>
+  <div class="scene">
+    <p>季孙欲以田赋，使冉有访诸仲尼。</p>
+    <p>仲尼曰：丘不识也。三发，不对。</p>
+    <p>私于冉有曰：施取其厚，事举其中，敛从其薄。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「施取其厚，事举其中，敛从其薄。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以不对为对：三不足之说。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">47</span><h2>四七：贪冒无厌，虽田赋亦不足</h2><span class="when">冬·鲁</span></div>
+  <div class="scene">
+    <p>若不度于礼，而贪冒无厌，则虽以田赋，将又不足。</p>
+    <p>「周公之典在」——法有典，不必问。</p>
+    <p>「弗听」。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「若不度于礼，而贪冒无厌，则虽以田赋，将又不足。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>足不在加，在节：此为田赋之答。</div>
+  <div class="src"><b>史源</b>《左传》哀十一年传。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>齐伐鲁及清；冉求三说，季孙背城而战</span></div><div class="tl-item"><em>春</em><span>战于郊：三刻逾沟、右师奔、林不狃徐步而死、汪锜死</span></div><div class="tl-item"><em>夏</em><span>陈辕颇出奔郑，「器成而具」</span></div><div class="tl-item"><em>夏五月</em><span>公会吴伐齐，克博至嬴；齐将六具死</span></div><div class="tl-item"><em>甲戌</em><span>战于艾陵，齐师败绩，获国书等五将，献捷于鲁</span></div><div class="tl-item"><em>秋</em><span>子胥谏「豢吴」不听，属子于鲍氏，赐属镂死，言「盈必毁」</span></div><div class="tl-item"><em>秋</em><span>季孙修守备：小胜大，祸也</span></div><div class="tl-item"><em>冬</em><span>卫太叔疾出奔宋；孔子「鸟则择木」；季孙田赋之访，三不对</span></div></div></div>
+<div class="after"><b>余波</b><p>此年之后：哀十二年吴复伐齐、鲁用田赋；哀十三年吴、晋争盟于黄池，越入吴，子胥之言「三年其始弱」遂验；哀十四年齐陈恒弑简公，陈氏代齐之势成；哀十六年孔子卒。清、艾陵二役，为哀卷兵事之极，自此吴、齐皆衰，而齐之内政归陈氏、鲁之内政归季氏。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读经八句：齐三、兵二，知此年主轴为「齐—鲁—吴」三角。</li><li>清之战读「说辞」：冉求三说，以退为进，以「政在季氏」与「耻」二字逼战；再读「三刻逾沟」，知令不行多因「不信」。</li><li>艾陵读「六具死」：歌、玉、绳、琴、言——战未起而丧已备，齐之败先败于心。</li><li>子胥一节读「三喻」：豢吴、石田、遗类；末以「盈必毁」收，知盛衰以势言。</li><li>田赋一节读「三不对」：不对即对；施厚、事中、敛薄三语，是孔子之「赋纲」。</li></ol></div>
+  <div class="foot">《左传》哀公十一年｜经八句·传七段｜断语：盈必毁，天之道也</div>
+</div>
+</body>
+</html>

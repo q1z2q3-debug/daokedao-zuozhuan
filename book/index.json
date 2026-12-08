@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.7.89",
- "count": 238,
+ "version": "0.7.90",
+ "count": 239,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 7553720,
- "section_total": 3332,
+ "full_bytes": 7610942,
+ "section_total": 3346,
  "sections": [
   "章旨",
   "经传",
@@ -36,7 +36,7 @@
   "襄公": 31,
   "昭公": 32,
   "定公": 15,
-  "哀公": 10
+  "哀公": 11
  },
  "chapters": [
   {
@@ -25878,7 +25878,7 @@
    "pian": "哀公",
    "pian_no": 12,
    "zhang_no": "哀公10年",
-   "title": "哀公·哀公10年",
+   "title": "哀公·哀公十年",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ238.md",
@@ -25893,91 +25893,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 7524430,
-   "full_end": 7553720,
+   "full_end": 7553721,
    "sections_index": [
     {
      "no": "一、章旨",
      "title": "一、章旨",
-     "start": 7524766,
-     "end": 7526657
+     "start": 7524767,
+     "end": 7526658
     },
     {
      "no": "二、经传",
      "title": "二、经传",
-     "start": 7526657,
-     "end": 7528146
+     "start": 7526658,
+     "end": 7528147
     },
     {
      "no": "三、传文",
      "title": "三、传文",
-     "start": 7528146,
-     "end": 7534074
+     "start": 7528147,
+     "end": 7534075
     },
     {
      "no": "四、校勘",
      "title": "四、校勘",
-     "start": 7534074,
-     "end": 7535190
+     "start": 7534075,
+     "end": 7535191
     },
     {
      "no": "五、字义与句读",
      "title": "五、字义与句读",
-     "start": 7535190,
-     "end": 7535781
+     "start": 7535191,
+     "end": 7535782
     },
     {
      "no": "六、今译",
      "title": "六、今译",
-     "start": 7535781,
-     "end": 7536733
+     "start": 7535782,
+     "end": 7536734
     },
     {
      "no": "七、史要",
      "title": "七、史要",
-     "start": 7536733,
-     "end": 7538916
+     "start": 7536734,
+     "end": 7538917
     },
     {
      "no": "八、三传异同",
      "title": "八、三传异同",
-     "start": 7538916,
-     "end": 7540213
+     "start": 7538917,
+     "end": 7540214
     },
     {
      "no": "九、义理四论与反证",
      "title": "九、义理四论与反证",
-     "start": 7540213,
-     "end": 7544595
+     "start": 7540214,
+     "end": 7544596
     },
     {
      "no": "十、时代之问",
      "title": "十、时代之问",
-     "start": 7544595,
-     "end": 7546227
+     "start": 7544596,
+     "end": 7546228
     },
     {
      "no": "十一、跨典",
      "title": "十一、跨典",
-     "start": 7546227,
-     "end": 7548244
+     "start": 7546228,
+     "end": 7548245
     },
     {
      "no": "十二、存疑",
      "title": "十二、存疑",
-     "start": 7548244,
-     "end": 7549825
+     "start": 7548245,
+     "end": 7549826
     },
     {
      "no": "十三、双卡",
      "title": "十三、双卡",
-     "start": 7549825,
-     "end": 7551504
+     "start": 7549826,
+     "end": 7551505
     },
     {
      "no": "十四、少年读",
      "title": "十四、少年读",
-     "start": 7551504,
-     "end": 7553720
+     "start": 7551505,
+     "end": 7553721
+    }
+   ]
+  },
+  {
+   "id": "ZZ239",
+   "slug": "zz239",
+   "pian": "哀公",
+   "pian_no": 12,
+   "zhang_no": "哀公11年",
+   "title": "哀公·哀公11年",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ239.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ239.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz239.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz239.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz239a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz239a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz239b-ying-bi-hui.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz239b-ying-bi-hui.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 7553721,
+   "full_end": 7610942,
+   "sections_index": [
+    {
+     "no": "一、章旨",
+     "title": "一、章旨",
+     "start": 7554126,
+     "end": 7557464
+    },
+    {
+     "no": "二、经传",
+     "title": "二、经传",
+     "start": 7557464,
+     "end": 7564153
+    },
+    {
+     "no": "三、传文",
+     "title": "三、传文",
+     "start": 7564153,
+     "end": 7582433
+    },
+    {
+     "no": "四、校勘",
+     "title": "四、校勘",
+     "start": 7582433,
+     "end": 7584104
+    },
+    {
+     "no": "五、字义与句读",
+     "title": "五、字义与句读",
+     "start": 7584104,
+     "end": 7585211
+    },
+    {
+     "no": "六、今译",
+     "title": "六、今译",
+     "start": 7585211,
+     "end": 7591340
+    },
+    {
+     "no": "七、史要",
+     "title": "七、史要",
+     "start": 7591340,
+     "end": 7595264
+    },
+    {
+     "no": "八、三传异同",
+     "title": "八、三传异同",
+     "start": 7595264,
+     "end": 7596215
+    },
+    {
+     "no": "九、义理四论与反证",
+     "title": "九、义理四论与反证",
+     "start": 7596215,
+     "end": 7600692
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 7600692,
+     "end": 7601920
+    },
+    {
+     "no": "十一、跨典",
+     "title": "十一、跨典",
+     "start": 7601920,
+     "end": 7603776
+    },
+    {
+     "no": "十二、存疑",
+     "title": "十二、存疑",
+     "start": 7603776,
+     "end": 7605360
+    },
+    {
+     "no": "十三、双卡",
+     "title": "十三、双卡",
+     "start": 7605360,
+     "end": 7607360
+    },
+    {
+     "no": "十四、少年读",
+     "title": "十四、少年读",
+     "start": 7607360,
+     "end": 7610942
     }
    ]
   }
