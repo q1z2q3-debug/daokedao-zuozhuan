@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">哀公八年·吴伐鲁与城下之盟</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">叛臣不助伐乡国，大夫不受城下盟：一年之节，在两「不」字。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">乡</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">不以所恶废乡</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">盟</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">未亏而盟是弃国</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">隙</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">一骂一水皆成兵</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">一线四事</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">宋以曹人诟其殿军而返师灭曹，曹祀遂绝。</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">吴为邾伐鲁：叔孙辄劝之，公山不狃止之，终率而故道险。</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">吴师至泗上，微虎选三百死士，吴王一夕三迁。</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">景伯拒城下之盟，负载造莱门，两不质而吴还。</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">敬</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">必使能</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">敌之口可定一国</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">惧</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">一夕三迁</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">未战而功已成</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">齐以季姬取讙阐，又以季姬归之；鲍牧一语而死：皆小隙成祸。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">君子违，不适仇国</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">不以所恶废乡</text>
+</svg>
