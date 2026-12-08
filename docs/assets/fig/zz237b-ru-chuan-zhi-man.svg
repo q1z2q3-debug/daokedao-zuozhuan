@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">哀公九年·雍丘与邗沟</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">一嬖臣求邑而丧郑师，一条沟通江淮而改兵势：此年之力，在工与数。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">私</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">求邑而外取</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">工</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">迁舍垒合，城邗通沟</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">兆</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">四说一筮而同止</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">一线四事</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">郑许瑕求邑不得而请外取，围宋雍丘，宋皇瑗取郑师。</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">皇瑗每日迁舍，垒合而郑师哭：困敌以工不以力。</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">楚伐陈以陈即吴；吴城邗，沟通江淮，为北争之兵道。</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">晋赵鞅卜救郑，史龟史墨史赵各一说，阳虎筮泰之需，遂止。</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">取</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">使有能者无死</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">取师不尽杀</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">势</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">川满不可游</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">势满则不可犯</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">私欲成国兵，工程代勇力，卜筮证成策：此年无义战，只有势与数。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">如川之满</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">不可游也</text>
+</svg>
