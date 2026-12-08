@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 一死一败一奔</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>一死一败一奔</h1>
+    <div class="sub">董安于自缢·檇李阖闾殒·蒯聩出奔·楚灭顿·诸侯谋救范中行</div>
+  </div>
+<div class="meta"><div><b>时</b><span>定公十四年（前496）</span></div><div><b>地</b><span>绛·潞·百泉·檇李·陉·洮·盂·顿</span></div><div><b>要</b><span>死与诈·法与刀·羞与杀·信与义</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>前事一：上年之盟与安于之请</h2><span class="when">定公十三年</span></div>
+  <div class="scene">
+    <p>董安于请赵鞅先设备，赵鞅不许，只举「始祸者死」。</p>
+    <p>安于曰：与其害于民，宁我独死，请以我说。</p>
+    <p>赵鞅不可。此语未践，而杀机已伏。</p>
+    <div class="dlg"><span class="who">董安于</span><span class="say">「与其害于民，宁我独死，请以我说。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一句话，一年后兑现。</div>
+  <div class="src"><b>史源</b>定公十三年：「安于曰：与其害于民，宁我独死。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>前事二：五子之谋与二氏出奔</h2><span class="when">定公十三年冬</span></div>
+  <div class="scene">
+    <p>荀跞主「刑不钧」之说，奉公伐范、中行。</p>
+    <p>二子伐公，国人助公，二子奔朝歌。</p>
+    <p>赵鞅入绛，盟于公宫：晋之六卿余四。</p>
+    <div class="dlg"><span class="who">荀跞</span><span class="say">「三臣始祸而独逐鞅，刑已不钧矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>二氏既出，朝歌为乱根；此年晋围朝歌，即承此。</div>
+  <div class="src"><b>史源</b>定公十三年：「荀寅、士吉射奔朝歌……赵鞅入于绛，盟于公宫。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>前事三：卫公叔之骄</h2><span class="when">定公十三年</span></div>
+  <div class="scene">
+    <p>卫公叔文子富而能臣，史鰌谓其可免。</p>
+    <p>其子公叔戍骄，史鰌断其必亡。</p>
+    <p>文子卒，卫侯始恶公叔戍，以其富。</p>
+    <div class="dlg"><span class="who">史鰌</span><span class="say">「富而不骄者鲜，吾唯子之见；骄而不亡者，未之有也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>父免子亡，此年果验。</div>
+  <div class="src"><b>史源</b>定公十三年：「戌也骄，其亡乎！」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>一：卫逐公叔之党</h2><span class="when">十四年春</span></div>
+  <div class="scene">
+    <p>卫侯逐公叔戍与其党。</p>
+    <p>赵阳奔宋，公叔戍奔鲁。</p>
+    <p>史鰌之断，至此一见。</p>
+    <div class="dlg"><span class="who">卫侯</span><span class="say">「戍富而骄，留之必乱。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>富而骄者亡：一句预言，一年兑现。</div>
+  <div class="src"><b>史源</b>「十四年春，卫侯逐公叔戍与其党，故赵阳奔宋，戌来奔。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>二：梁婴父恶安于</h2><span class="when">十四年春</span></div>
+  <div class="scene">
+    <p>梁婴父为知氏之嬖臣，忌董安于。</p>
+    <p>谓知文子：不杀安于，赵氏必得晋国。</p>
+    <p>忌不在罪，而在「终为政于赵氏」。</p>
+    <div class="dlg"><span class="who">梁婴父</span><span class="say">「不杀安于，使终为政于赵氏，赵氏必得晋国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先把「将来之患」说成「今日之罪」。</div>
+  <div class="src"><b>史源</b>「梁婴父恶董安于，谓知文子曰……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>三：知文子告赵孟，三步成罪</h2><span class="when">春</span></div>
+  <div class="scene">
+    <p>文子遣使告赵鞅：范、中行虽信为乱，安于则发之。</p>
+    <p>由「发之」推为「与谋乱」。</p>
+    <p>引晋令「始祸者死」，二子已伏罪，请以告。</p>
+    <div class="dlg"><span class="who">知文子</span><span class="say">「安于则发之，是安于与谋乱也。晋国有命，始祸者死。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>先承认二氏有罪，再指安于先发，三步而罪成。</div>
+  <div class="src"><b>史源</b>「文子使告于赵孟曰：范、中行氏虽信为乱，安于则发之……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>四：赵孟患之</h2><span class="when">得告之日</span></div>
+  <div class="scene">
+    <p>赵鞅不愿杀，而不能不杀。</p>
+    <p>不杀则赵氏被讨，杀则失其谋臣。</p>
+    <p>「患之」二字，写尽卿族之主的两难。</p>
+    <div class="dlg"><span class="who">赵鞅</span><span class="say">「杀之则失吾臂，不杀则赵氏受兵。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>主不能保其臣，臣遂自为其主决之。</div>
+  <div class="src"><b>史源</b>「赵孟患之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">08</span><h2>五：安于自缢</h2><span class="when">同月</span></div>
+  <div class="scene">
+    <p>安于曰：我死而晋国宁，赵氏定，将焉用生。</p>
+    <p>人谁不死，吾死莫矣。</p>
+    <p>乃缢而死：一死而两安，其价自定。</p>
+    <div class="dlg"><span class="who">董安于</span><span class="say">「我死而晋国宁，赵氏定，将焉用生？人谁不死，吾死莫矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>乱世之中，人唯一还能做主的事，是给自己的死定价。</div>
+  <div class="src"><b>史源</b>「乃缢而死。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">09</span><h2>六：尸诸市，告于知氏</h2><span class="when">安于死后</span></div>
+  <div class="scene">
+    <p>赵鞅陈其尸于市以示众。</p>
+    <p>告知氏曰：主命戮罪人，安于既伏其罪矣。</p>
+    <p>知伯从赵孟盟，而后赵氏定。</p>
+    <div class="dlg"><span class="who">赵鞅</span><span class="say">「主命戮罪人，安于既伏其罪矣，敢以告。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>杀之不足，暴之于市；暴之不足，报之为「伏罪」。</div>
+  <div class="src"><b>史源</b>「赵孟尸诸市，而告于知氏曰……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>七：祀安于于庙</h2><span class="when">盟后</span></div>
+  <div class="scene">
+    <p>赵氏既定，祀安于于庙。</p>
+    <p>同月之内，一人既为罪人，又为功臣。</p>
+    <p>法与情，在此彻底分裂。</p>
+    <div class="dlg"><span class="who">赵氏后人</span><span class="say">「安于，赵之谋臣，死以定宗，宜配食于庙。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个时代若还能把被法杀死的人供进庙，它就还没有彻底烂完。</div>
+  <div class="src"><b>史源</b>「知伯从赵孟盟，而后赵氏定，祀安于于庙。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>八：顿子背楚绝陈</h2><span class="when">十四年春</span></div>
+  <div class="scene">
+    <p>顿子牂欲事晋。</p>
+    <p>背楚而绝陈之好。</p>
+    <p>小国立于两大之间，一择而两怨。</p>
+    <div class="dlg"><span class="who">顿子牂</span><span class="say">「晋强而远，楚近而暴；事晋或可自存。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>亲晋则楚来，亲楚则晋来；欲两亲，则两国皆来。</div>
+  <div class="src"><b>史源</b>「顿子牂欲事晋，背楚而绝陈好。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">12</span><h2>九：楚陈灭顿</h2><span class="when">二月辛巳</span></div>
+  <div class="scene">
+    <p>楚公子结、陈公孙佗人帅师灭顿。</p>
+    <p>以顿子牂归，不杀而俘。</p>
+    <p>楚以陈之兵制陈之邻。</p>
+    <div class="dlg"><span class="who">楚公子结</span><span class="say">「顿背楚而事晋，是不可不讨。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>大国用兵，常以邻国之兵为兵。</div>
+  <div class="src"><b>史源</b>「二月，楚灭顿……以顿子牂归。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>十：卫北宫结来奔</h2><span class="when">夏</span></div>
+  <div class="scene">
+    <p>北宫结奔鲁，为公叔戍之故。</p>
+    <p>公叔之党，陆续出奔。</p>
+    <p>卫之一逐，逐出数家。</p>
+    <div class="dlg"><span class="who">北宫结</span><span class="say">「公叔既出，吾不可独留。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一党既败，余党皆流。</div>
+  <div class="src"><b>史源</b>「夏，卫北宫结来奔，公叔戍之故也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">14</span><h2>十一：吴伐越，陈于檇李</h2><span class="when">五月</span></div>
+  <div class="scene">
+    <p>吴王阖闾伐越，越子句践御之。</p>
+    <p>两军对阵于檇李。</p>
+    <p>吴师阵整，越人患之。</p>
+    <div class="dlg"><span class="who">句践</span><span class="say">「吴阵严整，不可以力破，当以他术破之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>阵整者难破于力，可破于目。</div>
+  <div class="src"><b>史源</b>「吴伐越，越子句践御之，陈于檇李。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>十二：死士再冲，吴阵不动</h2><span class="when">初战</span></div>
+  <div class="scene">
+    <p>句践使死士两次冲击吴阵。</p>
+    <p>吴师不动，阵脚如铁。</p>
+    <p>力既不能，乃改用目。</p>
+    <div class="dlg"><span class="who">吴人</span><span class="say">「越人再冲而不能再进，其力竭矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>力不胜则谋生：越人之智，自此始。</div>
+  <div class="src"><b>史源</b>「使死士再禽焉，不动。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>十三：罪人三行，属剑于颈</h2><span class="when">决战前</span></div>
+  <div class="scene">
+    <p>句践使罪人排成三行。</p>
+    <p>各以剑架颈，致辞曰：臣奸旗鼓，不敢逃刑，敢归死。</p>
+    <p>辞毕，同时自刭。</p>
+    <div class="dlg"><span class="who">罪人</span><span class="say">「二君有治，臣奸旗鼓，不敏于君之行前，不敢逃刑，敢归死。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>用「死」制造「看」，用「看」制造「隙」。</div>
+  <div class="src"><b>史源</b>「使罪人三行，属剑于颈，而辞曰……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>十四：师属之目，越因伐之</h2><span class="when">自刭之际</span></div>
+  <div class="scene">
+    <p>吴军全军目光聚于自刭之罪人。</p>
+    <p>阵势因之而懈。</p>
+    <p>越子乘机伐之，大败吴师。</p>
+    <div class="dlg"><span class="who">越子</span><span class="say">「彼目在死人，我兵在其阵。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>阵整之破，不破于力，破于目。</div>
+  <div class="src"><b>史源</b>「师属之目，越子因而伐之，大败之。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">18</span><h2>十五：灵姑浮击阖闾，取其一屦</h2><span class="when">吴师既败</span></div>
+  <div class="scene">
+    <p>越大夫灵姑浮以戈击阖闾。</p>
+    <p>伤其将指（大脚趾）。</p>
+    <p>取其一只鞋：霸主之身，至此为战利。</p>
+    <div class="dlg"><span class="who">灵姑浮</span><span class="say">「取其屦，使吴人知王尝败于此。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>霸主之威，化为一只鞋。</div>
+  <div class="src"><b>史源</b>「灵姑浮以戈击阖闾，阖闾伤将指，取其一屦。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>十六：阖闾卒于陉</h2><span class="when">还师途中</span></div>
+  <div class="scene">
+    <p>吴王退兵，至于陉。</p>
+    <p>去檇李仅七里而卒。</p>
+    <p>一代霸主，死于七里之内。</p>
+    <div class="dlg"><span class="who">阖闾</span><span class="say">「吾悔不用子胥之言，今伤于越。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>霸政之末，不在道德，而在身体的脆弱。</div>
+  <div class="src"><b>史源</b>「还，卒于陉，去檇李七里。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>十七：夫差立庭人自警</h2><span class="when">嗣位之后</span></div>
+  <div class="scene">
+    <p>夫差立一人于庭中。</p>
+    <p>凡出入，必令之曰：夫差，而忘越王之杀而父乎？</p>
+    <p>己则对曰：唯，不敢忘。</p>
+    <div class="dlg"><span class="who">庭人</span><span class="say">「夫差，而忘越王之杀而父乎？」</span></div>
+    <div class="dlg"><span class="who">夫差</span><span class="say">「唯，不敢忘！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以人为镜，以耻为粮，三年而报。</div>
+  <div class="src"><b>史源</b>「夫差使人立于庭，苟出入，必谓己曰……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>十八：晋围朝歌，诸侯谋救</h2><span class="when">夏秋之间</span></div>
+  <div class="scene">
+    <p>晋人围朝歌，范、中行在焉。</p>
+    <p>鲁定公会齐侯、卫侯于脾、上梁之间。</p>
+    <p>谋救范、中行氏：名为恤难，实为乱晋。</p>
+    <div class="dlg"><span class="who">齐侯</span><span class="say">「晋之六卿自斗，吾侪可乘其敝。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>晋之内斗，遂成诸侯之利。</div>
+  <div class="src"><b>史源</b>「晋人围朝歌，公会齐侯、卫侯于脾、上梁之间，谋救范、中行氏。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">22</span><h2>十九：析成鲋率狄师袭晋</h2><span class="when">会盟之际</span></div>
+  <div class="scene">
+    <p>析成鲋、小王桃甲率狄师袭晋。</p>
+    <p>战于绛中，不克而还。</p>
+    <p>士鲋奔周，小王桃甲入朝歌。</p>
+    <div class="dlg"><span class="who">析成鲋</span><span class="say">「狄可为兵，晋可袭也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>卿族之争引外族为兵：此晋末之病。</div>
+  <div class="src"><b>史源</b>「析成鲋、小王桃甲率狄师以袭晋，战于绛中，不克而还。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>二十：齐宋会于洮</h2><span class="when">秋</span></div>
+  <div class="scene">
+    <p>齐侯、宋公会于洮。</p>
+    <p>为范氏之故，谋所以救之。</p>
+    <p>诸侯之会，皆以晋乱为机。</p>
+    <div class="dlg"><span class="who">宋公</span><span class="say">「范氏若存，晋不可一；晋不一，宋可安。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>救人之名，行弱人之实。</div>
+  <div class="src"><b>史源</b>「秋，齐侯、宋公会于洮，范氏故也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>二十一：卫侯为南子召宋朝</h2><span class="when">秋，洮之会</span></div>
+  <div class="scene">
+    <p>卫灵公为夫人南子召宋公子朝。</p>
+    <p>会于洮。</p>
+    <p>南子，宋女，与朝有旧：此卫宫之私。</p>
+    <div class="dlg"><span class="who">南子</span><span class="say">「妾愿一见宋朝。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一国之君，为夫人召其旧好，国人为之语。</div>
+  <div class="src"><b>史源</b>「卫侯为夫人南子召宋朝，会于洮。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">25</span><h2>二十二：野人之歌</h2><span class="when">蒯聩过宋野</span></div>
+  <div class="scene">
+    <p>太子蒯聩献盂于齐，路过宋之野。</p>
+    <p>野人歌之：既定尔娄猪，盍归吾艾豭。</p>
+    <p>歌以讥卫宫之私，而辱及太子。</p>
+    <div class="dlg"><span class="who">野人</span><span class="say">「既定尔娄猪，盍归吾艾豭。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一首歌，可以毁一个储君。</div>
+  <div class="src"><b>史源</b>「过宋野。野人歌之曰……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>二十三：蒯聩令戏阳速</h2><span class="when">羞愤之下</span></div>
+  <div class="scene">
+    <p>太子羞之，欲杀南子。</p>
+    <p>谓戏阳速：从我朝少君，我顾，乃杀之。</p>
+    <p>速曰诺。以「顾」为号，是谋之草率。</p>
+    <div class="dlg"><span class="who">蒯聩</span><span class="say">「从我而朝少君，少君见我，我顾，乃杀之。」</span></div>
+    <div class="dlg"><span class="who">戏阳速</span><span class="say">「诺。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以私情行国事，未有不败。</div>
+  <div class="src"><b>史源</b>「大子羞之，谓戏阳速曰……」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>二十四：三顾而速不进</h2><span class="when">朝夫人之时</span></div>
+  <div class="scene">
+    <p>太子朝夫人，三顾示意。</p>
+    <p>速三次皆不进。</p>
+    <p>夫人见太子之色，疑之。</p>
+    <div class="dlg"><span class="who">蒯聩</span><span class="say">「（三顾）」</span></div>
+    <div class="dlg"><span class="who">速</span><span class="say">「（不进）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>「羞」遇到「义」：一个肯为羞杀人，一个不肯为诺杀人。</div>
+  <div class="src"><b>史源</b>「乃朝夫人。夫人见大子，大子三顾，速不进。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">28</span><h2>二十五：夫人啼走，公执手登台</h2><span class="when">事发</span></div>
+  <div class="scene">
+    <p>夫人察其色，啼而走。</p>
+    <p>呼曰：蒯聩将杀余。</p>
+    <p>卫侯执其手登台避之。</p>
+    <div class="dlg"><span class="who">南子</span><span class="say">「蒯聩将杀余！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>又是登台：君遇家难，唯台可据，与鲁定公登武子之台同一姿势。</div>
+  <div class="src"><b>史源</b>「夫人见其色，啼而走，曰：蒯聩将杀余。公执其手以登台。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>二十六：太子奔宋，尽逐其党</h2><span class="when">定十四年秋</span></div>
+  <div class="scene">
+    <p>蒯聩奔宋。</p>
+    <p>卫侯尽逐其党。</p>
+    <p>公孟彄奔郑，自郑奔齐。</p>
+    <div class="dlg"><span class="who">卫侯</span><span class="say">「其党不尽逐，卫必再乱。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一个太子的羞，换来半个卫国的流亡名单。</div>
+  <div class="src"><b>史源</b>「大子奔宋，尽逐其党，故公孟彄出奔郑，自郑奔齐。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>二十七：两造互告</h2><span class="when">出奔之后</span></div>
+  <div class="scene">
+    <p>太子告人：戏阳速祸余。</p>
+    <p>戏阳速告人：大子则祸余。</p>
+    <p>同一事，两罪人，各执一辞。</p>
+    <div class="dlg"><span class="who">蒯聩</span><span class="say">「戏阳速祸余。」</span></div>
+    <div class="dlg"><span class="who">戏阳速</span><span class="say">「大子则祸余。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>互相指罪，谁也不肯独担。</div>
+  <div class="src"><b>史源</b>「大子告人曰：戏阳速祸余。戏阳速告人曰：大子则祸余。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>二十八：速之信义之辩</h2><span class="when">同上</span></div>
+  <div class="scene">
+    <p>速之辞三层：太子无道，令杀其母；不许则见杀，故先许；若真杀夫人，必以我塞责。</p>
+    <p>故「许而弗为」，以缓己死。</p>
+    <p>末引谚曰：民保于信，吾以信义也。</p>
+    <div class="dlg"><span class="who">戏阳速</span><span class="say">「大子无道，使余杀其母。余不许，将戕于余。若杀夫人，将以余说。余是故许而弗为，以纾余死。谚曰：民保于信。吾以信义也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>中国最早的一次「诺言之上还有道义」之辩。</div>
+  <div class="src"><b>史源</b>「戏阳速告人曰：大子则祸余……吾以信义也。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">32</span><h2>二十九：晋败范中行于潞</h2><span class="when">冬十二月</span></div>
+  <div class="scene">
+    <p>晋人败范氏、中行氏之师于潞。</p>
+    <p>获籍秦、高彊。</p>
+    <p>二人皆上年之人物：一围邯郸者，一谏伐君者。</p>
+    <div class="dlg"><span class="who">晋人</span><span class="say">「二氏之党，尽在俘中。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>上年之「谏」，本年之「获」：一人之选择，终归其党。</div>
+  <div class="src"><b>史源</b>「冬十二月，晋人败范、中行氏之师于潞，获籍秦、高彊。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">33</span><h2>三十：再败郑师于百泉</h2><span class="when">同月</span></div>
+  <div class="scene">
+    <p>晋又败郑师及范氏之师于百泉。</p>
+    <p>郑为范氏之援，故并败之。</p>
+    <p>范、中行之势，自此蹙。</p>
+    <div class="dlg"><span class="who">晋人</span><span class="say">「援者既败，朝歌可图。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>二氏失外援，晋之余四卿遂专。</div>
+  <div class="src"><b>史源</b>「又败郑师及范氏之师于百泉。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">34</span><h2>余波一：夫子去鲁（史记系年）</h2><span class="when">定公十四年春</span></div>
+  <div class="scene">
+    <p>郊祭不致膰于大夫，孔子以礼去鲁。</p>
+    <p>适卫，自此周游列国十四年。</p>
+    <p>《左传》不载此事，唯《史记·孔子世家》系于此年。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「鲁今且郊，不致膰于大夫，吾可以行矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>理想撞上保障，退是唯一体面的选择。</div>
+  <div class="src"><b>史源</b>《史记·孔子世家》系年定公十四年：「孔子去鲁，适卫。」（《左传》不载）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">35</span><h2>余波二：三年报越与吴之亡</h2><span class="when">哀公年间</span></div>
+  <div class="scene">
+    <p>夫差三年而报越，败越于夫椒。</p>
+    <p>继而争霸中原，黄池之会。</p>
+    <p>终为句践所灭：檇李之耻，二十年后反噬。</p>
+    <div class="dlg"><span class="who">伍子胥</span><span class="say">「越，腹心之疾；齐，疥癣也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以耻为粮者，可强一时；忘其粮者，终亡。</div>
+  <div class="src"><b>史源</b>哀公十三年、二十二年：「越灭吴。」</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">36</span><h2>余波三：蒯聩之乱与卫之再分</h2><span class="when">哀公二年至十七年</span></div>
+  <div class="scene">
+    <p>蒯聩奔宋，后入居于戚。</p>
+    <p>灵公卒，蒯聩之子辄立，是为出公。</p>
+    <p>父子争国十余年，卫遂大乱。</p>
+    <div class="dlg"><span class="who">蒯聩</span><span class="say">「吾，世子也；国，吾之国也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>名分先乱，则国乱十数年：此「必也正名」之实证。</div>
+  <div class="src"><b>史源</b>哀公二年：「卫世子蒯聩出奔……辄立。」</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>卫逐公叔戍与其党，赵阳奔宋，戍来奔鲁</span></div><div class="tl-item"><em>春</em><span>梁婴父恶董安于；知文子告赵氏；安于自缢，尸诸市</span></div><div class="tl-item"><em>二月辛巳</em><span>楚公子结、陈公孙佗人灭顿，以顿子牂归</span></div><div class="tl-item"><em>夏</em><span>卫北宫结来奔</span></div><div class="tl-item"><em>五月</em><span>越败吴于檇李；阖闾伤将指，卒于陉；夫差立</span></div><div class="tl-item"><em>夏秋</em><span>晋围朝歌；鲁齐卫会于脾、上梁之间；狄师袭晋</span></div><div class="tl-item"><em>秋</em><span>齐、宋会于洮；卫侯为南子召宋朝；蒯聩奔宋，尽逐其党</span></div><div class="tl-item"><em>冬十二月</em><span>晋败范、中行于潞，获籍秦、高彊；又败郑师于百泉</span></div></div></div>
+<div class="after"><b>余波</b><p>['定十五年，鲁定公卒，哀公即位；孔子在卫。', '哀二年，赵鞅败范、中行于铁；哀四年，二氏奔齐，晋余四卿。', '哀二十二年，越灭吴：檇李之耻，二十年后反噬。', '卫则父子争国十余年，至哀十七年蒯聩入而为庄公，卫终以乱弱。']</p></div>
+<div class="howto"><b>读法</b><ol><li>先记住三个人物的结局：董安于自缢而祀于庙；阖闾伤趾而卒于七里；蒯聩三顾而奔宋。</li><li>再记住一句最难的话：「我死而晋国宁，赵氏定。」一个人把自己的死算成了两国的安宁。</li><li>最后记住一句最巧的话：「许而弗为，以纾余死。」诺言给了，事情不做，还说自己守的是信义。</li></ol></div>
+  <div class="foot">本格为《左传》定公十四年，定卷第十四格（ZZ227），故事图 32 幕。本年经十七句、传六段：晋杀董安于、楚灭顿、吴越檇李、齐宋谋救范中行、卫蒯聩之奔、晋败二氏于潞与百泉。断语取「我死而晋国宁，赵氏定，将焉用生」。</div>
+</div>
+</body>
+</html>
