@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">哀公十五年·卫乱与子路</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">陈使以尸将命于吴，子贡以寒心归成；子羔出不践难，子路入而结缨。此年之要，在禄与患、死与礼。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">禄</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">食焉不辟难</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">尸</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">事死如生</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">族</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">周公之孙</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">一线四事</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">公孙贞子卒于良，吴辞以尸入；芋尹盖曰事死如生，吴人乃内之。</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">子贡举齐为卫丧车五百、与卫书社五百，责其取讙与阐：成子病而归成。</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">蒯聩蒙衣入孔氏，迫孔悝登台；栾宁炙未熟而奉辄奔鲁。</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">子羔「弗及不践」而出，子路「食焉不辟」而入，结缨而死。</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">入</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">利其禄必救其患</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">子路之死</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">出</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">弗及不践其难</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">子羔之来</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">孔子曰：柴也其来，由也死矣——义不止一途，而礼在死生之际。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">食焉</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">不辟其难</text>
+</svg>
