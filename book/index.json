@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之左传",
- "version": "0.7.85",
- "count": 234,
+ "version": "0.7.86",
+ "count": 235,
  "total": 255,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/FULL.md",
- "full_bytes": 7409594,
- "section_total": 3276,
+ "full_bytes": 7453754,
+ "section_total": 3290,
  "sections": [
   "章旨",
   "经传",
@@ -36,7 +36,7 @@
   "襄公": 31,
   "昭公": 32,
   "定公": 15,
-  "哀公": 6
+  "哀公": 7
  },
  "chapters": [
   {
@@ -25542,6 +25542,115 @@
      "title": "十四、少年读",
      "start": 7404661,
      "end": 7409594
+    }
+   ]
+  },
+  {
+   "id": "ZZ235",
+   "slug": "zz235",
+   "pian": "哀公",
+   "pian_no": 12,
+   "zhang_no": "哀公7年",
+   "title": "哀公·哀公7年",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ235.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/book/ascii/ZZ235.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/ch/zz235.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/ch/zz235.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/fig/zz235a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/docs/fig/zz235a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-zuozhuan/assets/fig/zz235b-da-bao-xiao-xin-shi-da.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-zuozhuan/main/assets/fig/zz235b-da-bao-xiao-xin-shi-da.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 7409594,
+   "full_end": 7453754,
+   "sections_index": [
+    {
+     "no": "一、章旨",
+     "title": "一、章旨",
+     "start": 7410013,
+     "end": 7411856
+    },
+    {
+     "no": "二、经传",
+     "title": "二、经传",
+     "start": 7411856,
+     "end": 7415610
+    },
+    {
+     "no": "三、传文",
+     "title": "三、传文",
+     "start": 7415610,
+     "end": 7427896
+    },
+    {
+     "no": "四、校勘",
+     "title": "四、校勘",
+     "start": 7427896,
+     "end": 7429648
+    },
+    {
+     "no": "五、字义与句读",
+     "title": "五、字义与句读",
+     "start": 7429648,
+     "end": 7430809
+    },
+    {
+     "no": "六、今译",
+     "title": "六、今译",
+     "start": 7430809,
+     "end": 7435099
+    },
+    {
+     "no": "七、史要",
+     "title": "七、史要",
+     "start": 7435099,
+     "end": 7437338
+    },
+    {
+     "no": "八、三传异同",
+     "title": "八、三传异同",
+     "start": 7437338,
+     "end": 7438310
+    },
+    {
+     "no": "九、义理四论与反证",
+     "title": "九、义理四论与反证",
+     "start": 7438310,
+     "end": 7443877
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 7443877,
+     "end": 7445298
+    },
+    {
+     "no": "十一、跨典",
+     "title": "十一、跨典",
+     "start": 7445298,
+     "end": 7447022
+    },
+    {
+     "no": "十二、存疑",
+     "title": "十二、存疑",
+     "start": 7447022,
+     "end": 7448121
+    },
+    {
+     "no": "十三、双卡",
+     "title": "十三、双卡",
+     "start": 7448121,
+     "end": 7449860
+    },
+    {
+     "no": "十四、少年读",
+     "title": "十四、少年读",
+     "start": 7449860,
+     "end": 7453754
     }
    ]
   }
