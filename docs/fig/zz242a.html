@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 需，事之贼也</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 故事图　ZUOZHUAN</div>
+    <h1>需，事之贼也</h1>
+    <div class="sub">西狩获麟而仲尼曰麟也·陈恒弑简公而子行抽剑·孔子三请伐齐而不敢不言</div>
+  </div>
+<div class="meta"><div><b>时</b><span>哀公十四年（前481）</span></div><div><b>地</b><span>大野·齐宫·舒州·宋曹</span></div><div><b>要</b><span>识与不祥·需与贼·信与不臣·言与行</span></div></div>
+<div class="act">
+  <div class="act-hd"><span class="no">01</span><h2>一：西狩于大野</h2><span class="when">十四年春</span></div>
+  <div class="scene">
+    <p>鲁西大野之泽，冬猎之礼。</p>
+    <p>叔孙氏之车（御者）子鉏商获一兽。</p>
+    <p>众人不知其名。</p>
+  </div>
+  <div class="effect"><b>后果</b>一场猎，得一只无人识的兽。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年经、传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">02</span><h2>二：以为不祥，以赐虞人</h2><span class="when">大野</span></div>
+  <div class="scene">
+    <p>鉏商「以为不祥」。</p>
+    <p>赐于虞人——掌山泽之官。</p>
+    <p>不识者以「妖」处之。</p>
+  </div>
+  <div class="effect"><b>后果</b>一「不祥」，见众人之盲。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三：仲尼观之，曰麟也</h2><span class="when">大野</span></div>
+  <div class="scene">
+    <p>仲尼往观。</p>
+    <p>只说两字：「麟也。」</p>
+    <p>然后取之。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「麟也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一字而定：妖为祥，弃为取。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四：小邾射以句绎来奔</h2><span class="when">（春后）</span></div>
+  <div class="scene">
+    <p>小邾之大夫射，以句绎来奔。</p>
+    <p>曰：使季路要我，吾无盟矣。</p>
+    <p>不信国之盟，而信一人之言。</p>
+    <div class="dlg"><span class="who">小邾射</span><span class="say">「使季路要我，吾无盟矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「要」代「盟」：一人之信重于国之盟。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五：子路辞</h2><span class="when">鲁廷</span></div>
+  <div class="scene">
+    <p>鲁使子路往。</p>
+    <p>子路辞——不肯为「要」。</p>
+    <p>季康子使冉有劝之：千乘之国，不信其盟，而信子之言，子何辱焉。</p>
+    <div class="dlg"><span class="who">冉有</span><span class="say">「千乘之国，不信其盟，而信子之言，子何辱焉？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「荣」为劝，而子路不受。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>六：彼不臣而济其言，是义之也</h2><span class="when">鲁廷</span></div>
+  <div class="scene">
+    <p>子路曰：鲁有事于小邾，不敢问故，死其城下可也。</p>
+    <p>彼不臣，而我济其言。</p>
+    <p>是义之也，由弗能。</p>
+    <div class="dlg"><span class="who">子路</span><span class="say">「彼不臣而济其言，是义之也，由弗能。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>信有界：可予人，不可予不臣。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">07</span><h2>七：陈阚不可并</h2><span class="when">（齐）</span></div>
+  <div class="scene">
+    <p>齐简公在鲁时，阚止有宠；及即位，使为政。</p>
+    <p>陈成子惮之，骤顾诸朝。</p>
+    <p>诸御鞅曰：陈、阚不可并也，君其择焉。弗听。</p>
+    <div class="dlg"><span class="who">诸御鞅</span><span class="say">「陈、阚不可并也，君其择焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「择」不听，则祸之始。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">08</span><h2>八：陈逆杀人而陈氏救之</h2><span class="when">（齐）</span></div>
+  <div class="scene">
+    <p>子我夕，陈逆杀人，逢之，执以入。</p>
+    <p>陈氏方睦：使疾，遗潘沐，备酒肉，飨守囚者。</p>
+    <p>守者醉，杀之而逃。</p>
+  </div>
+  <div class="effect"><b>后果</b>一族共谋，无一人告：睦之极。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">09</span><h2>九：子我盟诸陈于陈宗</h2><span class="when">（齐）</span></div>
+  <div class="scene">
+    <p>子我乃与陈氏盟于陈宗。</p>
+    <p>欲以盟约束一族。</p>
+    <p>而上年子贡已言：盟可寻，亦可寒。</p>
+  </div>
+  <div class="effect"><b>后果</b>以盟止杀，而盟不足恃。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">10</span><h2>十：陈豹之荐</h2><span class="when">（追叙）</span></div>
+  <div class="scene">
+    <p>陈豹欲为子我臣，使公孙荐己，有丧而止。</p>
+    <p>公孙曰：长而上偻，望视，事君子必得志。</p>
+    <p>「吾惮其为人也，故缓以告」。</p>
+    <div class="dlg"><span class="who">公孙</span><span class="say">「吾惮其为人也，故缓以告。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「缓告」示意其不可信。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">11</span><h2>十一：是其在我也</h2><span class="when">（齐）</span></div>
+  <div class="scene">
+    <p>子我曰：何害？是其在我也。</p>
+    <p>使为臣；与之言政，说，遂有宠。</p>
+    <p>「我尽逐陈氏，而立女，若何？」</p>
+    <div class="dlg"><span class="who">子我</span><span class="say">「何害？是其在我也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>自信「权在我」，正是其败。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">12</span><h2>十二：遂告陈氏</h2><span class="when">（齐）</span></div>
+  <div class="scene">
+    <p>陈豹答：我远于陈氏矣；违者不过数人。</p>
+    <p>以退为守，不谏其逐。</p>
+    <p>遂告陈氏。</p>
+  </div>
+  <div class="effect"><b>后果</b>一宠臣之口，成一族之生死。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">13</span><h2>十三：彼得君，弗先必祸子</h2><span class="when">（齐）</span></div>
+  <div class="scene">
+    <p>子行曰：彼得君，弗先，必祸子。</p>
+    <p>子行舍于公宫——先据其内。</p>
+    <p>五月壬申，成子兄弟四乘如公。</p>
+    <div class="dlg"><span class="who">陈逆</span><span class="say">「彼得君，弗先，必祸子。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以宫为营：先入者为主。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">14</span><h2>十四：闭门，迁诸寝</h2><span class="when">五月壬申</span></div>
+  <div class="scene">
+    <p>子我在幄，出迎；陈氏遂入，闭门。</p>
+    <p>侍人御之，子行杀侍人。</p>
+    <p>公与妇人饮酒于檀台，成子迁诸寝。</p>
+  </div>
+  <div class="effect"><b>后果</b>一「门」，定内外。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">15</span><h2>十五：非不利也，将除害也</h2><span class="when">檀台</span></div>
+  <div class="scene">
+    <p>公执戈，将击之。</p>
+    <p>大史子余曰：非不利也。</p>
+    <p>将除害也。</p>
+    <div class="dlg"><span class="who">大史子余</span><span class="say">「非不利也，将除害也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「除害」，则「迁君」成「清君侧」。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">16</span><h2>十六：何所无君</h2><span class="when">库</span></div>
+  <div class="scene">
+    <p>成子出舍于库，闻公犹怒。</p>
+    <p>将出，曰：何所无君？</p>
+    <p>弑君者亦有迟疑。</p>
+    <div class="dlg"><span class="who">陈成子</span><span class="say">「何所无君？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「将出」，是「需」之始。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">17</span><h2>十七：需，事之贼也</h2><span class="when">库</span></div>
+  <div class="scene">
+    <p>子行抽剑，曰：需，事之贼也。</p>
+    <p>谁非陈宗？</p>
+    <p>所不杀子者，有如陈宗！</p>
+    <div class="dlg"><span class="who">陈逆</span><span class="say">「需，事之贼也。谁非陈宗？所不杀子者，有如陈宗！」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一剑止「将出」：迟疑予人以时。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">18</span><h2>十八：攻闱与大门，不胜而出</h2><span class="when">五月</span></div>
+  <div class="scene">
+    <p>子我归，属徒攻闱与大门，皆不胜，乃出。</p>
+    <p>陈氏追之，失道于弇中。</p>
+    <p>适丰丘，丰丘人执之，以告，杀诸郭关。</p>
+  </div>
+  <div class="effect"><b>后果</b>追亡必写地：迷道、执之、杀之。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">19</span><h2>十九：事子我而有私于其仇</h2><span class="when">（齐）</span></div>
+  <div class="scene">
+    <p>成子将杀大陆子方，陈逆请而免之。</p>
+    <p>子方出雍门，陈豹与之车，弗受。</p>
+    <p>曰：何以见鲁、卫之士？</p>
+    <div class="dlg"><span class="who">大陆子方</span><span class="say">「事子我而有私于其仇，何以见鲁、卫之士？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一车之受，即「私」之证：宁徒行。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">20</span><h2>二十：吾早从鞅之言，不及此</h2><span class="when">庚辰—甲午</span></div>
+  <div class="scene">
+    <p>庚辰，陈恒执公于舒州。</p>
+    <p>公曰：吾早从鞅之言，不及此。</p>
+    <p>甲午，陈恒弑其君壬于舒州。</p>
+    <div class="dlg"><span class="who">齐简公</span><span class="say">「吾早从鞅之言，不及此。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>经书「齐人」讳之，传书「陈恒」实之。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年经、传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">21</span><h2>廿一：余长魋也</h2><span class="when">（宋）</span></div>
+  <div class="scene">
+    <p>桓魋之宠害于公。</p>
+    <p>公使夫人骤请享焉，而将讨之；未及，魋先谋公。</p>
+    <p>请以鞌易薄，公曰：薄，宗邑也。</p>
+    <div class="dlg"><span class="who">宋景公</span><span class="say">「不可。薄，宗邑也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「未及」，则讨之权移于被讨者。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">22</span><h2>廿二：家备尽往</h2><span class="when">（宋）</span></div>
+  <div class="scene">
+    <p>乃益鞌七邑，而魋请享公焉。</p>
+    <p>以日中为期，家备尽往。</p>
+    <p>以「享」藏「袭」。</p>
+  </div>
+  <div class="effect"><b>后果</b>一「享」之礼，藏一「袭」之兵。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">23</span><h2>廿三：余长魋也，今将祸余</h2><span class="when">（宋廷）</span></div>
+  <div class="scene">
+    <p>公知之，告皇野：余长魋也。</p>
+    <p>今将祸余，请即救。</p>
+    <p>「养之者受其祸」。</p>
+    <div class="dlg"><span class="who">宋景公</span><span class="say">「余长魋也。今将祸余，请即救。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>养而无制，则受其祸。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">24</span><h2>廿四：不得左师不可</h2><span class="when">（宋廷）</span></div>
+  <div class="scene">
+    <p>皇野曰：有臣不顺，神之所恶。</p>
+    <p>敢不承命；不得左师不可。</p>
+    <p>请以君命召之。</p>
+    <div class="dlg"><span class="who">皇野</span><span class="say">「不得左师不可，请以君命召之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>讨一臣，须先得其兄：政在强族。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">25</span><h2>廿五：每食击钟</h2><span class="when">（宋）</span></div>
+  <div class="scene">
+    <p>左师每食击钟。</p>
+    <p>闻钟声，公曰：夫子将食。</p>
+    <p>既食，又奏；公曰：可矣。</p>
+  </div>
+  <div class="effect"><b>后果</b>一国之君，候一臣之食。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">26</span><h2>廿六：逢泽有介麇</h2><span class="when">（宋）</span></div>
+  <div class="scene">
+    <p>皇野以乘车往，曰：迹人来告，逢泽有介麇。</p>
+    <p>「虽魋未来，得左师，吾与之田」。</p>
+    <p>以田为辞，不以讨为辞。</p>
+    <div class="dlg"><span class="who">皇野</span><span class="say">「迹人来告曰：逢泽有介麇焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以「田」为名：不入其家，而入其宫。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">27</span><h2>廿七：上有天，下有先君</h2><span class="when">（宋宫）</span></div>
+  <div class="scene">
+    <p>至，公告之故；左师拜，不能起。</p>
+    <p>公曰：所难子者，上有天，下有先君。</p>
+    <p>左师曰：魋之不共，宋之祸也。</p>
+    <div class="dlg"><span class="who">宋景公</span><span class="say">「所难子者，上有天，下有先君。」</span></div>
+    <div class="dlg"><span class="who">向巢</span><span class="say">「敢不唯命是听。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一「誓」，则兄弟之义让于君臣。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">28</span><h2>廿八：故臣曰不可，新臣曰从命</h2><span class="when">（宋）</span></div>
+  <div class="scene">
+    <p>司马请瑞，以命其徒攻桓氏。</p>
+    <p>其父兄故臣曰：不可。</p>
+    <p>其新臣曰：从吾君之命。遂攻之。</p>
+  </div>
+  <div class="effect"><b>后果</b>一族之内分：半不可，半从命。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">29</span><h2>廿九：不能事君，而又伐国</h2><span class="when">（宋）</span></div>
+  <div class="scene">
+    <p>子颀骋而告桓司马。</p>
+    <p>魋欲入，子车止之：不能事君，而又伐国，民不与也。</p>
+    <p>只取死焉。向魋遂入于曹以叛。</p>
+    <div class="dlg"><span class="who">子车</span><span class="say">「不能事君，而又伐国，民不与也，只取死焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>一弟止一兄：民不与，则叛无成。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">30</span><h2>三十：既不能事君，又得罪于民</h2><span class="when">（曹）</span></div>
+  <div class="scene">
+    <p>六月，使左师巢伐之；巢取曹人为质。</p>
+    <p>魋曰：不可。既不能事君，又得罪于民。</p>
+    <p>乃舍之，民遂叛之。</p>
+    <div class="dlg"><span class="who">向魋</span><span class="say">「既不能事君，又得罪于民，将若之何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>叛者之困，在失民。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">31</span><h2>卅一：不可以绝向氏之祀</h2><span class="when">（鲁）</span></div>
+  <div class="scene">
+    <p>魋奔卫，巢来奔。</p>
+    <p>宋公止之：寡人与子有言，不可以绝向氏之祀。</p>
+    <p>巢辞：臣之罪大；若臣则不可以入矣。</p>
+    <div class="dlg"><span class="who">宋景公</span><span class="say">「不可以绝向氏之祀。」</span></div>
+    <div class="dlg"><span class="who">向巢</span><span class="say">「若臣则不可以入矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>罪己之辞：不以族自解。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">32</span><h2>卅二：司马牛致其邑与珪</h2><span class="when">（宋—齐—吴）</span></div>
+  <div class="scene">
+    <p>司马牛还其邑与珪而适齐。</p>
+    <p>魋奔齐，陈成子使为次卿。</p>
+    <p>司马牛又还邑而适吴，吴人恶之而反。</p>
+  </div>
+  <div class="effect"><b>后果</b>两「致邑」，天下无容之地。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">33</span><h2>卅三：卒于鲁郭门之外</h2><span class="when">（鲁）</span></div>
+  <div class="scene">
+    <p>赵简子召之，陈成子亦召之。</p>
+    <p>卒于鲁郭门之外。</p>
+    <p>阬氏葬诸丘舆。</p>
+  </div>
+  <div class="effect"><b>后果</b>亡人之终：无归。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">34</span><h2>卅四：三日斋，请伐齐三</h2><span class="when">甲午后·鲁廷</span></div>
+  <div class="scene">
+    <p>孔子斋戒三日。</p>
+    <p>三次请伐齐。</p>
+    <p>不徒请，先以礼。</p>
+  </div>
+  <div class="effect"><b>后果</b>以礼为请：请之重，在斋。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">35</span><h2>卅五：民之不与者半</h2><span class="when">鲁廷</span></div>
+  <div class="scene">
+    <p>公曰：鲁为齐弱久矣。</p>
+    <p>孔子曰：陈恒弑其君，民之不与者半。</p>
+    <p>以鲁之众，加齐之半，可克也。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「陈恒弑其君，民之不与者半。以鲁之众，加齐之半，可克也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>以数言义：孤立者之半，即可克之实。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">36</span><h2>卅六：子告季孙</h2><span class="when">鲁廷</span></div>
+  <div class="scene">
+    <p>公曰：子告季孙。</p>
+    <p>孔子辞——不告。</p>
+    <p>一「推」，而请遂空。</p>
+    <div class="dlg"><span class="who">鲁哀公</span><span class="say">「子告季孙。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>君不能决，推于执政：又一「需」。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">37</span><h2>卅七：故不敢不言</h2><span class="when">退</span></div>
+  <div class="scene">
+    <p>退而告人曰：吾以从大夫之后也。</p>
+    <p>故不敢不言。</p>
+    <p>言为职，行在权。</p>
+    <div class="dlg"><span class="who">孔子</span><span class="say">「吾以从大夫之后也，故不敢不言。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b>说了没用，还是要说：言责之守。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">38</span><h2>卅八：孺子袭成</h2><span class="when">（鲁）</span></div>
+  <div class="scene">
+    <p>孟孺子泄将圉马于成，成宰公孙宿不受。</p>
+    <p>孺子怒，袭成，从者不得入。</p>
+    <p>成有司使，孺子鞭之。</p>
+  </div>
+  <div class="effect"><b>后果</b>一怒再怒：与「需」相对之「急」。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="act">
+  <div class="act-hd"><span class="no">39</span><h2>卅九：孟懿子卒，成人弗内</h2><span class="when">八月辛丑</span></div>
+  <div class="scene">
+    <p>孟懿子卒。</p>
+    <p>成宰奔丧，孺子弗内。</p>
+    <p>袒免哭于衢，听共弗许；惧，不归。</p>
+  </div>
+  <div class="effect"><b>后果</b>礼坏于「门」：奔丧者不得入。</div>
+  <div class="src"><b>史源</b>《左传》哀十四年传。</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 本年前后</div><div class="tl-track"><div class="tl-item"><em>春</em><span>西狩于大野，子鉏商获麟，以为不祥；仲尼曰「麟也」</span></div><div class="tl-item"><em>（春后）</em><span>小邾射以句绎来奔，求子路「要」，子路辞「彼不臣而济其言」</span></div><div class="tl-item"><em>夏五月壬申</em><span>陈成子兄弟四乘入公宫，闭门、迁寝、杀侍人</span></div><div class="tl-item"><em>（库）</em><span>成子「何所无君」将出，子行抽剑「需，事之贼也」乃止</span></div><div class="tl-item"><em>五月</em><span>子我攻闱与大门不胜，出，被杀于郭关；子方不受车而奔卫</span></div><div class="tl-item"><em>庚辰—甲午</em><span>陈恒执、弑简公于舒州；公曰「吾早从鞅之言」</span></div><div class="tl-item"><em>（宋）</em><span>桓魋请享公而藏甲；公「余长魋也」，召左师，攻桓氏</span></div><div class="tl-item"><em>六月</em><span>魋入曹以叛，取质而舍之，民叛；魋奔卫，巢来奔</span></div><div class="tl-item"><em>（宋齐吴）</em><span>司马牛两致其邑，卒于鲁郭门之外</span></div><div class="tl-item"><em>甲午后</em><span>孔子斋三日，三请伐齐：「民之不与者半」；「不敢不言」</span></div><div class="tl-item"><em>八月辛丑</em><span>孟懿子卒；成宰奔丧而弗内</span></div></div></div>
+<div class="after"><b>余波</b><p>此年之后：《春秋》经终（《公》《穀》止于获麟），《左传》续记至哀二十七年。哀十五年卫出公出奔，子路死于卫；哀十六年孔子卒；哀十七年楚灭陈；哀二十年越灭吴；哀二十七年《左传》终。齐自陈恒弑君，陈氏专齐，至田氏代齐；宋向氏既散，桓氏之祀仅存。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读经十六句，知此年为《春秋》绝笔之年；《公》《穀》止此，《左》续记。</li><li>获麟一节只读四字「麟也」：众人以为不祥，一人以名定物——识者之孤。</li><li>子路辞「要」一节读「彼不臣而济其言，是义之也」：信之界，在不助不臣。</li><li>齐难一节读三句：诸御鞅「陈阚不可并」、子行「需事之贼也」、简公「吾早从鞅之言」——一言救国之机，一剑成弑君之势。</li><li>宋乱一节读「余长魋也」与「民不与也」：养而无制则受祸，失民则叛不成。</li><li>孔子请讨读「民之不与者半」与「不敢不言」：义可以数言，言为职。</li></ol></div>
+  <div class="foot">《左传》哀公十四年｜经十六句·传六段（《春秋》经终）｜断语：需，事之贼也</div>
+</div>
+</body>
+</html>
