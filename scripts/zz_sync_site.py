@@ -34,6 +34,9 @@ def main():
     ap.add_argument("--tail", default="襄 31 + 昭 32 年，附九卷末小结", help="chars 括号内分卷说明")
     ap.add_argument("--no-push", action="store_true")
     a = ap.parse_args()
+    # 硬校验：chars-num 只收纯数字，防误传整串导致重复
+    if not re.fullmatch(r"\d+\.\d", a.chars_num):
+        sys.exit("--chars-num 只传纯数字，如 223.9（勿传整串括号说明）")
 
     # 并发安全：先清锁、同步远端、软重置
     run("rm -f .git/index.lock", allow_fail=True)
