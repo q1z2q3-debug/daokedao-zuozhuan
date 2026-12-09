@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 王霸 · 三立三果</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>王霸 · 三立三果</h1>
+    <div class="sub">XZ011　卷三 王霸君道　论说体（三立体）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三分而一判）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>器 · 三立 · 义实 · 信实</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一器：国为器</h2><span class="when">得道持之</span></div>
+  <div class="scene">
+    <p>国者，天下之制利用也；人主者，天下之利势也。</p>
+    <p>得道以持之，则大安也，大荣也；不得道以持之，则大危也，大累也。</p>
+    <p>有之不如无之。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「有之不如无之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>器</b>国是器，道是手：器同而手异，果天壤。</div>
+  <div class="src"><b>史源</b>《荀子·王霸》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二三立：义信权谋</h2><span class="when">一句定三等</span></div>
+  <div class="scene">
+    <p>义立而王，信立而霸，权谋立而亡。</p>
+    <p>三者，明主之所慎择也。</p>
+    <p>义立须圣，信立须贤，权谋立则愚者亦能行，故其亡也速。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「义立而王，信立而霸，权谋立而亡。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>三</b>三等之政，是选的，不是命的。</div>
+  <div class="src"><b>史源</b>《荀子·王霸》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三义实：一不义不为</h2><span class="when">不可交易之底</span></div>
+  <div class="scene">
+    <p>挈国以呼礼义而无以害之。</p>
+    <p>行一不义、杀一无罪而得天下，仁者不为也。</p>
+    <p>宁不得天下，不破此底——一丝不亏，不是大节不亏。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「行一不义、杀一无罪而得天下，仁者不为也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>底</b>此底不可交易：破一次即可破无数次。</div>
+  <div class="src"><b>史源</b>《荀子·王霸》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四信实：吃亏仍守</h2><span class="when">可行之中道</span></div>
+  <div class="scene">
+    <p>政令已陈，虽睹利败，不欺其民。</p>
+    <p>约结已定，虽睹利败，不欺其与。</p>
+    <p>对内不欺民，对外不欺与——信之试正在吃亏时。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「虽睹利败，不欺其民。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>信</b>有利时守信是算账，吃亏时守信才是信。</div>
+  <div class="src"><b>史源</b>《荀子·王霸》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五权谋：内不修而欲人有</h2><span class="when">诈之自噬</span></div>
+  <div class="scene">
+    <p>挈国以呼功利，唯利之求。</p>
+    <p>内则不惮诈其民，外则不惮诈其与。</p>
+    <p>内不修正其所以有，然常欲人之有。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「臣下百姓莫不以诈心待其上矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>噬</b>你怎么对人，人就怎么对你：诈是会回来的债。</div>
+  <div class="src"><b>史源</b>《荀子·王霸》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>反证：底不可破</h2><span class="when">自义</span></div>
+  <div class="scene">
+    <p>若义可为天下而破一次，则破一次即可破无数次。</p>
+    <p>若信只在有利时，则不足为信；而荀子特举虽睹利败。</p>
+    <p>二反证立，则义为底、信为试。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「人人可以做到不欺，不欺已是霸道之门。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，三立之序不为虚设。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 三立三果</div><div class="tl-track"><div class="tl-item"><em>器</em><span>国为器，道为手</span></div><div class="tl-item"><em>三</em><span>义信权谋</span></div><div class="tl-item"><em>底</em><span>一不义不为</span></div><div class="tl-item"><em>信</em><span>吃亏仍守</span></div><div class="tl-item"><em>噬</em><span>权谋自噬</span></div><div class="tl-item"><em>证</em><span>底不可破</span></div></div></div>
+<div class="after"><b>余波</b><p>《王霸》以国为器起，立三立三果：义立而王、信立而霸、权谋立而亡。义之底在一不义不为，信之试在吃亏仍守诺，权谋之果在诈必返噬。三者是选的，不是命的。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读器：国为器，道为手。</li><li>二读三立：义、信、权谋。</li><li>三读义实：行一不义不为。</li><li>四读信实：虽睹利败不欺。</li><li>五读权谋自噬与反证。</li></ol></div>
+  <div class="foot">本书按：本篇为荀子亲笔，三立之分与『行一不义』之极为其独有之判；『砾然扶持心国』之砾本义如石之坚，释为坚固貌，异文『落然』义亦可通，二读并存不强定；『汤以亳武王以鄗』之例本篇未全录。　润泽说 道可道之荀子 · XZ011</div>
+</div>
+</body>
+</html>

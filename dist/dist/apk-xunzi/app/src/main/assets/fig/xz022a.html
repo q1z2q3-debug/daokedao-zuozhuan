@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 正名 · 名定而实辨</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 名实图　XUNZI</div>
+    <h1>正名 · 名定而实辨</h1>
+    <div class="sub">XZ022　卷五 解蔽正名　论说体（正名）｜名实图，非论式图</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（名实）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>三所 · 约定 · 共别 · 三惑</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一三所：何以为名</h2><span class="when">名之宪法</span></div>
+  <div class="scene">
+    <p>所为有名：上以明贵贱，下以辨同异。</p>
+    <p>所缘以同异：缘天官；同类同情者，其天官之意物也同。</p>
+    <p>名之枢要：约定俗成。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「此所为有名也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>所</b>谁立、凭什么立、怎么立——三问定名。</div>
+  <div class="src"><b>史源</b>《荀子·正名》三所段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二约定：名无固宜</h2><span class="when">最近代一句</span></div>
+  <div class="scene">
+    <p>名无固宜，约之以命，约定俗成谓之宜。</p>
+    <p>名无固实，约之以命实，约定俗成谓之实名。</p>
+    <p>异于约则谓之不宜——不合约不是错，是不宜。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「约定俗成谓之宜。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>约</b>名不是标签，是约；约一乱，实跟着乱。</div>
+  <div class="src"><b>史源</b>《荀子·正名》约定段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三大共名：分层</h2><span class="when">概念层级之始</span></div>
+  <div class="scene">
+    <p>万物虽众，有时而欲遍举之，故谓之物。</p>
+    <p>物也者，大共名也。</p>
+    <p>推而共之，共则有共，至于无共然后止。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「物也者，大共名也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>共</b>一层一层往上合，合到无可再合为止。</div>
+  <div class="src"><b>史源</b>《荀子·正名》共名段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四三惑：乱之始</h2><span class="when">全篇之戒</span></div>
+  <div class="scene">
+    <p>析辞擅作名以乱正名，使民疑惑，民多辩讼。</p>
+    <p>以名乱名、以实乱名、以名乱实。</p>
+    <p>此三惑者，乱之始也。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「此三惑者，乱之始也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>惑</b>语言一坏，思想跟着坏；思想一坏，事跟着坏。</div>
+  <div class="src"><b>史源</b>《荀子·正名》三惑段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>反证：名先于辨</h2><span class="when">自名</span></div>
+  <div class="scene">
+    <p>若名可随意，则实亦可随意混；而荀子谓名定而实辨。</p>
+    <p>若名纯为任意，则不必同类同情天官同；而荀子谓缘天官。</p>
+    <p>两反证立，则名有其基，亦有其约。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「先定名，再争理。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，正名有法。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">名 · 实 · 一线</div><div class="tl-track"><div class="tl-item"><em>所</em><span>三所</span></div><div class="tl-item"><em>约</em><span>约定俗成</span></div><div class="tl-item"><em>共</em><span>大共名</span></div><div class="tl-item"><em>惑</em><span>三惑</span></div><div class="tl-item"><em>证</em><span>名先于辨</span></div><div class="tl-item"><em>辨</em><span>名定实辨</span></div></div></div>
+<div class="after"><b>余波</b><p>《正名》：三所（所为有名、所缘以同异、名之枢要）→名无固宜约之以命约定俗成→物为大共名推而共之至于无共然后止→三惑（以名乱名、以实乱名、以名乱实）为乱之始；断在『名定而实辨』。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读所：三所。</li><li>二读约：约定俗成。</li><li>三读共：大共名。</li><li>四读惑：三惑。</li><li>五读反证。</li></ol></div>
+  <div class="foot">本书按：本篇主体为荀子亲笔；『性者天之就也』一段本书取其要不全录，若有所搀当在细目不在纲；『三惑』为全篇之戒，本书取作第四层；『约定俗成』为今日语言与制度改革最要一条。　润泽说 道可道之荀子 · XZ022</div>
+</div>
+</body>
+</html>

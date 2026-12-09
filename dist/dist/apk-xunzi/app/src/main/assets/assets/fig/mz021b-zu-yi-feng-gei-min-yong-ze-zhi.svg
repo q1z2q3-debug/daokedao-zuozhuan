@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">节用中 · 有度曰节</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">凡足以奉给民用，则止。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">总法</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">百工各从事其所能</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">四物</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">食·衣·室·车</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">式</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">谨此则止</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">四物同一式</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">一，总法：足以奉给民用则止</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">二，食之度：增气充虚，强体适腹</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">三，衣之度：冬轻且暖，夏轻且凊</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">四，室之度：辟湿·圉风·待霜露·别男女</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">界</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">有度曰节</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">无度曰苦</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">算</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">用财少，为利多</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">效益＝利／费</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">「止」不是禁，是到此为止：够用就好，不是越少越好——少到不够是受苦，多到用不上是白费。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">足以奉给民用，则止</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">MZ021 · 节用中</text>
+</svg>

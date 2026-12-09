@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 不苟 · 唯其当之为贵</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>不苟 · 唯其当之为贵</h1>
+    <div class="sub">XZ003　卷一 劝学修身　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（格言体，以「当」为尺）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>当 · 容 · 境 · 伪</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一尺：三不贵一贵</h2><span class="when">以当为尺</span></div>
+  <div class="scene">
+    <p>行不贵苟难，说不贵苟察，名不贵苟传，唯其当之为贵。</p>
+    <p>苟者，但求其然，不问其当。</p>
+    <p>难是成本，当是价值；成本高而价值低，则为浪费。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「唯其当之为贵。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>尺</b>一字立全篇：该不该，比难不难更重。</div>
+  <div class="src"><b>史源</b>《荀子·不苟》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二容：八对皆有度</h2><span class="when">度之于身</span></div>
+  <div class="scene">
+    <p>宽而不僈，廉而不刿，辩而不争，察而不激。</p>
+    <p>寡立而不胜，坚强而不暴，柔从而不流，恭敬谨慎而容。</p>
+    <p>每一对，皆一守一度；有守无度，则宽为纵、廉为苛。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「君子宽而不僈，廉而不刿。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>度</b>每一德皆有其过；过不是另一德，是同一德之失度。</div>
+  <div class="src"><b>史源</b>《荀子·不苟》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三境：两进两废</h2><span class="when">度之于境</span></div>
+  <div class="scene">
+    <p>君子大心则天而道，小心则畏义而节；知则明通而类，愚则端悫而法。</p>
+    <p>见由则恭而止，见闭则敬而齐；喜则和而理，忧则静而理；通则文而明，穷则约而详。</p>
+    <p>小人则反是：见由则兑而倨，见闭则怨而险；通则骄而偏，穷则弃而偃。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「君子两进，小人两废。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>境</b>境不能移人，只能显人：顺境人人皆君子，逆境才见真样。</div>
+  <div class="src"><b>史源</b>《荀子·不苟》（引传）</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四戒：盗名</h2><span class="when">度之失为伪</span></div>
+  <div class="scene">
+    <p>富贵者则类傲之，贫贱者则求柔之。</p>
+    <p>是非仁人之情也，是奸人将以盗名于晻世者也。</p>
+    <p>盗名者不止盗一名，还盗了众人对名的信——险莫大焉。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「险莫大焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>伪</b>苟难、苟察、苟传，其终皆归于盗名。</div>
+  <div class="src"><b>史源</b>《荀子·不苟》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>四层放大</h2><span class="when">自一字而万象</span></div>
+  <div class="scene">
+    <p>第一层一字：当，为尺度。</p>
+    <p>第二层八对：用于身；第三层十四对：用于境。</p>
+    <p>第四层一戒：尺度失则为伪。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「当立则容正，容正则两进，两进则名不盗。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>放</b>自一字而万象，自万象而一戒——结构极整。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>反证：难非贵</h2><span class="when">自难</span></div>
+  <div class="scene">
+    <p>若难即贵，则尾生抱柱当为圣，而其实不合于义。</p>
+    <p>若境能移人，则同境者必同；而同境而异，故境只显人。</p>
+    <p>二反证立，则『当』为实尺，非虚语。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「看一个人，要看他在得不到的时候的样子。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>逆</b>反证既立，则八对与十四对皆有所本。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 一字至四层</div><div class="tl-track"><div class="tl-item"><em>尺</em><span>唯其当之为贵</span></div><div class="tl-item"><em>容</em><span>八对皆有度</span></div><div class="tl-item"><em>境</em><span>两进两废</span></div><div class="tl-item"><em>伪</em><span>盗名之险</span></div><div class="tl-item"><em>放</em><span>一层至四层</span></div><div class="tl-item"><em>逆</em><span>难非贵之辨</span></div></div></div>
+<div class="after"><b>余波</b><p>《不苟》只立一把尺：当。八对言「容」——每一德都有其过；十四对言「境」——境不移人只显人；末以「盗名」为戒——苟难苟察苟传，终归于伪。今日之病多不在「不够难」，在「不够当」。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读一尺：该不该比难不难重。</li><li>二读八对：宽而不僈，廉而不刿。</li><li>三读十四对：逆境才见真样。</li><li>四读盗名：对上谄、对下傲，同一副算。</li><li>五读四层放大与二反证。</li></ol></div>
+  <div class="foot">本书按：本篇为荀子亲笔，八对十四对之排比为荀子独有文法；『君子两进，小人两废』原文有『传曰』，判为引传；尾生抱柱之例本篇未明言，注中标『传说』不入正文；『田仲、史鰌不如盗』评甚苛，本书判为荀子之苛而非后人附加——严与苛乃同一尺度之两面。　润泽说 道可道之荀子 · XZ003</div>
+</div>
+</body>
+</html>

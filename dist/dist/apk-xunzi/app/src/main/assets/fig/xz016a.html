@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 强国 · 三威三果</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>强国 · 三威三果</h1>
+    <div class="sub">XZ016　卷三 王霸君道　论说体（三威体）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三层威）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>义 · 三威 · 三果 · 秦判</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一义：限禁为底</h2><span class="when">义不是高标</span></div>
+  <div class="scene">
+    <p>夫义者，所以限禁人之为恶与奸者也。</p>
+    <p>义先用来止恶，再用来劝善。</p>
+    <p>止不了恶的义，是空话。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「夫义者，所以限禁人之为恶与奸者也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>底</b>一个社会的义，先看它能不能止恶。</div>
+  <div class="src"><b>史源</b>《荀子·强国》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二三威：道德暴察狂妄</h2><span class="when">所恃不同</span></div>
+  <div class="scene">
+    <p>礼义修、分义明、举错时、爱利形——此道德之威。</p>
+    <p>禁暴察、诛不服审、刑罚重而信——此暴察之威。</p>
+    <p>无爱人之心，无利人之事，日执缚刑灼——此狂妄之威。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「威有三：有道德之威者，有暴察之威者，有狂妄之威者。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>分</b>威之别不在猛不猛，在恃什么。</div>
+  <div class="src"><b>史源</b>《荀子·强国》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三三果：安强危弱灭亡</h2><span class="when">果随威</span></div>
+  <div class="scene">
+    <p>道德之威成乎安强。</p>
+    <p>暴察之威成乎危弱。</p>
+    <p>狂妄之威成乎灭亡也。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「道德之威成乎安强。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>果</b>三型三果，与今日组织之三型正同。</div>
+  <div class="src"><b>史源</b>《荀子·强国》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四劫畏赢敖</h2><span class="when">暴察之虚</span></div>
+  <div class="scene">
+    <p>赏不用而民劝，罚不用而威行——此道德之效。</p>
+    <p>百姓劫则致畏，赢则敖上；执拘则聚，得间则散。</p>
+    <p>靠压出来的服不是服，是怕；怕的人一松就反。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「劫则致畏，赢则敖上。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>虚</b>最准一刀：暴察之威是借来的。</div>
+  <div class="src"><b>史源</b>《荀子·强国》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五·秦判</h2><span class="when">远见之眼</span></div>
+  <div class="scene">
+    <p>秦之威，暴察之威也；秦之强，危弱之强也。</p>
+    <p>兼并易能也，唯坚凝之难焉。</p>
+    <p>此语在秦统一之前——后来秦速亡，正应此判。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「取其取，守其守。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>远</b>全书最远的一双眼睛。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>反证：威不在猛</h2><span class="when">自威</span></div>
+  <div class="scene">
+    <p>若威只在猛，则狂妄之威当最强；而其果灭亡。</p>
+    <p>若暴察可久，则何以言得间则散。</p>
+    <p>二反证立，则威须有所恃。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「最弱的是骂出来的威，最强的是修出来的威。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，三威之序不动。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 三威三果</div><div class="tl-track"><div class="tl-item"><em>底</em><span>义为限禁</span></div><div class="tl-item"><em>分</em><span>三威之恃</span></div><div class="tl-item"><em>果</em><span>安强危弱灭亡</span></div><div class="tl-item"><em>虚</em><span>劫畏赢敖</span></div><div class="tl-item"><em>远</em><span>秦之判</span></div><div class="tl-item"><em>证</em><span>威不在猛</span></div></div></div>
+<div class="after"><b>余波</b><p>《强国》以义为限禁起：义先是止恶。次分三威（道德、暴察、狂妄）与三果（安强、危弱、灭亡），以「劫则致畏，赢则敖上」画暴察之虚，末以秦判处收——秦之威暴察也，秦之强弱之强也。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读义：限禁为底。</li><li>二读三威：所恃不同。</li><li>三读三果：安强危弱灭亡。</li><li>四读劫畏赢敖：暴察之虚。</li><li>五读秦判与反证。</li></ol></div>
+  <div class="foot">本书按：本篇主体为荀子亲笔，三威之分与《议兵》五级同一法；『秦之判』非后人所加乃荀子远见，其证在『兼并易凝难』，荀子已见秦能并不能凝，故能预言其亡，正是入秦论之实录；三威一段文气极峻正荀子本色。　润泽说 道可道之荀子 · XZ016</div>
+</div>
+</body>
+</html>

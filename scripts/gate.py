@@ -30,6 +30,8 @@ for p in sorted(glob.glob('book/ascii/*.md')) + ['book/FULL.md', 'book/index.jso
         scan(p, open(p, encoding='utf-8').read())
 
 for p in glob.glob('docs/**/*.html', recursive=True) + glob.glob('docs/**/*.svg', recursive=True):
+    if '/dl/' in p:
+        continue  # dl/ 下是全本单文件与 APK，内含转义后的 srcdoc，不按页面扫
     scan(p, open(p, encoding='utf-8').read(), strip_code=True)
 
 for p in glob.glob('dist/apk-*/app/src/main/assets/**/*.html', recursive=True):

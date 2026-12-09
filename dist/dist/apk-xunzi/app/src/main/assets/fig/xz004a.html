@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 荣辱 · 先义后利者荣</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>荣辱 · 先义后利者荣</h1>
+    <div class="sub">XZ004　卷一 劝学修身　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（判体，以先后定荣辱）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>言 · 序 · 三荣三辱 · 同材异道</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一层：言之荣辱</h2><span class="when">荣辱之先</span></div>
+  <div class="scene">
+    <p>与人善言，暖于布帛；伤人之言，深于矛戟。</p>
+    <p>憍泄者，人之殃也；恭俭者，偋五兵也。</p>
+    <p>不是刀枪不入，是不招刀枪——礼是最好的防身。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「善言暖于布帛，恶言深于矛戟。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>言</b>荣辱之感，最先来自言；先学不伤人，再学暖人。</div>
+  <div class="src"><b>史源</b>《荀子·荣辱》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二层：义利之先后</h2><span class="when">一个次序定荣辱</span></div>
+  <div class="scene">
+    <p>先义而后利者荣，先利而后义者辱。</p>
+    <p>荣者常通，辱者常穷；通者常制人，穷者常制于人。</p>
+    <p>荣辱不在得利与否，在义利之先后。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「先义而后利者荣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>序</b>结果可偶然，次序不可偶然：一时得利可，一世乱序不可。</div>
+  <div class="src"><b>史源</b>《荀子·荣辱》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三层：三荣三辱</h2><span class="when">剥去势与苟</span></div>
+  <div class="scene">
+    <p>有义荣，有势荣，有苟荣；有义辱，有势辱，有苟辱。</p>
+    <p>志意修、德行厚、知虑明，荣之由中出者也，是为义荣。</p>
+    <p>爵列尊、贡禄厚、形势胜，荣之从外至者也，是为势荣。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「荣之由中出者也，夫是之谓义荣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>剥</b>势荣是借来的会还，义荣是自有的不会失。</div>
+  <div class="src"><b>史源</b>《荀子·荣辱》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四层：同材异道</h2><span class="when">荣辱之权还给人</span></div>
+  <div class="scene">
+    <p>材性知能，君子小人一也。</p>
+    <p>好荣恶辱，好利恶害，是君子小人之所同也。</p>
+    <p>若其所以求之之道则异矣。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「材性知能，君子小人一也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>同</b>不是你不能，是你的道还没换——此句最鼓人。</div>
+  <div class="src"><b>史源</b>《荀子·荣辱》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>剥三层</h2><span class="when">自外而内</span></div>
+  <div class="scene">
+    <p>第一层剥去势：爵禄形势，外至也。</p>
+    <p>第二层剥去苟：偷生得之，不当也。</p>
+    <p>第三层留下义：由中出也。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「三层剥尽，只剩一句：先义后利。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>尽</b>结构是一个「剥」：剥到只剩内在次序。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>反证：势不足判人</h2><span class="when">自势</span></div>
+  <div class="scene">
+    <p>若势荣即荣，则失势必辱；而失势者未必辱。</p>
+    <p>若小人天生不足，则其为小人无责；而荀子谓其可为君子。</p>
+    <p>二反证立，则责在道不在材。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「别人不给你位子，不叫辱。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，三荣三辱各归其位。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 自外而内</div><div class="tl-track"><div class="tl-item"><em>言</em><span>善言暖于布帛</span></div><div class="tl-item"><em>序</em><span>先义后利者荣</span></div><div class="tl-item"><em>剥</em><span>三荣三辱</span></div><div class="tl-item"><em>同</em><span>材性知能一也</span></div><div class="tl-item"><em>尽</em><span>剥到只剩义</span></div><div class="tl-item"><em>证</em><span>势不足判人</span></div></div></div>
+<div class="after"><b>余波</b><p>《荣辱》只立一个次序：先义后利。势荣势辱从外来，会还；义荣义辱由中出，不失。末以「材性知能一也」把荣辱之权还给每个人——不是不能，是道不同。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读言：善言暖于布帛，恶言深于矛戟。</li><li>二读序：先义后利者荣。</li><li>三读三荣三辱：剥去势与苟。</li><li>四读同材异道：你与君子同材。</li><li>五读剥三层与二反证。</li></ol></div>
+  <div class="foot">本书按：本篇为荀子亲笔，三荣三辱之分与《性恶》『涂之人可以为禹』相通；『仁者之好告人也，其言也讱』一句文气属《非相》，判为错简，不入本篇正文；『群居而无分则争』一段判为荀子自引其礼论之纲，非伪。　润泽说 道可道之荀子 · XZ004</div>
+</div>
+</body>
+</html>

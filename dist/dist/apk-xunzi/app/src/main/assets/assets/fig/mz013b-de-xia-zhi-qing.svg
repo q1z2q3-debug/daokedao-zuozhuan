@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">尚同下 · 同之双向</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">上之为政，得下之情则治，不得下之情则乱。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">纲</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">得情则治</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">通</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">情上达·德下布</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">界</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">上同而不下比</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">补「同」之另一半</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">一，纲：情不是意见，是实情</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">二，通道：一条情上来，一条意下去</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">三，规模：治天下若治一家——气魄与险并存</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">四，界：上同而不下比，六字为界石</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">病</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">补情而未补准</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">义之准由谁定，仍未答</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">归处</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">尚同之末</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">即天志之首——非偶然之阙</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">压出来的同不是同，是离心：同须两半，一半上同，一半得情；缺一半，即成壅蔽。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">得下之情则治，不得则乱</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">MZ013 · 尚同下</text>
+</svg>

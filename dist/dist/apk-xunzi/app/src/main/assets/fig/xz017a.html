@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 天论 · 天行有常</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>天论 · 天行有常</h1>
+    <div class="sub">XZ017　卷四 天论正论　论说体（天人分体）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（两半，划一条线）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>常 · 三本 · 分 · 制用</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一常：天不偏私</h2><span class="when">把天还给自然</span></div>
+  <div class="scene">
+    <p>天行有常，不为尧存，不为桀亡。</p>
+    <p>天不是人格神，不带偏爱，也不带偏恨。</p>
+    <p>它只有常——四时运行，水旱寒暑，一例如此。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「天行有常，不为尧存，不为桀亡。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>常</b>不把天当人，才能把人当人。</div>
+  <div class="src"><b>史源</b>《荀子·天论》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二应：吉凶在应</h2><span class="when">权从天赋转人</span></div>
+  <div class="scene">
+    <p>应之以治则吉，应之以乱则凶。</p>
+    <p>同一场水旱，治世不饥，乱世先饥。</p>
+    <p>天同，应不同。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「应之以治则吉，应之以乱则凶。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>应</b>吉凶之权不在天，在应。</div>
+  <div class="src"><b>史源</b>《荀子·天论》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三三本：天不能贫</h2><span class="when">人事之界</span></div>
+  <div class="scene">
+    <p>强本而节用，则天不能贫。</p>
+    <p>养备而动时，则天不能病。</p>
+    <p>修道而不贰，则天不能祸。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「强本而节用，则天不能贫。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>本</b>三本做好，天的权限被一次次收回。</div>
+  <div class="src"><b>史源</b>《荀子·天论》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四分：至人</h2><span class="when">全篇最要一句</span></div>
+  <div class="scene">
+    <p>受时与治世同，而殃祸与治世异，不可以怨天，其道然也。</p>
+    <p>明于天人之分，则可谓至人矣。</p>
+    <p>天管的改不了，人管的天帮不上——认这条，不焦虑不推诿。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「明于天人之分，则可谓至人矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>分</b>分清界线，是全书最要的一分。</div>
+  <div class="src"><b>史源</b>《荀子·天论》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五制用：六孰与</h2><span class="when">全篇最高一句</span></div>
+  <div class="scene">
+    <p>大天而思之，孰与物畜而制之？</p>
+    <p>从天而颂之，孰与制天命而用之？</p>
+    <p>不是人定胜天，是知其常而用其常：知水性而灌溉。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「制天命而用之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>用</b>把天从神变成可用之常。</div>
+  <div class="src"><b>史源</b>《荀子·天论》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>反证：天无人格</h2><span class="when">自天</span></div>
+  <div class="scene">
+    <p>若天有人格，则尧时当佑尧、桀时当罚桀；而荀子谓不为尧存不为桀亡。</p>
+    <p>若吉凶在天，则人治乱无关；而荀子谓不可以怨天。</p>
+    <p>二反证立，则责在人在应。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「不怨天，只修己。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，天人两半各归其界。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 划一条线</div><div class="tl-track"><div class="tl-item"><em>常</em><span>天不偏私</span></div><div class="tl-item"><em>应</em><span>吉凶在应</span></div><div class="tl-item"><em>本</em><span>三本</span></div><div class="tl-item"><em>分</em><span>天人之分</span></div><div class="tl-item"><em>用</em><span>制天命而用之</span></div><div class="tl-item"><em>证</em><span>天无人格</span></div></div></div>
+<div class="after"><b>余波</b><p>《天论》划一条线：天行有常，不为尧存不为桀亡；应治则吉，应乱则凶；三本做好则天不能贫病祸；明于天人之分则为至人；末以六孰与落到制天命而用之。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读常：天不偏私。</li><li>二读应：吉凶在应。</li><li>三读三本：强本节用。</li><li>四读分：天人之分。</li><li>五读制用与反证。</li></ol></div>
+  <div class="foot">本书按：本篇为荀子亲笔；『唯圣人为不求知天』与『制天命而用之』不矛盾——不求知其所不当知，知常而用其常；『祅怪』即妖怪之古字，从底本；『不可以怨天』为今日最实用之心法。　润泽说 道可道之荀子 · XZ017</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 礼论 · 三本与养</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>礼论 · 三本与养</h1>
+    <div class="sub">XZ019　卷四 天论正论　论说体（礼论）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三本—养—终始）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>三本 · 五养 · 终始 · 丧礼</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一三本：礼有根</h2><span class="when">三问三答</span></div>
+  <div class="scene">
+    <p>礼有三本：天地者生之本，先祖者类之本，君师者治之本。</p>
+    <p>无天地恶生？无先祖恶出？无君师恶治？</p>
+    <p>三者偏亡，则无安人。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「三者偏亡，焉无安人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>本</b>三本不是三个选项，是三根柱子。</div>
+  <div class="src"><b>史源</b>《荀子·礼论》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二五养：礼者养也</h2><span class="when">全篇最翻案一句</span></div>
+  <div class="scene">
+    <p>刍豢稻粱，五味调香，所以养口也。</p>
+    <p>椒兰芬苾养鼻，雕琢刻镂养目，钟鼓管磬养耳，疏房越席养体。</p>
+    <p>礼不是要你少吃，是教你吃得有节。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「故礼者，养也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>养</b>礼先是给，不是夺。</div>
+  <div class="src"><b>史源</b>《荀子·礼论》养段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三终始：俱善</h2><span class="when">礼管到死</span></div>
+  <div class="scene">
+    <p>礼者，谨于治生死者也。</p>
+    <p>生，人之始也；死，人之终也。</p>
+    <p>终始俱善，人道毕矣。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「终始俱善，人道毕矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>终</b>一个社会怎么待死，正是它怎么待生的镜子。</div>
+  <div class="src"><b>史源</b>《荀子·礼论》终始段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四丧礼：以生者饰死者</h2><span class="when">礼之最难处</span></div>
+  <div class="scene">
+    <p>丧礼之凡：变而饰，动而远，久而平。</p>
+    <p>以生者饰死者也，大象其生以送其死也。</p>
+    <p>事死如事生，不是迷信，是心不欺。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「大象其生以送其死也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>送</b>丧礼是送别，不是造境。</div>
+  <div class="src"><b>史源</b>《荀子·礼论》丧礼段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>反证：礼非外加之束</h2><span class="when">自礼</span></div>
+  <div class="scene">
+    <p>若礼无本，则为外加之规，可随意立废；而荀子谓三者偏亡焉无安人。</p>
+    <p>若礼只是限制，则人当避礼如避刑；而荀子列五养，皆为给人所要。</p>
+    <p>若礼只管生，则死为无礼之地；而荀子谓终始俱善人道毕。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「礼的底是养，不是罚。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，礼自有根。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">三本 · 一线</div><div class="tl-track"><div class="tl-item"><em>本</em><span>三本</span></div><div class="tl-item"><em>养</em><span>五养</span></div><div class="tl-item"><em>终</em><span>终始俱善</span></div><div class="tl-item"><em>送</em><span>丧礼</span></div><div class="tl-item"><em>证</em><span>非外加</span></div><div class="tl-item"><em>极</em><span>人道之极</span></div></div></div>
+<div class="after"><b>余波</b><p>《礼论》三本（天地、先祖、君师，偏亡则无安人）→五养（口鼻目耳体，礼者养也）→终始俱善（人道毕）→丧礼（以生者饰死者）；收于「礼者，人道之极也」。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读本：三问三答。</li><li>二读养：五养。</li><li>三读终始：俱善。</li><li>四读丧礼：以生者饰死者。</li><li>五读反证。</li></ol></div>
+  <div class="foot">本书按：本篇为荀子亲笔；『始乎梲』之梲读脱（脱略），与『成乎文』对举；丧礼段文气一贯，非《礼记》搀入（《礼记》多采《荀子》）；『礼者养也』为今日判规矩好坏之尺。　润泽说 道可道之荀子 · XZ019</div>
+</div>
+</body>
+</html>

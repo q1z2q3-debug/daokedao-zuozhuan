@@ -44,6 +44,7 @@ def _apk_info():
 
 
 APK_NAME, APK_SIZE, APK_SHA = _apk_info()
+SINGLE_NAME = "daokedao-zuozhuan-quanben-v%s.html" % open(os.path.join(ROOT, "VERSION"), encoding="utf-8").read().strip()
 CSS = open(os.path.join(ROOT, "scripts/_style.css"), encoding="utf-8").read()
 CSS += "\n.wrap table.t{width:100%;table-layout:fixed}\n.wrap table.t td,.wrap table.t th{word-break:break-word}\n"
 book = os.path.join(ROOT, "book")
@@ -140,7 +141,8 @@ INDEX = """<!DOCTYPE html>
 <p class="t">已成 %d 章 / 共 %d 章　·　v%s</p>
 <!-- apk-dl:start -->
 <div class="apk-dl"><p><a class="apk-btn" href="dl/__APK__">下载安卓安装包（APK）↓　__APKSZ__</a></p>
-<p class="note">零权限、断网可读，含全书全文与双图；校验值见 <a href="dl/SHA256SUMS.txt">SHA256SUMS</a>（SHA-256 __APKSHA__…）。</p></div>
+<p class="note">零权限、断网可读，含全书全文与双图；校验值见 <a href="dl/SHA256SUMS.txt">SHA256SUMS</a>（SHA-256 __APKSHA__…）。</p>
+<p class="note">也可不装包，直接读单文件全本：<a href="dl/__SINGLE__">__SINGLE__</a>（零外链，一个文件装下二百五十五格）。</p></div>
 <!-- apk-dl:end -->
 <h2>已成章目</h2>
 %s
@@ -152,7 +154,7 @@ INDEX = """<!DOCTYPE html>
 """ % (CSS, done, total, VER, grp_html, VER, DATE, REPO)
 
 INDEX = (INDEX.replace("__APK__", APK_NAME).replace("__APKSZ__", APK_SIZE)
-         .replace("__APKSHA__", APK_SHA))
+         .replace("__APKSHA__", APK_SHA).replace("__SINGLE__", SINGLE_NAME))
 open(os.path.join(docs, "index.html"), "w", encoding="utf-8").write(INDEX)
 open(os.path.join(docs, "robots.txt"), "w", encoding="utf-8").write(
     "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % SITE)

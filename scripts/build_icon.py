@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""孙子兵法图标：从 NotoSerifCJK-Bold(SC) 取「武」字形轮廓，手写 SVG 母版并出全套 PNG。
+"""左传图标：从 NotoSerifCJK-Bold(SC) 取「左」字形轮廓，手写 SVG 母版并出全套 PNG。
 
 输出：
-  assets/icons/sunzi/sunzi_icon_master.svg   （矢量母版，无字体依赖）
-  assets/icons/sunzi/ic_launcher_1024.png
+  assets/icons/zuozhuan/zuozhuan_icon_master.svg   （矢量母版，无字体依赖）
+  assets/icons/zuozhuan/ic_launcher_1024.png
   docs/icon-1024|512|192.png、favicon-64.png、apple-touch-icon.png
-  assets/icons/sunzi/res/…                   （APK res 全套，含自适应图标前景/单色层）
+  assets/icons/zuozhuan/res/…                   （APK res 全套，含自适应图标前景/单色层）
 用法：python3 scripts/build_icon.py
 """
 import os, io, subprocess
@@ -18,7 +18,7 @@ os.chdir(ROOT)
 
 TTC = '/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc'
 IDX = 2  # Noto Serif CJK SC
-CH = '武'
+CH = '左'
 
 font = TTCollection(TTC).fonts[IDX]
 cmap = font.getBestCmap()
@@ -57,8 +57,8 @@ master = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" 
 <g transform="{glyph_tf}"><path d="{d}" fill="{PAPER}"/></g>
 </svg>
 '''
-os.makedirs('assets/icons/sunzi', exist_ok=True)
-open('assets/icons/sunzi/sunzi_icon_master.svg', 'w', encoding='utf-8').write(master)
+os.makedirs('assets/icons/zuozhuan', exist_ok=True)
+open('assets/icons/zuozhuan/zuozhuan_icon_master.svg', 'w', encoding='utf-8').write(master)
 
 
 def png(size, out, bg=None, center_scale=1.0, tint=None):
@@ -72,21 +72,21 @@ def png(size, out, bg=None, center_scale=1.0, tint=None):
 
 
 # 全幅图标
-png(1024, 'assets/icons/sunzi/ic_launcher_1024.png')
+png(1024, 'assets/icons/zuozhuan/ic_launcher_1024.png')
 for s, p in [(1024, 'docs/icon-1024.png'), (512, 'docs/icon-512.png'),
              (192, 'docs/icon-192.png'), (180, 'docs/apple-touch-icon.png'),
              (64, 'docs/favicon-64.png')]:
     png(s, p)
 
 # APK res：传统 mipmap
-RES = 'assets/icons/sunzi/res'
+RES = 'assets/icons/zuozhuan/res'
 dens = {'mdpi': 48, 'hdpi': 72, 'xhdpi': 96, 'xxhdpi': 144, 'xxxhdpi': 192}
 for dn, px in dens.items():
     os.makedirs(f'{RES}/mipmap-{dn}', exist_ok=True)
     png(px, f'{RES}/mipmap-{dn}/ic_launcher.png')
     png(px, f'{RES}/mipmap-{dn}/ic_launcher_round.png')
 
-# 自适应图标：前景层单独出（透明底，只留印章与「武」，不含纸底与双环）
+# 自适应图标：前景层单独出（透明底，只留印章与「左」，不含纸底与双环）
 import cairosvg
 fg_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
 <rect x="200" y="200" width="624" height="624" rx="18" fill="{ACC}"/>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 臣道 · 四臣四果</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>臣道 · 四臣四果</h1>
+    <div class="sub">XZ013　卷三 王霸君道　论说体（四品体）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（四级阶）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>四臣 · 四果 · 顺忠 · 事君</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一四臣：态篡功圣</h2><span class="when">四级阶</span></div>
+  <div class="scene">
+    <p>态臣：巧敏佞说，善取宠乎上，而内不足一民，外不足距难。</p>
+    <p>篡臣：朋党比周，以环主图私为务。</p>
+    <p>功臣：内足一民，外足距难，忠君爱民；圣臣：推类接誉，曲成制象。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「有态臣者，有篡臣者，有功臣者，有圣臣者。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>品</b>品在能与忠：态臣不能，篡臣不忠，功臣能而守，圣臣能而变。</div>
+  <div class="src"><b>史源</b>《荀子·臣道》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二四果：王强危亡</h2><span class="when">用人之果</span></div>
+  <div class="scene">
+    <p>用圣臣者王，用功臣者强。</p>
+    <p>用篡臣者危，用态臣者亡。</p>
+    <p>与《王霸》三立三果正相对。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「用圣臣者王，用功臣者强。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>果</b>四品四果，用人即定国运。</div>
+  <div class="src"><b>史源</b>《荀子·臣道》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三顺忠：利君为里</h2><span class="when">全篇之枢</span></div>
+  <div class="scene">
+    <p>从命而利君谓之顺，从命而不利君谓之谄。</p>
+    <p>逆命而利君谓之忠，逆命而不利君谓之篡。</p>
+    <p>顺与谄只隔一字：利不利君。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「从命而利君谓之顺。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>尺</b>不看听不听话，看做的事对事有没有利。</div>
+  <div class="src"><b>史源</b>《荀子·臣道》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四事君：三等</h2><span class="when">看君而施</span></div>
+  <div class="scene">
+    <p>事圣君者，有听从无谏争。</p>
+    <p>事中君者，有谏争无谄谀。</p>
+    <p>事暴君者，有补削无挢拂——留得身在，才补得事成。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「事暴君者，有补削无挢拂。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>度</b>不是一味谏争，是看君而施其度。</div>
+  <div class="src"><b>史源</b>《荀子·臣道》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五·环主</h2><span class="when">篡之首术</span></div>
+  <div class="scene">
+    <p>篡臣不直接夺位，而先环主——把君主围起来。</p>
+    <p>环主者，使他听不到外面的声音。</p>
+    <p>谁控制了上面的信息，谁就控制了上面的判断。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「篡不从夺位始，从隔绝始。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>隔</b>今日先查信息路，再查人。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>反证：顺非忠证</h2><span class="when">自顺</span></div>
+  <div class="scene">
+    <p>若从命即为忠，则谄亦忠；而荀子分之。</p>
+    <p>若亲近即为忠，则态臣最亲；而其结果亡。</p>
+    <p>二反证立，则品在能与忠、尺在利不利。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「听话不等于尽职。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，四臣之阶不动。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 四臣四果</div><div class="tl-track"><div class="tl-item"><em>品</em><span>态篡功圣</span></div><div class="tl-item"><em>果</em><span>王强危亡</span></div><div class="tl-item"><em>尺</em><span>利君为里</span></div><div class="tl-item"><em>度</em><span>事君三等</span></div><div class="tl-item"><em>隔</em><span>环主图私</span></div><div class="tl-item"><em>证</em><span>顺非忠证</span></div></div></div>
+<div class="after"><b>余波</b><p>《臣道》立四臣四果：态臣亡、篡臣危、功臣强、圣臣王。其枢在一句：从命而利君谓之顺，逆命而利君谓之忠——不看听不听话，看对事有没有利。末辨事君三等，对暴君补削不强争。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读四臣：态、篡、功、圣。</li><li>二读四果：王、强、危、亡。</li><li>三读顺忠：利君为里。</li><li>四读事君三等：看君而施。</li><li>五读环主与反证。</li></ol></div>
+  <div class="foot">本书按：本篇为荀子亲笔，四臣之分与顺忠谄篡之辨为其独有；『环主』注家三义相通而以围蔽为主，其证在下文『图私』二字——围蔽是手段、图私是目的；『推类接誉』之誉或为与之误，二读并存不妨大旨。　润泽说 道可道之荀子 · XZ013</div>
+</div>
+</body>
+</html>

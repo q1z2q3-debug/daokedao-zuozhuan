@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 议兵 · 壹民为本</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>议兵 · 壹民为本</h1>
+    <div class="sub">XZ015　卷三 王霸君道　论说体（问答体）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（问答立判）</span></div><div><b>段</b><span>四层</span></div><div><b>表</b><span>壹民 · 三喻 · 五级 · 凝</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一问一答：兵要何在</h2><span class="when">倒序之始</span></div>
+  <div class="scene">
+    <p>临武君曰：上得天时，下得地利，后之发，先之至。</p>
+    <p>孙卿子曰：不然。凡用兵攻战之本，在乎壹民。</p>
+    <p>临武君之序从外而内，荀子之序从内而外。</p>
+    <div class="dlg"><span class="who">临武君</span><span class="say">「此用兵之要术也。」</span></div>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「不然。在乎壹民。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>本</b>把兵从术拉回政：先问民一不一，再问兵强不强。</div>
+  <div class="src"><b>史源</b>《荀子·议兵》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二三喻：器与人</h2><span class="when">不调则不能用</span></div>
+  <div class="scene">
+    <p>弓矢不调，则羿不能以中微。</p>
+    <p>六马不和，则造父不能以致远。</p>
+    <p>士民不亲附，则汤武不能以必胜也。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「善附民者，是乃善用兵者也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>附</b>连汤武也不能在『不亲附』的民上必胜。</div>
+  <div class="src"><b>史源</b>《荀子·议兵》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三五级：兵之阶</h2><span class="when">政之五级</span></div>
+  <div class="scene">
+    <p>齐之技击不可以遇魏氏之武卒。</p>
+    <p>魏氏之武卒不可以遇秦之锐士；秦之锐士不可以当桓文之节制。</p>
+    <p>桓文之节制不可以敌汤武之仁义。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「不可以敌汤武之仁义。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>级</b>五级而上不是兵力的增，是政的升。</div>
+  <div class="src"><b>史源</b>《荀子·议兵》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四凝：兼并易凝难</h2><span class="when">取与守</span></div>
+  <div class="scene">
+    <p>兼并易能也，唯坚凝之难焉。</p>
+    <p>能并之而不能凝，则必夺。</p>
+    <p>买下来容易，融进去难；抢到市场容易，守住人心难。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「兼并易能也，唯坚凝之难焉。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>凝</b>秦能兼并不能凝，故速亡——此语在秦统一之前。</div>
+  <div class="src"><b>史源</b>《荀子·议兵》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五·倒序</h2><span class="when">结构</span></div>
+  <div class="scene">
+    <p>临武君：天时、地利、观变——从外而内。</p>
+    <p>荀子：壹民、附民、五级、凝——从内而外。</p>
+    <p>此篇之法正是把兵倒回政。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「兵是政之末，政是兵之本。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>整</b>先问民一不一，再问兵强不强。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>反证：兵不足以独胜</h2><span class="when">自兵</span></div>
+  <div class="scene">
+    <p>若兵强即胜，则秦之锐士当永胜；而秦兼并不能凝故速亡。</p>
+    <p>若附民与用兵无关，则何以言善附民者乃善用兵？</p>
+    <p>二反证立，则五级为政级，非兵级。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「没有必胜的兵，只有必胜的政。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>反证既立，壹民之说不动。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 自内而外</div><div class="tl-track"><div class="tl-item"><em>本</em><span>在乎壹民</span></div><div class="tl-item"><em>附</em><span>善附民者善用兵</span></div><div class="tl-item"><em>级</em><span>五级之兵</span></div><div class="tl-item"><em>凝</em><span>兼并易凝难</span></div><div class="tl-item"><em>整</em><span>倒序</span></div><div class="tl-item"><em>证</em><span>兵不独胜</span></div></div></div>
+<div class="after"><b>余波</b><p>《议兵》以问答立判：临武君言势利地形，荀子言壹民。三喻证器不调则不能用，五级之兵见政之五阶，末以兼并易、凝难收——秦能并不 能凝故速亡。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读问答：兵要何在。</li><li>二读三喻：弓矢、六马、士民。</li><li>三读五级：技击至仁义。</li><li>四读凝：兼并易，凝难。</li><li>五读倒序与反证。</li></ol></div>
+  <div class="foot">本书按：本篇主体为荀子之言而问答体或出门人所记，思想为荀、记录为门人，二者不妨；『孙卿子』为全书唯一之称，孙卿即荀卿（汉人避宣帝讳改）；『齐之技击』五级非夸张乃制度比较，当读为五种政之强而非五种兵之强。　润泽说 道可道之荀子 · XZ015</div>
+</div>
+</body>
+</html>

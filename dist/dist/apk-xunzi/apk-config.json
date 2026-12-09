@@ -1,0 +1,67 @@
+{
+  "slug": "xunzi",
+  "out": "daokedao-xunzi",
+  "package": "com.runze.daokedaoxunzi",
+  "app_name": "道可道之荀子",
+  "version_code": 1032,
+  "version_name": "0.1.32",
+  "docs": "docs",
+  "entry": "index.html",
+  "copy_files": [
+    "index.html",
+    "book.html",
+    "icon-192.png",
+    "icon-512.png",
+    "apple-touch-icon.png",
+    "og.png"
+  ],
+  "copy_dirs": [
+    [
+      "ch",
+      []
+    ],
+    [
+      "fig",
+      []
+    ],
+    [
+      "assets",
+      []
+    ]
+  ],
+  "site_prefixes": [
+    "https://q1z2q3-debug.github.io/daokedao-xunzi/",
+    "https://q1z2q3-debug.github.io/daokedao-xunzi",
+    "/daokedao-xunzi/"
+  ],
+  "bare_index_fix": true,
+  "strip_blocks": [
+    [
+      "<!-- apk-dl:start -->",
+      "<!-- apk-dl:end -->"
+    ]
+  ],
+  "strip_hrefs": [
+    "sitemap.xml",
+    "robots.txt",
+    "manifest.webmanifest",
+    "og.png",
+    "apple-touch-icon.png"
+  ],
+  "strip_link_regex": [
+    "fonts/css2"
+  ],
+  "font": {
+    "family": "Noto Serif SC",
+    "weights": {
+      "400": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc",
+        2
+      ],
+      "700": [
+        "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc",
+        2
+      ]
+    }
+  }
+}

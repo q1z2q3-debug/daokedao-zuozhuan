@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 劝学 · 学不可以已</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+<style data-lunyu-serif>@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/serif-400.woff2") format("woff2")}@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/serif-700.woff2") format("woff2")}</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>劝学 · 学不可以已</h1>
+    <div class="sub">XZ001　卷一 劝学修身　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（格言体，多譬，无「子曰」）</span></div><div><b>段</b><span>四段</span></div><div><b>表</b><span>由 · 效 · 积 · 的</span></div><div><b>底本</b><span>王先谦《荀子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>学之由：青出于蓝</h2><span class="when">物之四喻</span></div>
+  <div class="scene">
+    <p>青取之于蓝而青于蓝，冰水为之而寒于水。</p>
+    <p>木直中绳，輮以为轮，其曲中规；虽有槁暴，不复挺者，輮使之然也。</p>
+    <p>故木受绳则直，金就砺则利——学能改物，故能改人。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「君子曰：学不可以已。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>由</b>学之质在「改」：輮过之木，回不去；学过的了人，也回不去。</div>
+  <div class="src"><b>史源</b>《荀子·劝学》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>学之效：善假于物</h2><span class="when">身心之喻</span></div>
+  <div class="scene">
+    <p>终日而思，不如须臾之学；跂而望，不如登高之博见。</p>
+    <p>登高而招，臂非加长而见者远；顺风而呼，声非加疾而闻者彰。</p>
+    <p>假舆马者非利足而致千里，假舟楫者非能水而绝江河。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「君子生非异也，善假于物也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>效</b>不靠天赋靠所借：不是不够聪明，是不够会借。</div>
+  <div class="src"><b>史源</b>《荀子·劝学》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>学之积：功在不舍</h2><span class="when">积与舍</span></div>
+  <div class="scene">
+    <p>积土成山，风雨兴焉；积水成渊，蛟龙生焉；积善成德，神明自得。</p>
+    <p>不积跬步，无以至千里；不积小流，无以成江海。</p>
+    <p>骐骥一跃不能十步，驽马十驾功在不舍；锲而舍之朽木不折，锲而不舍金石可镂。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「功在不舍。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>积</b>力不足恃，时可恃——不舍是最便宜的投入。</div>
+  <div class="src"><b>史源</b>《荀子·劝学》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>学之的：莫便乎近其人</h2><span class="when">归其人</span></div>
+  <div class="scene">
+    <p>礼乐法而不说，诗书故而不切，春秋约而不速。</p>
+    <p>三经各有其偏：一主法度，一主故事，一主简略。</p>
+    <p>方其人之习君子之说，则尊以遍矣，周于世矣。</p>
+    <div class="dlg"><span class="who">荀子</span><span class="say">「学莫便乎近其人。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>的</b>书传其文，人传其活；文可抄，活不可抄。</div>
+  <div class="src"><b>史源</b>《荀子·劝学》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>三字之全</h2><span class="when">改·假·积</span></div>
+  <div class="scene">
+    <p>改者，学之质：变而不可复。</p>
+    <p>假者，学之术：不靠天生，靠所借。</p>
+    <p>积者，学之时：不靠一跃，靠不舍。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「三字既立，学之全在此；而其终归『近其人』。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>全</b>由物→由身→由积→由人：一条上升之线。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>不可逆之辨</h2><span class="when">反证</span></div>
+  <div class="scene">
+    <p>若学可已，则輮过之木可复直。</p>
+    <p>而木已輮，不可复直——故学不可已。</p>
+    <p>停学之人，也回不到学着的样；两不可逆，正是『不可以已』之实。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「学不可逆，故不可停。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>逆</b>此辨为全篇之根：不可已，非劝语，是事实。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 四段与一辨</div><div class="tl-track"><div class="tl-item"><em>由</em><span>青出于蓝</span></div><div class="tl-item"><em>效</em><span>善假于物</span></div><div class="tl-item"><em>积</em><span>功在不舍</span></div><div class="tl-item"><em>的</em><span>近其人</span></div><div class="tl-item"><em>全</em><span>改·假·积</span></div><div class="tl-item"><em>逆</em><span>不可已之实</span></div></div></div>
+<div class="after"><b>余波</b><p>《劝学》不劝人「苦读」，只讲三件实事：学能改人且改而不可复；成事靠借不靠天生；远路靠不停不靠一跃。末段把学归到「近其人」——书传其文，人传其活。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读「学之由」：輮木为轮，回不去。</li><li>二读「学之效」：君子生非异，善假于物。</li><li>三读「学之积」：驽马十驾，功在不舍。</li><li>四读「学之的」：学莫便乎近其人。</li><li>五读末辨：不可已非劝语，是事实。</li></ol></div>
+  <div class="foot">本书按：本篇为荀书之首，学界于其亲笔无异说；「君子生非异」之「生」一本作「性」，二字古通，本书取「生」读为「性」而标异文；末段论三经之失，或疑后人所益，本书判为「结」非「伪」——法毕而归，正是荀子文法。　润泽说 道可道之荀子 · XZ001</div>
+</div>
+</body>
+</html>

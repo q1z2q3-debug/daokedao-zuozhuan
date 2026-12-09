@@ -85,6 +85,6 @@ open(fp, 'w', encoding='utf-8').write(out)
 print(fp, '%.1f MB' % (os.path.getsize(fp) / 1048576), '篇', len(secs))
 dl = os.path.join('docs', 'dl')
 os.makedirs(dl, exist_ok=True)
-dln = 'sunzi-quanben-v%s.html' % ver
+dln = 'daokedao-zuozhuan-quanben-v%s.html' % ver
 shutil.copyfile(fp, os.path.join(dl, dln))
 print('站内副本 docs/dl/' + dln)

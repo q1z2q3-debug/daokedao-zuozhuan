@@ -78,7 +78,7 @@ def collect_chars(assets):
     chars = set('　-~\u00a0\u3000，。、；：？！“”‘’（）《》〈〉「」『』【】…—～·・％‰')
     for dirpath, _, files in os.walk(assets):
         for f in files:
-            if not f.endswith('.html'):
+            if not f.endswith(('.html', '.svg')):
                 continue
             s = open(os.path.join(dirpath, f), encoding='utf-8').read()
             s = re.sub(r'<script[\s\S]*?</script>|<style[\s\S]*?</style>', '', s)
