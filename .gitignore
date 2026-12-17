@@ -2,3 +2,4 @@ dist/apk-*/
 *.idsig
 .debug.keystore
 __pycache__/
+_work/
